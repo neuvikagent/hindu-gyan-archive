@@ -1,0 +1,85 @@
+name: Hindu Gyan Archive — collect
+
+# Resumable batch crawler. Each run processes one batch, then commits the
+# archive + state.db back to this repo, so the next run resumes exactly
+# where the last stopped (done URLs skipped, failures retried, SHA-256
+# duplicates marked). Public-repo runners: no minute limit; each job is
+# capped well under the 6h job ceiling by the batch limit.
+on:
+  workflow_dispatch:
+    inputs:
+      limit:
+        description: "Max books to process this run"
+        required: false
+        default: "400"
+      phase:
+        description: "phase1 or phase2 (phase2 adds Internet Archive)"
+        required: false
+        default: "phase1"
+      test_mode:
+        description: "Run the 5-text test mode instead"
+        required: false
+        default: "false"
+  schedule:
+    - cron: "17 */2 * * *"   # every 2 hours, resumable batches
+
+permissions:
+  contents: write
+
+concurrency:
+  group: hindu-gyan-collect
+  cancel-in-progress: false
+
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Syntax check
+        run: python -m py_compile config.py state.py cleaner.py formatter.py drive_sync.py main.py fetchers/*.py
+
+      - name: Collect batch (resumable)
+        run: |
+          if [ "${{ github.event.inputs.test_mode }}" = "true" ]; then
+            python main.py --test-mode --mode github
+          elif [ "${{ github.event.inputs.phase }}" = "phase2" ]; then
+            python main.py --phase2 --mode github --limit "${{ github.event.inputs.limit || 400 }}"
+          else
+            python main.py --phase1 --mode github --limit "${{ github.event.inputs.limit || 400 }}"
+          fi
+
+      - name: Verify outputs
+        if: always()
+        run: python main.py --verify || true
+
+      - name: Commit archive + checkpoint back to repo
+        if: always()
+        run: |
+          git config user.name "hindu-gyan-archive[bot]"
+          git config user.email "hindu-gyan-archive@users.noreply.github.com"
+          git add Hindu_Gyan_Archive state.db failed_urls.log || true
+          if git diff --cached --quiet; then
+            echo "No changes to commit."
+          else
+            git commit -m "archive: collect batch $(date -u +%Y-%m-%dT%H:%MZ) [skip ci]"
+            git push
+          fi
+
+      - name: Upload archive artifact
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: Hindu_Gyan_Archive
+          path: Hindu_Gyan_Archive/
+          if-no-files-found: ignore
+          retention-days: 30
