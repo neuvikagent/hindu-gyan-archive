@@ -84,3 +84,73 @@
 2026-12-19T22:38:02	https://sa.wikisource.org/wiki/%E0%A4%B0%E0%A4%BE%E0%A4%AE%E0%A4%BE%E0%A4%AF%E0%A4%A3%E0%A4%AE%E0%A5%8D	cleaned too short: 166 chars
 2026-12-19T22:38:04	https://sa.wikisource.org/wiki/%E0%A4%B6%E0%A5%8D%E0%A4%B0%E0%A5%80%E0%A4%AE%E0%A4%A6%E0%A5%8D%E0%A4%AD%E0%A4%BE%E0%A4%97%E0%A4%B5%E0%A4%A4%E0%A4%AE%E0%A5%8D	HTTP 404
 2026-12-19T22:38:04	https://sa.wikisource.org/wiki/%E0%A4%B6%E0%A5%8D%E0%A4%B0%E0%A5%80%E0%A4%AE%E0%A4%A6%E0%A5%8D%E0%A4%AD%E0%A4%BE%E0%A4%97%E0%A4%B5%E0%A4%A4%E0%A4%AE%E0%A5%8D	wikisource: article page fetch failed
+2026-12-19T22:40:02	https://gretil.uni-goettingen.de/gretil/corpustei/transformations/html/	HTTP 403
+2026-12-19T22:40:03	https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/	HTTP 403
+2026-12-19T22:40:03	https://sanskritdocuments.org/doc_upanishhat/	HTTP 403
+2026-12-19T22:40:05	https://sanskritdocuments.org/doc_giitaa/	HTTP 403
+2026-12-19T22:40:07	https://sanskritdocuments.org/doc_yoga/	HTTP 403
+2026-12-19T22:40:08	https://sanskritdocuments.org/doc_shiva/	HTTP 403
+2026-12-19T22:40:10	https://sanskritdocuments.org/doc_vishhnu/	HTTP 403
+2026-12-19T22:40:12	https://sanskritdocuments.org/doc_devii/	HTTP 403
+2026-12-19T22:40:13	https://sanskritdocuments.org/doc_z_misc_major_works/	HTTP 403
+2026-12-19T22:40:15	https://sanskritdocuments.org/doc_veda/	HTTP 403
+2026-12-19T22:40:16	https://sanskritdocuments.org/doc_puraana/	HTTP 403
+2026-12-19T22:40:18	https://sanskritdocuments.org/doc_darshana/	HTTP 403
+2026-12-19T22:40:18	https://muktabodha-digital-library.org/	muktabodha: no direct e-text links exposed on public pages (JS UI / bulk-download only); use --ingest-inbox with the official collection download
+2026-12-19T22:40:18	https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/plaintext/sa_aitareyopaniSad.txt	HTTP 404
+2026-12-19T22:40:20	https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/plaintext/sa_atharvaveda.txt	HTTP 404
+2026-12-19T22:40:21	https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/plaintext/sa_bRhadAraNyakopaniSad.txt	HTTP 404
+2026-12-19T22:40:22	https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/plaintext/sa_chAndogyopaniSad.txt	HTTP 404
+2026-12-19T22:40:24	https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/plaintext/sa_kaThopaniSad.txt	HTTP 404
+2026-12-19T22:40:26	https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/plaintext/sa_kenopaniSad.txt	HTTP 404
+2026-12-19T22:40:28	https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/plaintext/sa_muNDakopaniSad.txt	HTTP 404
+2026-12-19T22:40:29	https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/plaintext/sa_praznopaniSad.txt	HTTP 404
+2026-12-19T22:40:31	https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/plaintext/sa_Rgveda.txt	HTTP 404
+2026-12-19T22:40:33	https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/plaintext/sa_zivasaMhitA.txt	HTTP 404
+2026-12-19T22:40:34	https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/plaintext/sa_taittirIyopaniSad.txt	HTTP 404
+2026-12-19T22:40:36	https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/plaintext/sa_AryabhaTIya.txt	HTTP 404
+2026-12-19T22:40:38	https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/plaintext/sa_aSTAGgahRdaya.txt	HTTP 404
+2026-12-19T22:40:39	https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/plaintext/sa_caraka-saMhitA.txt	HTTP 404
+2026-12-19T22:40:41	https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/plaintext/sa_haThayogapradIpikA.txt	HTTP 404
+2026-12-19T22:40:42	https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/plaintext/sa_suzruta-saMhitA.txt	HTTP 404
+2026-12-19T22:40:44	https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/plaintext/sa_kaulajJAnanirNaya.txt	HTTP 404
+2026-12-19T22:40:45	https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/plaintext/sa_kulArNavatantra.txt	HTTP 404
+2026-12-19T22:40:47	https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/plaintext/sa_mahAnirvANatantra.txt	HTTP 404
+2026-12-19T22:40:49	https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/plaintext/sa_paJcatantra.txt	HTTP 404
+2026-12-19T22:40:50	https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/plaintext/sa_rudrayAmala.txt	HTTP 404
+2026-12-19T22:40:52	https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/plaintext/sa_spandakArikA.txt	HTTP 404
+2026-12-19T22:40:53	https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/plaintext/sa_aSTAdhyAyI.txt	HTTP 404
+2026-12-19T22:40:54	https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/plaintext/sa_brahmasUtra.txt	HTTP 404
+2026-12-19T22:40:56	https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/plaintext/sa_mImAMsAsUtra.txt	HTTP 404
+2026-12-19T22:40:58	https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/plaintext/sa_nATyazAstra.txt	HTTP 404
+2026-12-19T22:41:00	https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/plaintext/sa_nyAyasUtra.txt	HTTP 404
+2026-12-19T22:41:02	https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/plaintext/sa_sAMkhyakArikA.txt	HTTP 404
+2026-12-19T22:41:04	https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/plaintext/sa_zivasUtra.txt	HTTP 404
+2026-12-19T22:41:05	https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/plaintext/sa_vaizeSikasUtra.txt	HTTP 404
+2026-12-19T22:41:06	https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/plaintext/sa_arthazAstra.txt	HTTP 404
+2026-12-19T22:41:08	https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/plaintext/sa_mAnasAra.txt	HTTP 404
+2026-12-19T22:41:10	https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/plaintext/sa_mayamata.txt	HTTP 404
+2026-12-19T22:41:11	https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/plaintext/sa_samarAGgaNasUtradhAra.txt	HTTP 404
+2026-12-19T22:41:13	https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/plaintext/sa_bhagavadgItA.txt	HTTP 404
+2026-12-19T22:41:14	https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/plaintext/sa_hitopadeza.txt	HTTP 404
+2026-12-19T22:41:16	https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/plaintext/sa_mahAbhArata.txt	HTTP 404
+2026-12-19T22:41:18	https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/plaintext/sa_mArkaNdeyapurANa.txt	HTTP 404
+2026-12-19T22:41:18	https://sanskritdocuments.org/doc_upanishhat/gopIchandanopaniShat.itx	HTTP 403
+2026-12-19T22:41:20	https://sanskritdocuments.org/doc_upanishhat/gopIchandanopaniShat.html	HTTP 403
+2026-12-19T22:41:22	https://sanskritdocuments.org/doc_upanishhat/ishabhashyaGM.itx	HTTP 403
+2026-12-19T22:41:23	https://sanskritdocuments.org/doc_upanishhat/ishabhashyaGM.html	HTTP 403
+2026-12-19T22:41:24	https://sanskritdocuments.org/doc_upanishhat/IshAvAsyopanishadshAnkarabhAShya.itx	HTTP 403
+2026-12-19T22:41:26	https://sanskritdocuments.org/doc_upanishhat/IshAvAsyopanishadshAnkarabhAShya.html	HTTP 403
+2026-12-19T22:41:28	https://sanskritdocuments.org/doc_upanishhat/krishnopan.itx	HTTP 403
+2026-12-19T22:41:29	https://sanskritdocuments.org/doc_upanishhat/krishnopan.html	HTTP 403
+2026-12-19T22:41:29	https://hi.wikisource.org/wiki/%E0%A4%B6%E0%A5%8D%E0%A4%B0%E0%A5%80%E0%A4%AE%E0%A4%A6%E0%A5%8D%E0%A4%AD%E0%A4%97%E0%A4%B5%E0%A4%A6%E0%A5%8D%E0%A4%97%E0%A5%80%E0%A4%A4%E0%A4%BE	HTTP 404
+2026-12-19T22:41:29	https://hi.wikisource.org/wiki/%E0%A4%B6%E0%A5%8D%E0%A4%B0%E0%A5%80%E0%A4%AE%E0%A4%A6%E0%A5%8D%E0%A4%AD%E0%A4%97%E0%A4%B5%E0%A4%A6%E0%A5%8D%E0%A4%97%E0%A5%80%E0%A4%A4%E0%A4%BE	wikisource: article page fetch failed
+2026-12-19T22:41:31	https://hi.wikisource.org/wiki/%E0%A4%B9%E0%A4%A8%E0%A5%81%E0%A4%AE%E0%A4%BE%E0%A4%A8%20%E0%A4%9A%E0%A4%BE%E0%A4%B2%E0%A5%80%E0%A4%B8%E0%A4%BE	HTTP 404
+2026-12-19T22:41:31	https://hi.wikisource.org/wiki/%E0%A4%B9%E0%A4%A8%E0%A5%81%E0%A4%AE%E0%A4%BE%E0%A4%A8%20%E0%A4%9A%E0%A4%BE%E0%A4%B2%E0%A5%80%E0%A4%B8%E0%A4%BE	wikisource: article page fetch failed
+2026-12-19T22:41:33	https://sa.wikisource.org/wiki/%E0%A4%AE%E0%A4%BE%E0%A4%A3%E0%A5%8D%E0%A4%A1%E0%A5%82%E0%A4%95%E0%A5%8D%E0%A4%AF%E0%A5%8B%E0%A4%AA%E0%A4%A8%E0%A4%BF%E0%A4%B7%E0%A4%A4%E0%A5%8D	HTTP 404
+2026-12-19T22:41:33	https://sa.wikisource.org/wiki/%E0%A4%AE%E0%A4%BE%E0%A4%A3%E0%A5%8D%E0%A4%A1%E0%A5%82%E0%A4%95%E0%A5%8D%E0%A4%AF%E0%A5%8B%E0%A4%AA%E0%A4%A8%E0%A4%BF%E0%A4%B7%E0%A4%A4%E0%A5%8D	wikisource: article page fetch failed
+2026-12-19T22:41:34	https://sa.wikisource.org/wiki/%E0%A4%AF%E0%A5%8B%E0%A4%97%E0%A4%B8%E0%A5%82%E0%A4%A4%E0%A5%8D%E0%A4%B0%E0%A4%BE%E0%A4%A3%E0%A4%BF	HTTP 404
+2026-12-19T22:41:34	https://sa.wikisource.org/wiki/%E0%A4%AF%E0%A5%8B%E0%A4%97%E0%A4%B8%E0%A5%82%E0%A4%A4%E0%A5%8D%E0%A4%B0%E0%A4%BE%E0%A4%A3%E0%A4%BF	wikisource: article page fetch failed
+2026-12-19T22:41:36	https://sa.wikisource.org/wiki/%E0%A4%B0%E0%A4%BE%E0%A4%AE%E0%A4%BE%E0%A4%AF%E0%A4%A3%E0%A4%AE%E0%A5%8D	cleaned too short: 166 chars
+2026-12-19T22:41:37	https://sa.wikisource.org/wiki/%E0%A4%B6%E0%A5%8D%E0%A4%B0%E0%A5%80%E0%A4%AE%E0%A4%A6%E0%A5%8D%E0%A4%AD%E0%A4%BE%E0%A4%97%E0%A4%B5%E0%A4%A4%E0%A4%AE%E0%A5%8D	HTTP 404
+2026-12-19T22:41:37	https://sa.wikisource.org/wiki/%E0%A4%B6%E0%A5%8D%E0%A4%B0%E0%A5%80%E0%A4%AE%E0%A4%A6%E0%A5%8D%E0%A4%AD%E0%A4%BE%E0%A4%97%E0%A4%B5%E0%A4%A4%E0%A4%AE%E0%A5%8D	wikisource: article page fetch failed
