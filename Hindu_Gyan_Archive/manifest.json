@@ -1,6 +1,6 @@
 {
   "archive": "Hindu_Gyan_Archive",
-  "generated_at": "2026-12-19T15:58:23+00:00",
+  "generated_at": "2026-12-19T21:47:07+00:00",
   "book_count": 2,
   "total_verses": 613,
   "by_category": {
@@ -24,7 +24,7 @@
       "size_bytes": 1317784,
       "drive_path": "Hindu_Gyan_Archive/01_Veda_Upanishad/mandukya-upanishad-with-commentary",
       "license_note": "GRETIL e-text: reference/research use with attribution; underlying edition rights as in source header",
-      "updated_at": "2026-12-19T15:36:57+00:00"
+      "updated_at": "2026-12-19T21:47:05+00:00"
     },
     {
       "slug": "patanjali-yogasutra",
@@ -42,7 +42,7 @@
       "size_bytes": 145874,
       "drive_path": "Hindu_Gyan_Archive/03_Ayurveda_Yoga_Chitta/patanjali-yogasutra",
       "license_note": "GRETIL e-text: reference/research use with attribution; underlying edition rights as in source header",
-      "updated_at": "2026-12-19T15:36:55+00:00"
+      "updated_at": "2026-12-19T21:47:03+00:00"
     }
   ]
 }
