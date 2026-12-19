@@ -1,0 +1,12 @@
+requests>=2.31
+beautifulsoup4>=4.12
+lxml>=4.9
+indic-transliteration>=2.3
+PyYAML>=6.0
+# Phase 2 (optional): Internet Archive + OCR hook
+# internetarchive>=4.0
+# pypdfium2>=4.0
+# pytesseract>=0.3.10   # also needs tesseract-ocr with san+hin+eng data
+# Drive API v3 route (optional; rclone / connector CLI need neither)
+# google-api-python-client>=2.100
+# google-auth>=2.23

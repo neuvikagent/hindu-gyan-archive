@@ -1,0 +1,48 @@
+{
+  "archive": "Hindu_Gyan_Archive",
+  "generated_at": "2026-12-19T15:58:23+00:00",
+  "book_count": 2,
+  "total_verses": 613,
+  "by_category": {
+    "01_Veda_Upanishad": 1,
+    "03_Ayurveda_Yoga_Chitta": 1
+  },
+  "books": [
+    {
+      "slug": "mandukya-upanishad-with-commentary",
+      "title": "Mandukya Upanishad with commentary",
+      "category": "01_Veda_Upanishad",
+      "author": "Gaudapada / Shankara",
+      "source": "GRETIL",
+      "language": "Sanskrit",
+      "script": "IAST+Devanagari",
+      "source_url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/plaintext/sa_mANDUkyopaniSad-comm.txt",
+      "verse_count": 418,
+      "sha256": "aa49f7c72672145bc02dd5cc8c22222500a1972c7fa63eb06fef9b7f083efed2",
+      "md_path": "01_Veda_Upanishad/mandukya-upanishad-with-commentary.md",
+      "jsonl_path": "01_Veda_Upanishad/mandukya-upanishad-with-commentary.jsonl",
+      "size_bytes": 1317784,
+      "drive_path": "Hindu_Gyan_Archive/01_Veda_Upanishad/mandukya-upanishad-with-commentary",
+      "license_note": "GRETIL e-text: reference/research use with attribution; underlying edition rights as in source header",
+      "updated_at": "2026-12-19T15:36:57+00:00"
+    },
+    {
+      "slug": "patanjali-yogasutra",
+      "title": "Patanjali Yogasutra",
+      "category": "03_Ayurveda_Yoga_Chitta",
+      "author": "Patanjali",
+      "source": "GRETIL",
+      "language": "Sanskrit",
+      "script": "IAST+Devanagari",
+      "source_url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/plaintext/sa_pataJjali-yogasUtra.txt",
+      "verse_count": 195,
+      "sha256": "c8b7273c9235207948acc018dd19ab29fb590b204bf99ed2192d3390ba591218",
+      "md_path": "03_Ayurveda_Yoga_Chitta/patanjali-yogasutra.md",
+      "jsonl_path": "03_Ayurveda_Yoga_Chitta/patanjali-yogasutra.jsonl",
+      "size_bytes": 145874,
+      "drive_path": "Hindu_Gyan_Archive/03_Ayurveda_Yoga_Chitta/patanjali-yogasutra",
+      "license_note": "GRETIL e-text: reference/research use with attribution; underlying edition rights as in source header",
+      "updated_at": "2026-12-19T15:36:55+00:00"
+    }
+  ]
+}
