@@ -93,23 +93,36 @@ def _entry(stem: str, title: str = "", author: str = "") -> QueueEntry:
         license_note=LICENSE, kind="text")
 
 
+MIRROR_TREE = ("https://api.github.com/repos/tylergneill/gretil-mirror/"
+               "git/trees/main?recursive=1")
+
+
 def discover(fetcher: PoliteFetcher, limit: int | None = None) -> list[QueueEntry]:
     entries: dict[str, QueueEntry] = {}
     for stem, title, author in SEEDS:
         e = _entry(stem, title, author)
         entries[e.url] = e
-    # Index discovery (best-effort; seeds already cover the core canon).
-    for index in INDEX_URLS:
-        html = fetcher.get(index)
-        if not html:
-            continue
-        for href in re.findall(r'href=["\']([^"\']*sa_[^"\']+\.(?:htm|html|txt))["\']', html):
-            stem = re.sub(r"\.(htm|html|txt)$", "", href.rsplit("/", 1)[-1])
+    # Real corpus listing via the public GRETIL mirror's git tree: every
+    # plaintext file that actually exists, mapped back to the original
+    # GRETIL URL (seeds above include guessed stems that 404).
+    data = fetcher.get_json(MIRROR_TREE)
+    for node in (data or {}).get("tree") or []:
+        path = node.get("path", "")
+        if "/transformations/plaintext/sa_" in path and path.endswith(".txt"):
+            stem = path.rsplit("/", 1)[-1][:-4]
             e = _entry(stem)
             entries.setdefault(e.url, e)
-            if limit and len(entries) >= limit:
+    # Index discovery fallback (best-effort).
+    if len(entries) <= len(SEEDS):
+        for index in INDEX_URLS:
+            html = fetcher.get(index)
+            if not html:
+                continue
+            for href in re.findall(r'href=["\']([^"\']*sa_[^"\']+\.(?:htm|html|txt))["\']', html):
+                stem = re.sub(r"\.(htm|html|txt)$", "", href.rsplit("/", 1)[-1])
+                e = _entry(stem)
+                entries.setdefault(e.url, e)
+            if len(entries) > len(SEEDS):
                 break
-        if len(entries) > len(SEEDS):
-            break  # one working index is enough
     out = list(entries.values())
     return out[:limit] if limit else out
