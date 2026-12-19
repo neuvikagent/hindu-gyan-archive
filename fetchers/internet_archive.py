@@ -19,14 +19,16 @@ META_URL = "https://archive.org/metadata/{identifier}"
 DOWNLOAD_URL = "https://archive.org/download/{identifier}/{file}"
 
 QUERIES = [
-    'language:(san OR hin) AND (upanishad OR veda OR tantra OR ayurveda OR jyotisha)',
+    'language:(san OR hin) AND (upanishad OR veda OR tantra OR ayurveda OR jyotisha OR purana OR darshana OR yoga OR agama OR shastra OR sutra OR samhita)',
     'collection:(opensource) AND language:(san) AND date:[1800 TO 1929]',
+    'collection:(digital-library-of-india) AND language:(san OR hin)',
+    '(sanskrit OR vedic OR upanishad) AND mediatype:(texts) AND date:[1800 TO 1929]',
 ]
 
 
 def discover(fetcher: PoliteFetcher, limit: int | None = None) -> list[QueueEntry]:
     entries: dict[str, QueueEntry] = {}
-    rows = limit or 50
+    rows = min(limit or 500, 500)
     for query in QUERIES:
         data = fetcher.get_json(SEARCH_URL, params={
             "q": query, "fl[]": ["identifier", "title", "creator", "rights"],

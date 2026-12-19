@@ -47,8 +47,36 @@ def page_url(lang: str, title: str) -> str:
     return f"https://{lang}.wikisource.org/wiki/{quote(title)}"
 
 
+CATEGORIES = [
+    ("sa", "श्रेणी:उपनिषद्"), ("sa", "श्रेणी:वेदः"), ("sa", "श्रेणी:पुराणम्"),
+    ("sa", "श्रेणी:दर्शनम्"), ("sa", "श्रेणी:तन्त्रम्"), ("sa", "श्रेणी:योगः"),
+    ("sa", "श्रेणी:आयुर्वेदः"), ("sa", "श्रेणी:ज्योतिषम्"),
+    ("hi", "श्रेणी:पुराण"), ("hi", "श्रेणी:उपनिषद"), ("hi", "श्रेणी:वेद"),
+    ("hi", "श्रेणी:योग"), ("hi", "श्रेणी:आयुर्वेद"), ("hi", "श्रेणी:ज्योतिष"),
+]
+
+
 def discover(fetcher: PoliteFetcher, limit: int | None = None) -> list[QueueEntry]:
     entries = []
+    seen = set()
+    # Category crawl via article-space category pages (robots-allowed).
+    for lang, cat in CATEGORIES:
+        html = fetcher.get(page_url(lang, cat))
+        if not html:
+            continue
+        for href in re.findall(r'href="/wiki/([^"#?]+)"', html):
+            from urllib.parse import unquote
+            title = unquote(href).replace("_", " ")
+            if ":" in title or title in seen:
+                continue
+            seen.add(title)
+            entries.append(QueueEntry(
+                url=page_url(lang, title), title=title,
+                category=categorize(cat + " " + title, title),
+                source=f"{SOURCE} ({lang})", author="",
+                language="Sanskrit" if lang == "sa" else "Hindi",
+                script="Devanagari+IAST", license_note=LICENSE,
+                kind="wikisource", meta={"lang": lang, "title": title}))
     for lang, title, author, hint in SEEDS:
         entries.append(QueueEntry(
             url=page_url(lang, title), title=title,

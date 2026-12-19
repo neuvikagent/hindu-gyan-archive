@@ -35,7 +35,7 @@ FETCHERS = {
     "wikisource": wikisource,
     "internet_archive": internet_archive,
 }
-PHASE1 = ["gretil", "sanskrit_docs", "muktabodha", "wikisource"]
+PHASE1 = ["gretil", "sanskrit_docs", "muktabodha", "wikisource", "internet_archive"]
 
 
 def test_entries() -> list[QueueEntry]:
