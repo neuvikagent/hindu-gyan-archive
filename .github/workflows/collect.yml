@@ -72,7 +72,10 @@ jobs:
             echo "No changes to commit."
           else
             git commit -m "archive: collect batch $(date -u +%Y-%m-%dT%H:%MZ) [skip ci]"
-            git push
+            for i in 1 2 3 4 5; do
+              git pull --rebase origin main && git push && break
+              echo "push retry $i"; sleep 10
+            done
           fi
 
       - name: Upload archive artifact
