@@ -59,49 +59,37 @@ def discover(fetcher: PoliteFetcher, limit: int | None = None) -> list[QueueEntr
     return entries[:limit] if limit else entries
 
 
-def _resolve_title(fetcher: PoliteFetcher, lang: str, title: str) -> str | None:
-    data = fetcher.get_json(api_url(lang), params={
-        "action": "query", "format": "json", "titles": title,
-        "redirects": 1})
-    if data:
-        pages = (data.get("query") or {}).get("pages") or {}
-        for page in pages.values():
-            if "missing" not in page:
-                return page.get("title", title)
-    # Fallback: full-text search for the title.
-    data = fetcher.get_json(api_url(lang), params={
-        "action": "query", "format": "json", "list": "search",
-        "srsearch": title, "srlimit": 1})
-    hits = ((data or {}).get("query") or {}).get("search") or []
-    return hits[0]["title"] if hits else None
-
-
 def fetch_wikitext(fetcher: PoliteFetcher, lang: str, title: str) -> str | None:
-    resolved = _resolve_title(fetcher, lang, title) or title
-    data = fetcher.get_json(api_url(lang), params={
-        "action": "query", "format": "json", "prop": "revisions",
-        "rvprop": "content", "rvslots": "main", "titles": resolved,
-        "redirects": 1})
-    if data:
-        for page in ((data.get("query") or {}).get("pages") or {}).values():
-            for rev in page.get("revisions") or []:
-                content = ((rev.get("slots") or {}).get("main") or {}).get("*")
-                if content:
-                    return wikitext_to_plain(content)
-    # Fallback: Special:Export (robots.txt on Wikimedia wikis disallows
-    # /w/api.php for generic agents but allows /wiki/ paths). Returns the
-    # page as MediaWiki XML; pull the <text> node out of it.
-    export_url = (f"https://{lang}.wikisource.org/wiki/Special:Export/"
-                  f"{quote(resolved)}")
-    xml = fetcher.get(export_url)
-    if xml:
-        m = re.search(r"(?s)<text[^>]*>(.*?)</text>", xml)
-        if m and len(m.group(1)) > 100:
-            import html as _html
-            return wikitext_to_plain(_html.unescape(m.group(1)))
-    fetcher.log_failure(page_url(lang, title),
-                        "wikisource: API and Special:Export both empty/blocked")
-    return None
+    """Fetch the article page HTML.
+
+    Wikimedia robots.txt disallows /w/ (api.php) and /wiki/Special: for
+    generic agents but allows article pages under /wiki/, so the polite
+    route is the article HTML itself, parsed down to the content div.
+    """
+    html = fetcher.get(page_url(lang, title))
+    if not html:
+        fetcher.log_failure(page_url(lang, title),
+                            "wikisource: article page fetch failed")
+        return None
+    try:
+        from bs4 import BeautifulSoup
+        try:
+            soup = BeautifulSoup(html, "lxml")
+        except Exception:
+            soup = BeautifulSoup(html, "html.parser")
+        content = soup.select_one(".mw-parser-output") or soup.body
+        if content is None:
+            return None
+        for tag in content.select(
+                ".mw-editsection, .navbox, .noprint, table.metadata, "
+                ".reference, sup.reference, style, script"):
+            tag.decompose()
+        text = content.get_text("\n")
+    except Exception:
+        text = re.sub(r"(?is)<script.*?</script>|<style.*?</style>", " ", html)
+        text = re.sub(r"(?s)<[^>]+>", "\n", text)
+    text = re.sub(r"\n{3,}", "\n\n", text).strip()
+    return text if len(text) > 100 else None
 
 
 def wikitext_to_plain(wikitext: str) -> str:

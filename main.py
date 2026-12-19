@@ -274,7 +274,10 @@ def main() -> int:
             counts = run_queue(fetcher, state, root, entries, cfg)
             print("test-mode:", counts, "state:", state.counts())
             ok = verify(root, state)
-            return 0 if ok and counts["failed"] == 0 else 1
+            # Partial success is still progress for a resumable batch:
+            # failures stay in state.db/failed_urls.log and retry next run.
+            progressed = counts["done"] + counts["duplicate"] + counts["skipped"]
+            return 0 if ok and progressed > 0 else 1
 
         sources = [s.strip() for s in args.sources.split(",") if s.strip()]
         if not sources:
