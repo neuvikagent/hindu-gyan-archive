@@ -63,11 +63,11 @@ def test_entries() -> list[QueueEntry]:
             source="Wikisource (sa)", license_note=wikisource.LICENSE,
             kind="wikisource", meta={"lang": "sa", "title": "ईशोपनिषत्"}),
         QueueEntry(
-            url=wikisource.page_url("hi", "हनुमान चालीसा"),
-            title="हनुमान चालीसा (Hanuman Chalisa)", author="तुलसीदास",
+            url=wikisource.page_url("hi", "श्रीमद्भगवद्गीता"),
+            title="श्रीमद्भगवद्गीता (Bhagavad Gita, Hindi Wikisource)", author="व्यास",
             category="07_Purana_Itihasa_Niti", source="Wikisource (hi)",
             language="Hindi", license_note=wikisource.LICENSE,
-            kind="wikisource", meta={"lang": "hi", "title": "हनुमान चालीसा"}),
+            kind="wikisource", meta={"lang": "hi", "title": "श्रीमद्भगवद्गीता"}),
     ]
 
 

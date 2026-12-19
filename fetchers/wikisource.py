@@ -35,7 +35,7 @@ SEEDS: list[tuple[str, str, str, str]] = [
     ("sa", "चाणक्यनीतिः", "चाणक्य", "niti"),
     ("hi", "रामचरितमानस", "तुलसीदास", "ramayana purana"),
     ("hi", "श्रीमद्भगवद्गीता", "व्यास", "gita"),
-    ("hi", "हनुमान चालीसा", "तुलसीदास", "purana niti"),
+    # हनुमान चालीसा page was deleted from hi.wikisource (Dec 2024).
 ]
 
 
