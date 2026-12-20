@@ -261,3 +261,92 @@
 2026-12-20T01:14:29	https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/plaintext/sa_mayamata.txt	HTTP 404
 2026-12-20T01:15:06	https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/plaintext/sa_samarAGgaNasUtradhAra.txt	HTTP 404
 2026-12-20T01:15:26	https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/plaintext/sa_bhagavadgItA.txt	HTTP 404
+2026-12-20T02:50:09	https://api.github.com/repos/tylergneill/gretil-mirror/git/trees/main?recursive=1	HTTP 403
+2026-12-20T02:50:10	https://gretil.uni-goettingen.de/gretil/corpustei/transformations/html/	HTTP 403
+2026-12-20T02:50:12	https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/	HTTP 403
+2026-12-20T02:50:12	https://sanskritdocuments.org/doc_upanishhat/	HTTP 403
+2026-12-20T02:50:14	https://sanskritdocuments.org/doc_giitaa/	HTTP 403
+2026-12-20T02:50:15	https://sanskritdocuments.org/doc_yoga/	HTTP 403
+2026-12-20T02:50:17	https://sanskritdocuments.org/doc_shiva/	HTTP 403
+2026-12-20T02:50:18	https://sanskritdocuments.org/doc_vishhnu/	HTTP 403
+2026-12-20T02:50:20	https://sanskritdocuments.org/doc_devii/	HTTP 403
+2026-12-20T02:50:22	https://sanskritdocuments.org/doc_z_misc_major_works/	HTTP 403
+2026-12-20T02:50:24	https://sanskritdocuments.org/doc_veda/	HTTP 403
+2026-12-20T02:50:26	https://sanskritdocuments.org/doc_puraana/	HTTP 403
+2026-12-20T02:50:27	https://sanskritdocuments.org/doc_darshana/	HTTP 403
+2026-12-20T02:50:28	https://muktabodha-digital-library.org/	muktabodha: no direct e-text links exposed on public pages (JS UI / bulk-download only); use --ingest-inbox with the official collection download
+2026-12-20T02:50:29	https://sa.wikisource.org/wiki/%E0%A4%B6%E0%A5%8D%E0%A4%B0%E0%A5%87%E0%A4%A3%E0%A5%80%3A%E0%A4%89%E0%A4%AA%E0%A4%A8%E0%A4%BF%E0%A4%B7%E0%A4%A6%E0%A5%8D	HTTP 404
+2026-12-20T02:50:30	https://sa.wikisource.org/wiki/%E0%A4%B6%E0%A5%8D%E0%A4%B0%E0%A5%87%E0%A4%A3%E0%A5%80%3A%E0%A4%B5%E0%A5%87%E0%A4%A6%E0%A4%83	HTTP 404
+2026-12-20T02:50:32	https://sa.wikisource.org/wiki/%E0%A4%B6%E0%A5%8D%E0%A4%B0%E0%A5%87%E0%A4%A3%E0%A5%80%3A%E0%A4%AA%E0%A5%81%E0%A4%B0%E0%A4%BE%E0%A4%A3%E0%A4%AE%E0%A5%8D	HTTP 404
+2026-12-20T02:50:33	https://sa.wikisource.org/wiki/%E0%A4%B6%E0%A5%8D%E0%A4%B0%E0%A5%87%E0%A4%A3%E0%A5%80%3A%E0%A4%A6%E0%A4%B0%E0%A5%8D%E0%A4%B6%E0%A4%A8%E0%A4%AE%E0%A5%8D	HTTP 404
+2026-12-20T02:50:35	https://sa.wikisource.org/wiki/%E0%A4%B6%E0%A5%8D%E0%A4%B0%E0%A5%87%E0%A4%A3%E0%A5%80%3A%E0%A4%A4%E0%A4%A8%E0%A5%8D%E0%A4%A4%E0%A5%8D%E0%A4%B0%E0%A4%AE%E0%A5%8D	HTTP 404
+2026-12-20T02:50:37	https://sa.wikisource.org/wiki/%E0%A4%B6%E0%A5%8D%E0%A4%B0%E0%A5%87%E0%A4%A3%E0%A5%80%3A%E0%A4%AF%E0%A5%8B%E0%A4%97%E0%A4%83	HTTP 404
+2026-12-20T02:50:38	https://sa.wikisource.org/wiki/%E0%A4%B6%E0%A5%8D%E0%A4%B0%E0%A5%87%E0%A4%A3%E0%A5%80%3A%E0%A4%86%E0%A4%AF%E0%A5%81%E0%A4%B0%E0%A5%8D%E0%A4%B5%E0%A5%87%E0%A4%A6%E0%A4%83	HTTP 404
+2026-12-20T02:50:40	https://sa.wikisource.org/wiki/%E0%A4%B6%E0%A5%8D%E0%A4%B0%E0%A5%87%E0%A4%A3%E0%A5%80%3A%E0%A4%9C%E0%A5%8D%E0%A4%AF%E0%A5%8B%E0%A4%A4%E0%A4%BF%E0%A4%B7%E0%A4%AE%E0%A5%8D	HTTP 404
+2026-12-20T02:50:41	https://hi.wikisource.org/wiki/%E0%A4%B6%E0%A5%8D%E0%A4%B0%E0%A5%87%E0%A4%A3%E0%A5%80%3A%E0%A4%AA%E0%A5%81%E0%A4%B0%E0%A4%BE%E0%A4%A3	HTTP 404
+2026-12-20T02:50:43	https://hi.wikisource.org/wiki/%E0%A4%B6%E0%A5%8D%E0%A4%B0%E0%A5%87%E0%A4%A3%E0%A5%80%3A%E0%A4%89%E0%A4%AA%E0%A4%A8%E0%A4%BF%E0%A4%B7%E0%A4%A6	HTTP 404
+2026-12-20T02:50:44	https://hi.wikisource.org/wiki/%E0%A4%B6%E0%A5%8D%E0%A4%B0%E0%A5%87%E0%A4%A3%E0%A5%80%3A%E0%A4%B5%E0%A5%87%E0%A4%A6	HTTP 404
+2026-12-20T02:50:47	https://hi.wikisource.org/wiki/%E0%A4%B6%E0%A5%8D%E0%A4%B0%E0%A5%87%E0%A4%A3%E0%A5%80%3A%E0%A4%86%E0%A4%AF%E0%A5%81%E0%A4%B0%E0%A5%8D%E0%A4%B5%E0%A5%87%E0%A4%A6	HTTP 404
+2026-12-20T02:50:48	https://hi.wikisource.org/wiki/%E0%A4%B6%E0%A5%8D%E0%A4%B0%E0%A5%87%E0%A4%A3%E0%A5%80%3A%E0%A4%9C%E0%A5%8D%E0%A4%AF%E0%A5%8B%E0%A4%A4%E0%A4%BF%E0%A4%B7	HTTP 404
+2026-12-20T02:50:55	https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/plaintext/sa_aitareyopaniSad.txt	HTTP 404
+2026-12-20T02:50:57	https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/plaintext/sa_atharvaveda.txt	HTTP 404
+2026-12-20T02:50:59	https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/plaintext/sa_bRhadAraNyakopaniSad.txt	HTTP 404
+2026-12-20T02:51:00	https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/plaintext/sa_chAndogyopaniSad.txt	HTTP 404
+2026-12-20T02:51:02	https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/plaintext/sa_kaThopaniSad.txt	HTTP 404
+2026-12-20T02:51:03	https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/plaintext/sa_kenopaniSad.txt	HTTP 404
+2026-12-20T02:51:05	https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/plaintext/sa_muNDakopaniSad.txt	HTTP 404
+2026-12-20T02:51:07	https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/plaintext/sa_praznopaniSad.txt	HTTP 404
+2026-12-20T02:51:08	https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/plaintext/sa_Rgveda.txt	HTTP 404
+2026-12-20T02:51:09	https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/plaintext/sa_zivasaMhitA.txt	HTTP 404
+2026-12-20T02:51:11	https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/plaintext/sa_taittirIyopaniSad.txt	HTTP 404
+2026-12-20T02:51:13	https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/plaintext/sa_AryabhaTIya.txt	HTTP 404
+2026-12-20T02:51:15	https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/plaintext/sa_aSTAGgahRdaya.txt	HTTP 404
+2026-12-20T02:51:16	https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/plaintext/sa_caraka-saMhitA.txt	HTTP 404
+2026-12-20T02:51:18	https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/plaintext/sa_haThayogapradIpikA.txt	HTTP 404
+2026-12-20T02:51:19	https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/plaintext/sa_suzruta-saMhitA.txt	HTTP 404
+2026-12-20T02:51:21	https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/plaintext/sa_kaulajJAnanirNaya.txt	HTTP 404
+2026-12-20T02:51:23	https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/plaintext/sa_kulArNavatantra.txt	HTTP 404
+2026-12-20T02:51:25	https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/plaintext/sa_mahAnirvANatantra.txt	HTTP 404
+2026-12-20T02:51:26	https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/plaintext/sa_paJcatantra.txt	HTTP 404
+2026-12-20T02:51:28	https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/plaintext/sa_rudrayAmala.txt	HTTP 404
+2026-12-20T02:51:29	https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/plaintext/sa_spandakArikA.txt	HTTP 404
+2026-12-20T02:51:31	https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/plaintext/sa_aSTAdhyAyI.txt	HTTP 404
+2026-12-20T02:51:32	https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/plaintext/sa_brahmasUtra.txt	HTTP 404
+2026-12-20T02:51:34	https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/plaintext/sa_mImAMsAsUtra.txt	HTTP 404
+2026-12-20T02:51:35	https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/plaintext/sa_nATyazAstra.txt	HTTP 404
+2026-12-20T02:51:37	https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/plaintext/sa_nyAyasUtra.txt	HTTP 404
+2026-12-20T02:51:39	https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/plaintext/sa_sAMkhyakArikA.txt	HTTP 404
+2026-12-20T02:51:40	https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/plaintext/sa_zivasUtra.txt	HTTP 404
+2026-12-20T02:51:42	https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/plaintext/sa_vaizeSikasUtra.txt	HTTP 404
+2026-12-20T02:51:43	https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/plaintext/sa_arthazAstra.txt	HTTP 404
+2026-12-20T02:51:45	https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/plaintext/sa_mAnasAra.txt	HTTP 404
+2026-12-20T02:51:46	https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/plaintext/sa_mayamata.txt	HTTP 404
+2026-12-20T02:51:48	https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/plaintext/sa_samarAGgaNasUtradhAra.txt	HTTP 404
+2026-12-20T02:51:50	https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/plaintext/sa_bhagavadgItA.txt	HTTP 404
+2026-12-20T02:51:58	https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/plaintext/sa_hitopadeza.txt	HTTP 404
+2026-12-20T02:52:08	https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/plaintext/sa_mahAbhArata.txt	HTTP 404
+2026-12-20T02:52:10	https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/plaintext/sa_mArkaNdeyapurANa.txt	HTTP 404
+2026-12-20T02:57:35	https://archive.org/details/bhavanopanishad	ia: no text layer (_djvu.txt/.txt); OCR hook not run
+2026-12-20T02:57:48	https://archive.org/details/brahmopanishad-pri	ia: no text layer (_djvu.txt/.txt); OCR hook not run
+2026-12-20T02:58:30	https://archive.org/details/bruhadaranyaka-upanishad	ia: no text layer (_djvu.txt/.txt); OCR hook not run
+2026-12-20T02:58:31	https://archive.org/details/bruhadaranyaka	ia: no text layer (_djvu.txt/.txt); OCR hook not run
+2026-12-20T02:58:43	https://archive.org/details/chandogya-upanishad_pri	ia: no text layer (_djvu.txt/.txt); OCR hook not run
+2026-12-20T03:02:34	https://archive.org/download/isaupanishad0000unse/isaupanishad0000unse_djvu.txt	HTTP 403
+2026-12-20T03:03:03	https://archive.org/details/KENOPANISHAD01UPANISHADKENKHAND1.1ACHARYASATYAJITARYA	ia: no text layer (_djvu.txt/.txt); OCR hook not run
+2026-12-20T03:03:24	https://archive.org/details/Untitled1280x7203.78Mbps20190223114715	ia: no text layer (_djvu.txt/.txt); OCR hook not run
+2026-12-20T03:08:51	https://archive.org/details/samaveda-samhita-audio-pri	ia: no text layer (_djvu.txt/.txt); OCR hook not run
+2026-12-20T03:11:15	https://archive.org/details/shukla-yajur-veda_recitation	ia: no text layer (_djvu.txt/.txt); OCR hook not run
+2026-12-20T03:12:06	https://archive.org/details/suklayajurveda_202107	ia: no text layer (_djvu.txt/.txt); OCR hook not run
+2026-12-20T03:12:17	https://archive.org/details/svetasvatara	ia: no text layer (_djvu.txt/.txt); OCR hook not run
+2026-12-20T03:12:29	https://archive.org/details/taiteriya	ia: no text layer (_djvu.txt/.txt); OCR hook not run
+2026-12-20T03:13:27	https://archive.org/details/taittiriya-upanishad-with-shankara-bhashya-and-anandagiri-tika	ia: no text layer (_djvu.txt/.txt); OCR hook not run
+2026-12-20T03:21:17	https://archive.org/details/charudattathorat_20211110	ia: no text layer (_djvu.txt/.txt); OCR hook not run
+2026-12-20T03:22:14	https://archive.org/details/charudatathoratnashiktodaytopics	ia: no text layer (_djvu.txt/.txt); OCR hook not run
+2026-12-20T03:27:01	https://archive.org/details/Bookifcharudattathoratlordvishnubhakta	ia: no text layer (_djvu.txt/.txt); OCR hook not run
+2026-12-20T03:27:30	https://archive.org/details/charudatta-thorat-full-story-tv9-marathi	ia: no text layer (_djvu.txt/.txt); OCR hook not run
+2026-12-20T03:27:33	https://archive.org/details/indian-yogi-mahakavi-lord-vishnu-bhakta-charudatta-dattashraya..the-way-of-akhan	ia: no text layer (_djvu.txt/.txt); OCR hook not run
+2026-12-20T03:28:03	https://archive.org/details/ayurvedathescienceofselfhealingvasantladd._686_E	ia: no text layer (_djvu.txt/.txt); OCR hook not run
+2026-12-20T03:28:42	https://archive.org/details/chapter-5-hindi-translation-of-sri-yogavasistha-maharamayana-of-adikavi-srimadva	ia: no text layer (_djvu.txt/.txt); OCR hook not run
+2026-12-20T03:31:18	https://archive.org/download/dli.ministry.00460/22865.132.G.%2095%282%29_djvu.txt	HTTP 404
+2026-12-20T03:34:10	https://archive.org/details/in.ernet.dli.2015.378803	cleaned too short: 0 chars
+2026-12-20T03:34:15	https://archive.org/details/video-476_202510	ia: no text layer (_djvu.txt/.txt); OCR hook not run
