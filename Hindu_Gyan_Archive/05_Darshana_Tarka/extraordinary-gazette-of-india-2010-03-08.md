@@ -1,0 +1,25 @@
+---
+title: "Extraordinary Gazette of India, 2010-03-08"
+category: "05_Darshana_Tarka"
+author: "Government of India"
+source: "Internet Archive"
+language: "Sanskrit/Hindi"
+script: "Devanagari+IAST"
+source_url: "https://archive.org/details/in.gazette.central.e.2010-03-08.27533"
+verse_count: 4
+sha256: "ffd081513db043f3a289bb26453f2f71043fe5703f7d2f241f9c9829cd932973"
+license_note: "Internet Archive item: check item rights field; queued only when public-domain/open; rights=unspecified"
+---
+
+# Extraordinary Gazette of India, 2010-03-08
+**1.1** रजिस्ट्री He Se एल०-33004/99 azette of REGD. NO. D.L-33004°99 ndia असाधारण EXTRAORDINARY भाग l—Wug 3--उप-खण्ड (ii) PART I]—Section 3—Sub-section (ii) प्राधिकार से प्रकाशित PUBLISHED BY AUTHORITY 466, No. 466] नई दिल्‍ली, सोमवार, मार्च 8, 200/फाल्गुन 7, 93 NEW DELHI, MONDAY, MARCH 8, 2007प%,6ए९५ I7, 93 स्वास्थ्य और परिवार कल्याण मंत्रालय ( आयुर्वेद, योग a प्राकृतिक चिकित्सा, यूनानी, सिद्ध एवं : होस्योपैथी विभाग ) अधिसूचना नई दिल्ली, 4 ard, 200
+*rajisṭrī He Se ela0-33004/99 azette of REGD. NO. D.L-33004°99 ndia asādhāraṇa EXTRAORDINARY bhāga l—Wug 3--upa-khaṇḍa (ii) PART I]—Section 3—Sub-section (ii) prādhikāra se prakāśita PUBLISHED BY AUTHORITY 466, No. 466] naī dil‍lī, somavāra, mārca 8, 200/phālguna 7, 93 NEW DELHI, MONDAY, MARCH 8, 2007pa%,6e95 I7, 93 svāsthya aura parivāra kalyāṇa maṃtrālaya ( āyurveda, yoga a prākṛtika cikitsā, yūnānī, siddha evaṃ : hosyopaithī vibhāga ) adhisūcanā naī dillī, 4 ard, 200*
+
+**1.2** का.आ. 557(3),._ Fas सरकार, भारतीय चिकित्सा कंन्द्रीय परिषद्‌ (निर्वाचन) नियम, 975, के नियम 2 के खंड (घ) द्वारा प्रदत्त शक्तियों का प्रयोग करते हुए इसके साथ संलग्न सारणी के स्तम्भ (3) में उल्लिखित अधिकारी को उक्त सारणी के स्तंभ (2) की तदनुरूप प्रविष्टि में विनिर्दिष्ट राज्य की बाबत, उक्त नियमों के प्रयोजन के लिए एतद्द्वारा रिटर्मिंग अधिकारी नियुक्त करती है, अर्थात्‌ :-- सारणी क्रम राज्य का नाम रिटर्निंग अधिकारी का नाम, सं, पदनाम और पता
+*kā.ā. 557(3),._ Fas sarakāra, bhāratīya cikitsā kaṃndrīya pariṣad‌ (nirvācana) niyama, 975, ke niyama 2 ke khaṃḍa (gha) dvārā pradatta śaktiyoṃ kā prayoga karate hue isake sātha saṃlagna sāraṇī ke stambha (3) meṃ ullikhita adhikārī ko ukta sāraṇī ke staṃbha (2) kī tadanurūpa praviṣṭi meṃ vinirdiṣṭa rājya kī bābata, ukta niyamoṃ ke prayojana ke lie etaddvārā riṭarmiṃga adhikārī niyukta karatī hai, arthāt‌ :-- sāraṇī krama rājya kā nāma riṭarniṃga adhikārī kā nāma, saṃ, padanāma aura patā*
+
+**1.3** श्री महेश सोनी, उप-सचिव, स्वास्थ्य एवं परिवार कल्याण विभाग, ब्लॉक नं. 7, Tat तल, न्यू सचिवालय कार्म्पलेक्स, गांधीनगर-38200 LTR [फा. सं. 09/26/20L0/aTgas डेस्क/सीसी आईएम- निर्वाचन] बी. आनंद, संयुक्त सचिव MINISTRY OF HEALTH AND FAMILY WELFARE (Department of Ayurveda, Yoga and Naturopathy, Unani, Siddha and Homoeopathy) NOTIFICATION New Delhi, the 4th March, 20l0 $.0. 55(E).—In exercise of the powers conferred by clause (d) of rule 2 of the Indian Medicine Central Council (Election) Rules, 975, the Central Government hereby appoints the officer mentioned in column (3) of the Table annexed hereto to be the Returning Officer for the purpose of the said rules in repect of the State mentioned in the corresponding entry in column (2) of the said Table, namely -—
+*śrī maheśa sonī, upa-saciva, svāsthya evaṃ parivāra kalyāṇa vibhāga, blaॉka naṃ. 7, Tat tala, nyū sacivālaya kārmpaleksa, gāṃdhīnagara-38200 LTR [phā. saṃ. 09/26/20L0/aTgas ḍeska/sīsī āīema- nirvācana] bī. ānaṃda, saṃyukta saciva MINISTRY OF HEALTH AND FAMILY WELFARE (Department of Ayurveda, Yoga and Naturopathy, Unani, Siddha and Homoeopathy) NOTIFICATION New Delhi, the 4th March, 20l0 $.0. 55(E).—In exercise of the powers conferred by clause (d) of rule 2 of the Indian Medicine Central Council (Election) Rules, 975, the Central Government hereby appoints the officer mentioned in column (3) of the Table annexed hereto to be the Returning Officer for the purpose of the said rules in repect of the State mentioned in the corresponding entry in column (2) of the said Table, namely -—*
+
+**1.4** तब्ले स्. नमे ओफ़् नो. थे स्तते नमे, देसिग्नतिओन् अन्द् अद्द्रेस्स् ओफ़् थे रेतुर्निन्ग् ओफ़्फ़िचेर् स्ह्रि महेस्ह् सोनि, देपुत्य् सेच्रेतर्य्, हेअल्थ् अन्द् फ़मिल्य् Wएल्फ़रे देपर्त्मेन्त्, ब्लोच्क् नो. ७, ७थ् फ़्लोओर्, नेw सछिवलय चोम्प्लेx, गन्धिनगर्-३८२०० ल्. गुज्रत् [फ़्. नो, अ-०४९/४६/२००/ अयुर्वेद देस्क्/ च्चिम्-एलेच्तिओन्} ब्. अनन्द्, ज्त्. सेच्य्. ९०३घ्२०७० प्रिन्तेद् ब्य् थे मनगेर्, गोवेर्न्मेन्त् ओफ़् इन्दिअ प्रेस्स्, रिन्ग् रोअद्, मयपुरि, नेw देल्हि-२००६४ अन्द् पुब्लिस्हेद् ब्य् थे चोन्त्रोल्लेर् ओफ़् पुब्लिचतिओन्स्, देल्हि-त्००५४
+*TABLE S. Name of No. the State Name, designation and address of the Returning Officer Shri Mahesh Soni, Deputy Secretary, Health and Family Welfare Department, Block No. 7, 7th Floor, New Sachivalaya Complex, Gandhinagar-38200 l. Gujrat [F. No, A-049/46/200/ Ayurveda Desk/ CCIM-Election} B. ANAND, Jt. Secy. 903GH2070 Printed by the Manager, Government of India Press, Ring Road, Mayapuri, New Delhi-20064 and Published by the Controller of Publications, Delhi-t0054*

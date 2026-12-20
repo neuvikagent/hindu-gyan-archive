@@ -1,0 +1,25 @@
+---
+title: "Extraordinary Gazette of India, 2010, No. 3834"
+category: "05_Darshana_Tarka"
+author: "Directorate of Printing, Government of India"
+source: "Internet Archive"
+language: "Sanskrit/Hindi"
+script: "Devanagari+IAST"
+source_url: "https://archive.org/details/in.gazette.e.2010.3834"
+verse_count: 4
+sha256: "a9127f35f1f03641ee2bc2efffd80ceacc21d88ff833dc014b6418abe7cd5224"
+license_note: "Internet Archive item: check item rights field; queued only when public-domain/open; rights=unspecified"
+---
+
+# Extraordinary Gazette of India, 2010, No. 3834
+**1.1** त्फ़्W)७?°ऽग्त् ओ ऽत्^°-३३००४/९९ रेग्द्. नो. द्. ल्.-३३००४/९९ ३Wइय्र्>ज्) एXत्रओर्दिनर्य् म्फ़ुइ—W५ ३—(इ) पर्त् इइ—सेच्तिओन् ३—सुब्-सेच्तिओन् (इ) "स्फ़िफ़िरर्त्र् इफ़् य्स्म्फ़्^र्त् पुब्लिस्हेद् ब्य् औथोरित्य् त्त्. २०४) ^ ,ऽ३४, २०१०/, १९३२ँ न २०४) नेW देल्हि, तुएस्दय्, अप्रिल्२०, २०१०/छैत्र३०, १९३२ wर्w ३फ़्र्र् म्र्^क् « (३त्र्^, म् च्र् फ़फ़े* इइ, फ़्र्च्ग् त्त्^ फ़िर्म् ) ^ फ़्^र्र्फ़्त् , १५ ३^र्, २०१० त्र्र्.एएत्.फ़्र् ३३८(३त्).—^ व्wन् $ ^ न्, Wस् ३,^-Wस् (इ) ३ र्न्फ़्ह्§ ९ ^ २००९ त्फ़् ^त्र्च्त्
+*TfW)7?°'gt o 'T^°-33004/99 REGD. NO. D. L.-33004/99 3WiyR>j) EXTRAORDINARY MFUI—W5 3—(i) PART II—Section 3—Sub-section (i) "SfifiraRTr if ysmf^RT PUBLISHED BY AUTHORITY TT. 204) ^ ,'34, 2010/, 1932~ Na 204) NEW DELHI, TUESDAY, APRIL20, 2010/CHAITRA30, 1932 wrw 3frr mR^k « (3tr^, m cr fafe* ii, frcg tt^ firm ) ^ f^rrft , 15 3^r, 2010 Trr.eET.fr 338(3T).—^ vwn $ ^ n, WS 3,^-WS (i) 3 rnfh§ 9 ^ 2009 Tf ^TRcT*
+
+**1.2** तितेर् ^ व्म्म् ३र्क् र्फ़्फ़्^र् इप्^इउइ ह्^र्-w, र्म् र् य्त्४३फ़्चि*. फ़्फ़ेल्, फ़ेस् त्^ऽ ६Wफ़्]९«४त् फ़्र्^फ़्ल् र्फ़ि ■ब्र्फ़्र्र्ज्र्र् उ म्न्.फ़्^त्. १५७(३४), wरितेर् ९ त्त्त्३, २००९ ^ ^- ११ ३र्फ़्र् १४ र् ;— (इ) इ ! त्त् २.२ (त्३) ३, “फ़्^त्त्फ़् ७क् ^ Wफ़्त् ९४ ;त् फ़्त्७फ़् ^त्त्न्न् » ^ ३फ़्च्त्;त्«त्ल्फ़्७च्त् ^ फ़् । (इइ) १ ] त्च् २.२ (९) र्ऽ, “१%९त् *ज्त्त्त् » ^ त्*त्र् ९७ “फ़्र्^इल् ” ३त्च्तित्^त्त्फ़्^इच्त् १=६०, त् इ (इइइ) १ २ १४ ९७ ल्९^त्न्स्९त् ४ ९, “९१ फ़्-९च्त् ९त् ” त्९ह् ९७- “३^त्ऽ ३फ़्९:७स्फ़्ल्फ़्९एत् फ़्९९त् (इव्) ^ १४ ९७ *९१ ५ ३, “फ़्र्त्त्त्^न्र्’ ७क् ^ W ७४ “त्र्न् ^त्तिन्न् ” ?इ«अ ३त्९:त्९ल्फ़्९च्ल् फ़्=ब्य्, ऽजिल्त्) ऽफ़्* इ
+*titer ^ vmm 3rk rff^R ip^iui h^r-w, rm r yT43fci*. ffel, fes T^' 6Wf]9«4T fr^Fl rfi ■Brfrrjrr u mn.f^T. 157(34), writer 9 ttt3, 2009 ^ ^- 11 3rfr 14 r ;— (i) I ! TT 2.2 (T3) 3, “f^TTf 7K ^ WFT 94 ;t fT7f ^TTnn » ^ 3fcT;T«Tlf7cT ^ f | (ii) 1 ] TC 2.2 (9) r', “1%9T *jttt » ^ T*TR 97 “fr^il ” 3TcTiT^TTf^IcT 1=60, t I (iii) 1 2 14 97 l9^Tns9T 4 9, “91 f-9cT 9T ” T9H 97- “3^T' 3f9:7Sflf9eT f99T (iv) ^ 14 97 *91 5 3, “frTTT^nr’ 7K ^ W 74 “trn ^TTinn ” ?I«a 3T9:T9lf9cl f=by, 'Jilt) 'f* I*
+
+**1.3** [९९. ७४. ११०२४/०१ /२००८-^त्४म्( ३त्त्^फ़्) ] ९त् ३त्र्त्, ७ब्ज्°क्१ ७त्फ़्९९ मिनिस्त्र्य् ओफ़् हेअल्थ् अन्द् फ़मिल्य् Wएल्फ़रे (देपर्त्मेन्त् ओफ़् अयुर्वेद, योग अन्द् नतुरोपथ्य्, उननि, - सिद्ध अन्द् होमोएओपथ्य्) चोर्रिगेन्दुम् नेw देल्हि, थे १५थ् अप्रिल्, २०१० ग्.स्.र्, ३३८(ए). —इन् थे नोतिफ़िचतिओन् ओफ़् थे गोवेर्न्मेन्त् ओफ़् इन्दिअ, इन् थे मिनिस्त्र्य् ओफ़् हेअल्थ् अन्द् फ़मिल्य् Wएल्फ़रे, देपर्त्मेन्त् ओफ़् अयुर्वेद, योग अन्द् नतुरोपथ्य्, उननि, सिद्ध अन्द् होमोएओपथ्य्, नुम्बेर् ग्.स्.र्. १५७ (ए), दतेद् ९थ् मर्छ्, २००९ पुब्लिस्हेद् इन् थे गज़ेत्ते ओफ़् इन्दिअ, पर्त् इइ, सेच्तिओन् ३, सुब्-सेच्तिओन् (इ), दतेद् ९थ् मर्छ्, २००९ अत् पगे १ लन्द् १४:—
+*[99. 74. 11024/01 /2008-^t4M( 3TT^f) ] 9t 3TRT, 7Bj°K1 7Tf99 MINISTRY OF HEALTH AND FAMILY WELFARE (Department of Ayurveda, Yoga and Naturopathy, Unani, - Siddha and Homoeopathy) CORRIGENDUM New Delhi, the 15th April, 2010 G.S.R, 338(E). —In the notification of the Government of India, in the Ministry of Health and Family Welfare, Department of Ayurveda, Yoga and Naturopathy, Unani, Siddha and Homoeopathy, number G.S.R. 157 (E), dated 9th March, 2009 published in the Gazette of India, Part II, Section 3, Sub-section (i), dated 9th March, 2009 at page 1 land 14:—*
+
+**1.4** (इ) फ़ोर् अत् पगे ११, २.२ (ब्) इन्स्तेअद् “मय् बे” थे wओर्द् “स्हल्ल् बे ” इन्सेर्तेद्. (इइ) फ़ोर् अत् पगे ११, २.२ (च्) इन्स्तेअद् “मय् बे” थे wओर्द् “स्हल्ल् बे” इन्सेर्तेद्. (इइइ) फ़ोर् अत् पगे १४ पोइन्त् नो. ४ इन्स्तेअद् ओफ़् थे wओर्द् “ओर् एमैल् ओर् ” थे wओर्द् “अन्द् ” मय् बे इन्सेर्तेद्, (इव्) फ़ोर् अत् पगे १४ पोइन्त् नो. ५ इन्स्तेअद् ओफ़्“मय्बे”थे wओर्द् “स्हल्ल् बे ” इन्सेर्तेद्. [फ़्.नो.क्. ११०२४/१/२००८ द्च्च्(अयुस्ह्)] ब्. अन् अन्द्, ज्त्. सेच्य्. १४५९ ग्१/२०१० प्रिन्तेद् ब्य् थे मनगेर्, गोवेर्न्मेन्त् ओफ़् इन्दिअ प्रेस्स्, रिन्ग् रोअद्, मयपुरि, नेw देल्हि-११००६४ अन्द् पुब्लिस्हेद् ब्य् थे चोन्त्रोल्लेर् ओफ़् पुब्लिचतिओन्स्, देल्हि-! १००५४.
+*(i) For at page 11, 2.2 (b) instead “May be” the word “Shall be ” inserted. (ii) For at page 11, 2.2 (c) instead “May be” the word “Shall be” inserted. (iii) For at page 14 point no. 4 instead of the word “Or email Or ” the word “and ” may be inserted, (iv) For at page 14 point no. 5 instead of“Maybe”the word “Shall be ” inserted. [F.No.K. 11024/1/2008 DCC(AYUSH)] B. AN AND, Jt. Secy. 1459 G1/2010 Printed by the Manager, Government of India Press, Ring Road, Mayapuri, New Delhi-110064 and Published by the Controller of Publications, Delhi-! 10054.*

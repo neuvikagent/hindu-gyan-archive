@@ -1,0 +1,28 @@
+---
+title: "Extraordinary Gazette of India, 2005-10-06"
+category: "05_Darshana_Tarka"
+author: "Government of India"
+source: "Internet Archive"
+language: "Sanskrit/Hindi"
+script: "Devanagari+IAST"
+source_url: "https://archive.org/details/in.gazette.central.e.2005-10-06.29100"
+verse_count: 5
+sha256: "f058608e4c5ca778baee3a876ccdd89964b02b0e80941c7f59ae55babf067f56"
+license_note: "Internet Archive item: check item rights field; queued only when public-domain/open; rights=unspecified"
+---
+
+# Extraordinary Gazette of India, 2005-10-06
+**1.1** oN SR छ 7. REGD. NO. 9. L.-33004/99 Hitad Che Gazette of India असाधारण EXTRAORDINARY भागगा--खण्ड 3--उप-खण्ड (ii) PART Section 3—Sub-section (ii) प्राधिकार से प्रकाशित PUBLISHED BY AUTHORITY सं, 1079] * नई दिल्ली, बृहस्पतिवार, अक्तूबर 6, 2005./आश्विन 14, 1927 No. 1079] NEW DELHI, THURSDAY, OCTOBER 6, 2005/ASVENA 14, 1927 स्वास्थ्य और परिवार कल्याण मंत्रालय ( आयुर्वेद, योग व प्राकृतिक चिकित्सा, यूनानी, सिद्ध एवं होस्योपैथी विभाग ) अधिसूचना नई दिल्‍लो, 3 अक्तूबर, 2005
+*oN SR cha 7. REGD. NO. 9. L.-33004/99 Hitad Che Gazette of India asādhāraṇa EXTRAORDINARY bhāgagā--khaṇḍa 3--upa-khaṇḍa (ii) PART Section 3—Sub-section (ii) prādhikāra se prakāśita PUBLISHED BY AUTHORITY saṃ, 1079] * naī dillī, bṛhaspativāra, aktūbara 6, 2005./āśvina 14, 1927 No. 1079] NEW DELHI, THURSDAY, OCTOBER 6, 2005/ASVENA 14, 1927 svāsthya aura parivāra kalyāṇa maṃtrālaya ( āyurveda, yoga va prākṛtika cikitsā, yūnānī, siddha evaṃ hosyopaithī vibhāga ) adhisūcanā naī dil‍lo, 3 aktūbara, 2005*
+
+**1.2** का.आ. 1470( अ).-केन्द्रीय सरकार, होम्योपैथी केंद्रीय परिषद्‌ (निर्वाचन) नियम, 1975 के नियम 2 के खंड (a) के अनुसरण में, सारणी के स्तंभ (2) में उल्लिखित व्यक्तियों को उक्त सारणी के नीचे स्तंभ (3) की तत्स्थानी प्रविष्टियों में विनिर्दिष्ट राज्यों की बाबत उक्त नियमों के प्रयोजन के लिए रिटर्निंग अधिकारी नियुक्त करती है :-- क्रम सं. . रिटर्निंग अधिकारी का नाम और पदनाम राज्य/राज्यक्षेत्र का नाम (1) © (2) (3)
+*kā.ā. 1470( a).-kendrīya sarakāra, homyopaithī keṃdrīya pariṣad‌ (nirvācana) niyama, 1975 ke niyama 2 ke khaṃḍa (a) ke anusaraṇa meṃ, sāraṇī ke staṃbha (2) meṃ ullikhita vyaktiyoṃ ko ukta sāraṇī ke nīce staṃbha (3) kī tatsthānī praviṣṭiyoṃ meṃ vinirdiṣṭa rājyoṃ kī bābata ukta niyamoṃ ke prayojana ke lie riṭarniṃga adhikārī niyukta karatī hai :-- krama saṃ. . riṭarniṃga adhikārī kā nāma aura padanāma rājya/rājyakṣetra kā nāma (1) © (2) (3)*
+
+**1.3** 1... श्री विजय बी. सक्सेना, उप निदेशक (एचआईबी), गोवा सरकार, - स्वास्थ्य सेवा निदेशालय, सभणजी (गोवा) 2. श्री आर. सी. शर्मा, एच सी एस संयुक्त सचिव (स्वास्थ्य), ae wees, चंडीगढ़ 3. af भबानी शंकर पंडा, . निदेशक (भारतीय चिकित्सा पद्धति एवं होम्योपैथी), | उड़ीसा सरकार, भुवनेश्वर 3002 51/2005 ह है () गोवा चंडीगढ़ डड़ीसा [सं. जैड-28016/9/2003-एच पी सी] | शिव बसंत, संयुक्त सचिव = GAZETTE OF INDIA : EXTRAORDINARY [Part Il-—Sec. 3 60)
+*1... śrī vijaya bī. saksenā, upa nideśaka (ecaāībī), govā sarakāra, - svāsthya sevā nideśālaya, sabhaṇajī (govā) 2. śrī āra. sī. śarmā, eca sī esa saṃyukta saciva (svāsthya), ae wees, caṃḍīgar̤ha 3. af bhabānī śaṃkara paṃḍā, . nideśaka (bhāratīya cikitsā paddhati evaṃ homyopaithī), | ur̤īsā sarakāra, bhuvaneśvara 3002 51/2005 ha hai () govā caṃḍīgar̤ha ḍar̤īsā [saṃ. jaiḍa-28016/9/2003-eca pī sī] | śiva basaṃta, saṃyukta saciva = GAZETTE OF INDIA : EXTRAORDINARY [Part Il-—Sec. 3 60)*
+
+**1.4** 1975, the Cent: . MINISTRY OF HEALTH AND FAMILY WELFARE (Department of Ayurveda, Yoga and Naturopathy, Unani, Siddha and Homoeopathy) NOTIFICATION New Delhi, the 3rd October, 2005 | Government hereby appoints the persons mentioned in the column (2) of the Table below to be the $.0. sfc —In pursuance of clause (d) of rule 2 of the Homoeopathy Central Céuncil lection) Rules, a Returning Offiters for the purpose of the said rules in respect of the States specified in the corresponding entries in the column (3)jof the said Table :— Sl.No. Name and Designation of the Returning Officer Name of State/Union Territory Saas कक | () (2) (3) L Mr] Vijay B, Saxena, Goa Deputy Director (HIB), Goyernment of Goa,
+*1975, the Cent: . MINISTRY OF HEALTH AND FAMILY WELFARE (Department of Ayurveda, Yoga and Naturopathy, Unani, Siddha and Homoeopathy) NOTIFICATION New Delhi, the 3rd October, 2005 | Government hereby appoints the persons mentioned in the column (2) of the Table below to be the $.0. sfc —In pursuance of clause (d) of rule 2 of the Homoeopathy Central Céuncil lection) Rules, a Returning Offiters for the purpose of the said rules in respect of the States specified in the corresponding entries in the column (3)jof the said Table :— Sl.No. Name and Designation of the Returning Officer Name of State/Union Territory Saas kaka | () (2) (3) L Mr] Vijay B, Saxena, Goa Deputy Director (HIB), Goyernment of Goa,*
+
+**1.5** Directorate of Health Services, स्किप \uuay aa 2. जार C. Sharma, HCS Chandigarh Joint Secretary (Health) ¢ UT| Chandigarh 3. Mr/|Bhabani Sankar Panda, Orissa ctor (Indian System of Medicine and Homoeopathy), Dire pe ae ; Government of Orissa, Bhebneshwar. . INo 7. -28016/9/2003-HPCI | SHIV BASANT, Jt. Secy. a by the Manager, Govi. of India Press, Ring Road, Mayapuri, New Delhi-110064 and Published by the Controller of Publications, Delhi-110054.
+*Directorate of Health Services, skipa \uuay aa 2. jāra C. Sharma, HCS Chandigarh Joint Secretary (Health) ¢ UT| Chandigarh 3. Mr/|Bhabani Sankar Panda, Orissa ctor (Indian System of Medicine and Homoeopathy), Dire pe ae ; Government of Orissa, Bhebneshwar. . INo 7. -28016/9/2003-HPCI | SHIV BASANT, Jt. Secy. a by the Manager, Govi. of India Press, Ring Road, Mayapuri, New Delhi-110064 and Published by the Controller of Publications, Delhi-110054.*

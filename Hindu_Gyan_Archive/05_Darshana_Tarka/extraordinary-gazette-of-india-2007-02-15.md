@@ -1,0 +1,31 @@
+---
+title: "Extraordinary Gazette of India, 2007-02-15"
+category: "05_Darshana_Tarka"
+author: "Government of India"
+source: "Internet Archive"
+language: "Sanskrit/Hindi"
+script: "Devanagari+IAST"
+source_url: "https://archive.org/details/in.gazette.central.e.2007-02-15.9235"
+verse_count: 6
+sha256: "47a7094e650ae3f9a43cd34ecf802a4bb5bba0b51fe4032b2e82bc0ea40314c4"
+license_note: "Internet Archive item: check item rights field; queued only when public-domain/open; rights=unspecified"
+---
+
+# Extraordinary Gazette of India, 2007-02-15
+**1.1** रजिस्ट्री He डी" Ter-33004/99 REGD.NO. D. L-33004/99 itd का राजजपन्र Che Gazette of India EXTRAORDINARY भागगा--खण्ड 3--उप-खण्ड (ii) PART H—Section 3—Sub-section (ii) प्राधिकार से प्रकाशित PUBLISHED BY AUTHORITY सं. 67] = : नई दिल्‍ली, बृहस्पतिवार, फरवरी 75, 2007/माघ 26, 928 No. 67] NEW DELHI, THURSDAY, FEBRUARY 5, 2007/MAGHA 26, 928 स्वास्थ्य और परिवार कल्याण मंत्रालय (आयुर्वेद, योग और प्राकृतिक चिकित्सा, यूनानी, सिद्ध तथा होम्योपैथी विभाग ) - अधिसूचना नई दिल्ली, 8 फरवरी, 2007
+*rajisṭrī He ḍī" Ter-33004/99 REGD.NO. D. L-33004/99 itd kā rājajapanra Che Gazette of India EXTRAORDINARY bhāgagā--khaṇḍa 3--upa-khaṇḍa (ii) PART H—Section 3—Sub-section (ii) prādhikāra se prakāśita PUBLISHED BY AUTHORITY saṃ. 67] = : naī dil‍lī, bṛhaspativāra, pharavarī 75, 2007/māgha 26, 928 No. 67] NEW DELHI, THURSDAY, FEBRUARY 5, 2007/MAGHA 26, 928 svāsthya aura parivāra kalyāṇa maṃtrālaya (āyurveda, yoga aura prākṛtika cikitsā, yūnānī, siddha tathā homyopaithī vibhāga ) - adhisūcanā naī dillī, 8 pharavarī, 2007*
+
+**1.2** का.आ. 232( अ ),-केन्द्रीय सरकार, होम्योपैथी केन्द्रीय परिषद्‌ अधिनियम i 973 (973 का 59) की धारा i3 की उप-धारा (2) द्वार प्रदत्त शक्तियों का प्रयोग करते हुए, केन्द्रीय होम्योपैथी परिषद्‌ से परामर्श करने के पश्चात, उक्त अधिनियम कौ दूसरी अनुसूची' में निम्नलिखित और संशोधन करती है, अर्थात्‌ :- उक्त द्वितीय अनुसूची में, Ee" शीर्षक. के अधीन, क्रम संख्यांक 5ग में प्रविष्टियों के पश्चात्‌, निम्नलिखित क्रम संख्या और प्रविष्टियां रखी जाएंगी, अर्थात्‌ :- .
+*kā.ā. 232( a ),-kendrīya sarakāra, homyopaithī kendrīya pariṣad‌ adhiniyama i 973 (973 kā 59) kī dhārā i3 kī upa-dhārā (2) dvāra pradatta śaktiyoṃ kā prayoga karate hue, kendrīya homyopaithī pariṣad‌ se parāmarśa karane ke paścāta, ukta adhiniyama kau dūsarī anusūcī' meṃ nimnalikhita aura saṃśodhana karatī hai, arthāt‌ :- ukta dvitīya anusūcī meṃ, Ee" śīrṣaka. ke adhīna, krama saṃkhyāṃka 5ga meṃ praviṣṭiyoṃ ke paścāt‌, nimnalikhita krama saṃkhyā aura praviṣṭiyāṃ rakhī jāeṃgī, arthāt‌ :- .*
+
+**1.3** Ci) (2) i a ee OE oe ee क्च्च्क “a (क) हेमचन्द्राचाय बैचलर ऑफ होम्योपेिथिक ... -बी.एच.एम.एस. ४. 3I-92-2004 उत्तरी गुजरात विश्वविद्यालय, =. मेडिसिन Ce . (ग्रेडेड) से” wet (गुजशैत) (ग्रेडेड डिग्री ) [सं. आर-3040/7/2006-एच.डी. तक. ]. ais सैम्युअल, संयुक्त सचिव टिप्पण :-मूल अधिसूचना भारत के राजपत्र, भाग गा, खंड tA तारीख 28 दिसम्बर, 973 को प्रकाशित की गई थी और इसमें अंतिम संशोधन तारीख 2: नवम्बर, 2006 को का.आ. (890(H) के द्वांरा किया गया था ।
+*Ci) (2) i a ee OE oe ee kccka “a (ka) hemacandrācāya baicalara ऑpha homyopeithika ... -bī.eca.ema.esa. 4. 3I-92-2004 uttarī gujarāta viśvavidyālaya, =. meḍisina Ce . (greḍeḍa) se” wet (gujaśaita) (greḍeḍa ḍigrī ) [saṃ. āra-3040/7/2006-eca.ḍī. taka. ]. ais saimyuala, saṃyukta saciva ṭippaṇa :-mūla adhisūcanā bhārata ke rājapatra, bhāga gā, khaṃḍa tA tārīkha 28 disambara, 973 ko prakāśita kī gaī thī aura isameṃ aṃtima saṃśodhana tārīkha 2: navambara, 2006 ko kā.ā. (890(H) ke dvāṃrā kiyā gayā thā |*
+
+**1.4** फ़े ५४ गि/२००७ (३) २ थे गज़ेत्ते ओफ़् इन्दिअ: एXत्रओर्दिनर्य् मिनिस्त्र्य् ओफ़् हेअल्थ् अन्द् फ़मिल्य् Wएल्फ़रे । (देपर्त्मेन्त् ओफ़् अयुर्वेद, योग अन्द् नतुरोपथ्य्, उननि, सिद्ध अन्द् होमोएओपथ्य्) नोतिफ़िचतिओन् ‘ नेw देल्हि, थे ८थ् फ़ेब्रुअर्य्, २००७ ५.०. २३२(ए).—इन् एxएर्चिसे ओफ़् थे पोwएर्स् चोन्फ़ेर्रेद् ब्य् सुब्-सेच्तिओन् (२) ओफ़् सेच्तिओन् ४३ ओफ़् थे होमोएओपथ्य् चेन्त्रल् चोउन्चिल् अच्त्, ९७३ (५९ ओफ़् ९७३), थे चेन्त्रल् गोवेर्न्मेन्त्, अफ़्तेर् चोन्सुल्तिन्ग् थे चेन्त्रल् चोउन्चिल् ओफ़् होमोएओपथ्य्, हेरेब्य् मकेस् थे फ़ोल्लोwइन्ग् फ़ुर्थेर् अमेन्द्मेन्त् इन् थे सेचोन्द् स्छेदुले तो थे सैद् अच्त्, नमेल्य् :—ँ
+*Fe 54 GI/2007 (3) 2 THE GAZETTE OF INDIA: EXTRAORDINARY MINISTRY OF HEALTH AND FAMILY WELFARE | (Department of Ayurveda, Yoga and Naturopathy, Unani, Siddha and Homoeopathy) NOTIFICATION ‘ New Delhi, the 8th February, 2007 5.0. 232(E).—In exercise of the powers conferred by sub-section (2) of Section 43 of the Homoeopathy Central Council Act, 973 (59 of 973), the Central Government, after consulting the Central Council of Homoeopathy, hereby makes the following further amendment in the Second Schedule to the said Act, namely :—~*
+
+**1.5** In the said Second Schedule, under the heading “GUJARAT” after the entries in serial number 5C, the following serial number and entries shall! be inserted, namely -— () 0) 0) ७) “5C (a) Hemchandracharya Bachelor of B.HM.S. From 3-22-2004 North Gujarat University, Homocopathic (Graded) Patan (Gujarat) Medicine and Surgery (Graded Degree) [No. R-I3040/7/2006-HD. Tech.} VERGHESE SAMUEL, Jt. Secy. Note :—The principal notification was published in the Gazette of India, Part Il, Section l, vide No. 76 dated 28th December, {973 and last amended vide 5.0, No. l890(E) dated 2nd November, 2006.
+*In the said Second Schedule, under the heading “GUJARAT” after the entries in serial number 5C, the following serial number and entries shall! be inserted, namely -— () 0) 0) 7) “5C (a) Hemchandracharya Bachelor of B.HM.S. From 3-22-2004 North Gujarat University, Homocopathic (Graded) Patan (Gujarat) Medicine and Surgery (Graded Degree) [No. R-I3040/7/2006-HD. Tech.} VERGHESE SAMUEL, Jt. Secy. Note :—The principal notification was published in the Gazette of India, Part Il, Section l, vide No. 76 dated 28th December, {973 and last amended vide 5.0, No. l890(E) dated 2nd November, 2006.*
+
+**1.6** oe ee ज्ज- -- a a _ a peepee ee Printed by the Manager, Govt. of India Press, Ring Road, Mayapuri, New Delhi-0064 and Published by the Controller of Publications, Delhi-i0054. [Part IISc. 300] .
+*oe ee jja- -- a a _ a peepee ee Printed by the Manager, Govt. of India Press, Ring Road, Mayapuri, New Delhi-0064 and Published by the Controller of Publications, Delhi-i0054. [Part IISc. 300] .*
