@@ -1,0 +1,40 @@
+---
+title: "21 12 A Shandilya Bhakti Sutra With Svapneshvar Bhashya Manuscripts By I AM VISIONARY TUNES"
+category: "05_Darshana_Tarka"
+author: "I_AM_VISIONARY_TUNES"
+source: "Internet Archive"
+language: "Sanskrit/Hindi"
+script: "Devanagari+IAST"
+source_url: "https://archive.org/details/2112AShandilyaBhaktiSutraWithSvapneshvarBhashyaManuscriptsByIAMVISIONARYTUNES"
+verse_count: 9
+sha256: "319fbab34d80c3b17a27557f0585c2e53f415875d680fa294fa0ac60d2b3b1c9"
+license_note: "Internet Archive item: check item rights field; queued only when public-domain/open; rights=unspecified"
+---
+
+# 21 12 A Shandilya Bhakti Sutra With Svapneshvar Bhashya Manuscripts By I AM VISIONARY TUNES
+**1.1** श० 110 ए 11ह्रिःञ९11. अव प्रमदे वंश्चीस्वभे व रिया श डिल्यरात्‌ साथमासाव्य 11९1} रिति २॥ स ं 0 य्‌ टिक्सयेवज वाधिसनि ल्योदििः लन लन पनेननि क नीय (4 धियये [तल बहू 3 नमनिरेपिरस्तिणततर त स १3] एला दव र उपाधि ^ त्रसं ख 17 सग {सखुड््‌वस हाल ्यलिद 4. ५ समनी | तानूल्न (सा य सहर त्र ला एन कालकरणाल्युश्य 1नद(वतिल न चेल्मज्ञाने वे य्यय्यं व स्पा १ स॑ १ | करणर. यापो भयज्ञान्‌ व ८ चुरवेपि 4गृरूरिणञ्ञानस(्छन सरायभि साम वुमन चालने छत ग्यनसाननिद्टति रभिवुदाकयः 1 जतावेयवा -सकारणता स क्तेपरञेतात्यत्यसं्स बाभन विच कुत्‌ स्तेरवटे येभ्य स्यादतः स॑ज्ञायत्तपि कायं सेततयाकारणसत्ताबो धयत 1 व
+*śa0 110 e 11hriḥña911. ava pramade vaṃścīsvabhe va riyā śa ḍilyarāt‌ sāthamāsāvya 1191} riti 2|| sa ṃ 0 y‌ ṭiksayevaja vādhisani lyodiiḥ lana lana panenani ka nīya (4 dhiyaye [tala bahū 3 namanirepirastiṇatatara ta sa 13] elā dava ra upādhi ^ trasaṃ kha 17 saga {sakhuḍ‌vasa hāla yalida 4. 5 samanī | tānūlna (sā ya sahara tra lā ena kālakaraṇālyuśya 1nada(vatila na celmajñāne ve yyayyaṃ va spā 1 sa̭ 1 | karaṇara. yāpo bhayajñān‌ va 8 curavepi 4gṛrūriṇaññānasa(chana sarāyabhi sāma vumana cālane chata gyanasānanidṭati rabhivudākayaḥ 1 jatāveyavā -sakāraṇatā sa kteparañetātyatyasaṃsa bābhana vica kut‌ steravaṭe yebhya syādataḥ sa̭jñāyattapi kāyaṃ setatayākāraṇasattābo dhayata 1 va*
+
+**1.2** व तराव्वेसत्यसवः संग्यनाधिसगवान्वाररायण; कवचिदपि | नजस्तछ ट सलत्यतनचरृशातार्थत्‌0मे। तस्ेन्नय (५ [स्याधिका स य्‌ 1 ( 0 नन्वेमाालार्थो ९ पयमधिकाराथेनोनतयाये; आनं्तश्यिनस्वा (६ दुमा मयत्यर्थः य्‌ खसामानस्य यस्‌ | "भिज्ञारयाविचारश यतेय व यसम -चराशुर^्तिरपाया ९ न्धरश्यजीवाध्य चासावे कराः? श्वर स्मश्र तिये का तियेभिकरः ४ न्य सं स 411 व एतेनः युभत्यसतथोगय) ललपियोगिश्रेलय्छताधीन गिकन्येोन्याश्विवरे छि विनिर स्ते१ स्वम ( त तीव्यग्योनुण वात्‌ 3 व य प ।९रने स्तद्‌ चज्र॑तिये तिये भियेव व
+*va tarāvvesatyasavaḥ saṃgyanādhisagavānvārarāyaṇa; kavacidapi | najastacha ṭa salatyatanacarṛśātārthat‌0me| tasennaya (5 [syādhikā sa y‌ 1 ( 0 nanvemāālārtho 9 payamadhikārāthenonatayāye; ānaṃtaśyinasvā (6 dumā mayatyarthaḥ y‌ khasāmānasya yas‌ | "bhijñārayāvicāraśa yateya va yasama -carāśura^tirapāyā 9 ndharaśyajīvādhya cāsāve karāḥ? śvara smaśra tiye kā tiyebhikaraḥ 4 nya saṃ sa 411 va etenaḥ yubhatyasatathogaya) lalapiyogiśrelaychatādhīna gikanyeonyāśvivare chi vinira ste1 svama ( ta tīvyagyonuṇa vāt‌ 3 va ya pa |9rane stad‌ cajra̭tiye tiye bhiyeva va*
+
+**4.4** > १ स निट्रवोनसर्यरद्‌ ति चिरदयवं सेश्वर क ६4
+*> 1 sa niṭravonasaryarad‌ ti ciradayavaṃ seśvara ka 64*
+
+**1.4** ० ध 0.44: धयः नि स्येवभरेविये)गितयेो (9 नै-चास्य चि्दराल ताजरावाविखय "धर्भिच्छै तियो मा भि ना नाधिकृरण्यनजस १ धरामाश्य॑यःट्टे सन्य म भरि॥अनुनोनानिनेजीवेग्रदप्रवियेगवऽवभिसित्तासे मान ख चाके परेद्‌ाधि करणः ज्रम रवाना १ णब्रह्यववअट्वनीव्‌भतियाशिकधर्भिः माम॒स ६ तदट॒रवानुसधावृः ध८-ए<८ (&६/ शा चावेदा नेल सधात्त्वातूय्य साना (८ 1 योब्बष्य सा स 1 ्क्स्वात्‌ तत्स च्ासमाने सचताकर त्वे पौरमार्थिकःसि नसि सधर्नपद्खादीजौअतःकरणथा (14 | तद्वलखण्युकतेरथुस्णार्थन्नसगतनिरेजनचश्र वि विरेधात।
+*0 dha 0.44: dhayaḥ ni syevabhareviye)gitayeo (9 nai-cāsya cidarāla tājarāvāvikhaya "dharbhicchai tiyo mā bhi nā nādhikṛraṇyanajasa 1 dharāmāśya̭yaḥṭṭe sanya ma bhari||anunonāninejīvegradapraviyegava'vabhisittāse māna kha cāke pared‌ādhi karaṇaḥ jrama ravānā 1 ṇabrahyavavaaṭvanīv‌bhatiyāśikadharbhiḥ māma̱sa 6 tadaṭa̱ravānusadhāvṛḥ dha8-e<8 (&6/ śā cāvedā nela sadhāttvātūyya sānā (8 1 yobbaṣya sā sa 1 ksvāt‌ tatsa cāsamāne sacatākara tve pauramārthikaḥsi nasi sadharnapadkhādījauataḥkaraṇathā (14 | tadvalakhaṇyukaterathusṇārthannasagatanirejanacaśra vi viredhāta|*
+
+**1.5** ५२५ मर्यभरावान्नासिधेः11न नकन छिन्त चेतन्यविवृ्ायावस्यसयावंलुसधातृच्वनो सिशिष्रसयात्‌॥अे तः करेन वन्नानेचयाऽधदिननं विवृध्य ये।(त चंतद्य''आनचिन्तमि। भ्यचखिनते 1 िकलयासधिषतिचेन्च।९कण्स द्‌ हितवा पिजीवरएद्ट्थैः1) अवं चनेति थ व सेतेविचेव॥ यनचेवन्वनिथ्यारला जीवभावः तत्छ्यंमेव्‌(चेवन्यजीवरु्टेन ऽस्मा न्रिवि वदित त्िसवा्टन्य क्चेवन्येदुखालुखधान्िनिन सििः॥८दुरबालुखधतेदचिग्येवेविनिवए किषतेतगकेढ कोाठ़वेननष्छस्मा "@ 7
+*525 maryabharāvānnāsidheḥ11na nakana chinta cetanyavivṛāyāvasyasayāvaṃlusadhātṛcvano siśiṣrasayāt‌||ae taḥ karena vannānecayā'dhadinanaṃ vivṛdhya ye|(ta caṃtadya''ānacintami| bhyacakhinate 1 ikalayāsadhiṣaticenca|9kaṇsa d‌ hitavā pijīvaraedṭthaiḥ1) avaṃ caneti tha va seteviceva|| yanacevanvanithyāralā jīvabhāvaḥ tatchyaṃmev‌(cevanyajīvaruṭena 'smā nrivi vadita tisavāṭanya kcevanyedukhālukhadhāninina siiḥ||8durabālukhadhatedacigyevevinivae kiṣatetagakeḍha koāṭha़venanaṣchasmā "@ 7*
+
+**1.6** रिभाणसभानेपरिभाणःजतयितेति व च्चिर भतिबेबपेस 4 नुटस्यायुधिःज गा भं स्छानीयभिप्तिनेतनस्वै 1.0 (1 एवे चदयचेरेलाथीः। ¦ सिन भिति मनर रिरार-यन्तावूटर्त चे गिवेरभेरर्न्वरस्य्नयेख.1रदवरस्यत्‌ा + व या चेते(खयण्युपेतेनवग्यविरिकभेदेनेनयक्षटख । अ येन साभ्येनसा ~ न रसरयालुद्यं भयकातरः मङ्कशषस्यादितिवा। नाद्यः। इदा षनेः॥ (41 स [उर 'जतस्यव्वर व र त। सयेतस्यस्वा न व भेदश्वरादिरषिःश्नतिभरारयती म गेदवेधगास्वस्मान्नसवभवतेा विषा गणभिविं 1 शश्र उन्म विरेदचनश्ररणि)
+*ribhāṇasabhāneparibhāṇaḥjatayiteti va ccira bhatibebapesa 4 nuṭasyāyudhiḥja gā bhaṃ schānīyabhiptinetanasvai 1.0 (1 eve cadayacerelāthīḥ| ¦ sina bhiti manara rirāra-yantāvūṭarta ce giverabherarnvarasynayekha.1radavarasyat‌ā + va yā cete(khayaṇyupetenavagyavirikabhedenenayakṣaṭakha | a yena sābhyenasā ~ na rasarayāludyaṃ bhayakātaraḥ maṅkaśaṣasyāditivā| nādyaḥ| idā ṣaneḥ|| (41 sa [ura 'jatasyavvara va ra ta| sayetasyasvā na va bhedaśvarādiraṣiḥśnatibharārayatī ma gedavedhagāsvasmānnasavabhavateā viṣā gaṇabhiviṃ 1 śaśra unma viredacanaśraraṇi)*
+
+**1.7** रे । लाः 1.1.11 144. )( 2 अध्रवासागण्टारेषेगेःि ठ ८ रिववामनः | गिफलमाहादाड ४ सोटमानन्यश्युदानामोए। ९ लाय द्तीशानामानाकरयवभिनाम्‌ ५ यथादिविना्भ | यप्ाकामार्चिार्चिनाम्‌ यप्राधराधश्छनायमाकाष्तमयोधिना म्‌ & काय "गक = क न्‌ न धर स= ध 1 5 । ॐ ॑ «> न 4471 " ऋ न = ५, । । । नतिश्चीयतरविनाबःनस्म्ादसाधारण अल गयो योरेकवा रः 01 तयेवोपास्थूमि तिप [संहररेवधाद्नदनञ लेव भूमाल्याल्> उपाल्िवकृदेवे शकर्तं कद टि < ९
+*re | lāḥ 1.1.11 144. )( 2 adhravāsāgaṇṭāreṣegeḥi ṭha 8 rivavāmanaḥ | giphalamāhādāḍa 4 soṭamānanyaśyudānāmoe| 9 lāya dtīśānāmānākarayavabhinām‌ 5 yathādivinābha | yapākāmārciārcinām‌ yaprādharādhaśchanāyamākāṣtamayodhinā m‌ & kāya "gaka = ka n‌ na dhara sa= dha 1 5 | oṃ ̭ «> na 4471 " ṛ na = 5, | | | natiścīyataravinābaḥnasmādasādhāraṇa ala gayo yorekavā raḥ 01 tayevopāsthūmi tipa [saṃhararevadhādnadanaña leva bhūmālyāl> upālivakṛdeve śakartaṃ kada ṭi < 9*
+
+**1.8** १: तन्न = =-= क षते ~ ठ । न + = 1 =: = क च " च ~र - # "< भ ~ क ` --- ् शाकाय. त इव र ह -- ॥ ध ध नरा रा न दवान 1 1 प्ण. ¢ रणकरण्णा धिषा चस्य कत्चज्जु स्तितच ४ 1 यो सामाना 1क्चिच्‌।ध्तीयखंड ते! अ्षिवेपश्राण (सिते (1 11 वि श धमृतदति'विमयेदियना भिद लंभलनलेखर ९ एण स दियुःपंवरिवयाःगखादान विसर्गानंदार््डश्वनिवयाः। ४, ॥ ( (दयष्रवापिताः(रयायष्याजरसवध बाटरल्यालणस ह < = ¢ = ¶ - ६५ जवमृख्याणलिगानेतव्‌ गोषासाते विष्याद>
+*1: tanna = =-= ka ṣate ~ ṭha | na + = 1 =: = ka ca " ca ~ra - # "< bha ~ ka ` ---  śākāya. ta iva ra ha -- || dha dha narā rā na davāna 1 1 pṇa. ¢ raṇakaraṇṇā dhiṣā casya katcajju stitaca 4 1 yo sāmānā 1kcic‌|dhtīyakhaṃḍa te! aṣivepaśrāṇa (site (1 11 vi śa dhamṛtadati'vimayediyanā bhida laṃbhalanalekhara 9 eṇa sa diyuḥpaṃvarivayāḥgakhādāna visargānaṃdārḍaśvanivayāḥ| 4, || ( (dayaṣravāpitāḥ(rayāyaṣyājarasavadha bāṭaralyālaṇasa ha < = ¢ = ¶ - 65 javamṛkhyāṇaligānetav‌ goṣāsāte viṣyāda>*
+
+**1.9** [) न $ लादहनागात ५ सल ण धवल घ्ाणक्व ब्रलमात्रपरवु नीवाःदुषरमष्वदःब्रललि गाज्नीवकियज्रख्योः सरि गतः €< अद्रदभाणे
+*[) na $ lādahanāgāta 5 sala ṇa dhavala ghāṇakva bralamātraparavu nīvāḥduṣaramaṣvadaḥbralali gājnīvakiyajrakhyoḥ sari gataḥ €< adradabhāṇe*
