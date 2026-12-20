@@ -1,0 +1,40 @@
+---
+title: "batukabhairavapanjara-CGV-SDPB-0883"
+category: "04_Tantra_Agama"
+author: "Chunilal Gandhi Vidyabhavan Surat"
+source: "Internet Archive"
+language: "Sanskrit/Hindi"
+script: "Devanagari+IAST"
+source_url: "https://archive.org/details/batukabhairavapanjara-CGV-SDPB-0883"
+verse_count: 9
+sha256: "43faae2e525c1d66b4754c9dfd92bbcb0740a6461575fba6a32b4381190fa2ad"
+license_note: "Internet Archive item: check item rights field; queued only when public-domain/open; rights=unspecified"
+---
+
+# batukabhairavapanjara-CGV-SDPB-0883
+**1.1** # 1 | | ॥ | {6} | ॥। 117 1 = ॥ ^ ` । = | ह । । #, # 1: < | ५ 9, | | ३.८ | (क । ] | म | | ॥ 9१ |. 71 || द अ 1 (९ (१ मि ४ ॥ ॥\' १ (च # न्ग ॥ _ + 4 + ५ ॥ ¢ = 1 1 । ®= 3 न { दन्यनन्द ~ ~ ॥ । ल । ^. ग है | न्धि 0) द, 1 ५, 4 ५ 11 +: > 0 ग्म क, ध न ह ^ । = च 3 ्, ५ इद्त १॥ ॥ ॥ ज ऋ शि । | 1 | न ॥-१ ह, + ॥ = । ॥ ` ६ | त # १ । ॥‰\॥ वि # ¢ | ने 4 १) 8 (~) 401 16 060 | । ॥ अद । यं 9.१ नि व न्न * त १ | ५१ ह ~ 1 ॥। ¢ ५ | | ॥। , | ५ । । ¢ ॥., "1 [९१ ~ ५। ~ | + | ( ५ ठि | ॥ि ४ | 1 # ४ ( # । 4 वि ॥ । |; ५ ( न | १. र ५. । । ॥ | | ५ ॥ ॥ । ॥ + ~ „ == | | | | | ॥ \- इदः ~ . ह. + ॥ ॥ = |) ५3 ॥ | 1 | 6 | ` - 1 | 1 ५ | || ॥ म 8 । 1 - | | । ॥ ॥ 5) [र पि ४ भौर + कः ¢) प ५७
+*# 1 | | || | {6} | ||| 117 1 = || ^ ` | = | ha | | #, # 1: < | 5 9, | | 3.8 | (ka | ] | ma | | || 91 |. 71 || da a 1 (9 (1 mi 4 || ||\' 1 (ca # nga || _ + 4 + 5 || ¢ = 1 1 | ®= 3 na { danyananda ~ ~ || | la | ^. ga hai | ndhi 0) da, 1 5, 4 5 11 +: > 0 gma ka, dha na ha ^ | = ca 3 , 5 idta 1|| || || ja ṛ śi | | 1 | na ||-1 ha, + || = | || ` 6 | ta # 1 | ||‰\|| vi # ¢ | ne 4 1) 8 (~) 401 16 060 | | || ada | yaṃ 9.1 ni va nna * ta 1 | 51 ha ~ 1 ||| ¢ 5 | | ||| , | 5 | | ¢ ||., "1 [91 ~ 5| ~ | + | ( 5 ṭhi | ||i 4 | 1 # 4 ( # | 4 vi || | |; 5 ( na | 1. ra 5. | | || | | 5 || || | || + ~ „ == | | | | | || \- idaḥ ~ . ha. + || || = |) 53 || | 1 | 6 | ` - 1 | 1 5 | || || ma 8 | 1 - | | | || || 5) [ra pi 4 bhaura + kaḥ ¢) pa 57*
+
+**1.2** = न 4 १ ॥” ` ~- ए ॥ ए + ह ॥ [च । 4 १1 ऋऋ ५१ ॥ ॥ [~ == । 1 । । । # कः ॥। । # न ~ ~ 9 1 र 5 ५ = ५ ॥ | ष नं # ॥ क | # 1 ॥. |. १९ | । | + # ध + ‰ =< । । क = 1 „च ` च | नये % ॥ 0 ष्ट१ ७ ॥ ~ = 1 ( 1 - ॥ । ४ [ ५ ऋ ^ ` "न 1 ४ ‹ "ऋ 1 चय । | 1 ४. | ने कि "कचा ॥ च्छ # + [| 4 । = 801... 79/१1. 1 &। 4 # ॥\ ॥ व 9. = 3. ~ क ; ॥ ` = + - नन्व ना क + य, 8 ` कि = = > ॥ | नु > = 2. = न 0 (नु नकन 9 च क 1. व . ५ कन. र क उ ह्यः क ॐ काः
+*= na 4 1 ||” ` ~- e || e + ha || [ca | 4 11 ṛṛ 51 || || [~ == | 1 | | | # kaḥ ||| | # na ~ ~ 9 1 ra 5 5 = 5 || | ṣa naṃ # || ka | # 1 ||. |. 19 | | | + # dha + ‰ =< | | ka = 1 „ca ` ca | naye % || 0 ṣṭa1 7 || ~ = 1 ( 1 - || | 4 [ 5 ṛ ^ ` "na 1 4 ‹ "ṛ 1 caya | | 1 4. | ne ki "kacā || ccha # + [| 4 | = 801... 79/11. 1 &| 4 # ||\ || va 9. = 3. ~ ka ; || ` = + - nanva nā ka + ya, 8 ` ki = = > || | nu > = 2. = na 0 (nu nakana 9 ca ka 1. va . 5 kana. ra ka u hyaḥ ka oṃ kāḥ*
+
+**1.५** # > ह ` शः न्क्ष 1 व्व क त = अ च = ४“ क 95" = ल +" स क = 9. == ह - 1 ~~ नक ~ कर ॥ # ।. क ज) कन्पैनीं + कक "कनः अ ॥ 9 - त क त 1 2 ऋ 1 = |) ह -4 ॥ ` । ॥ । | १ । न [ ऋ ` क #, क । । ~= त ब्म न्यो र् छ $ ~ 9 = २ = क #) 3 1 0 १ रणी भ मि == ` ज क्ष 91 ` ऋन्ी ॥ न ह % =
+*# > ha ` śaḥ nkṣa 1 vva ka ta = a ca = 4“ ka 95" = la +" sa ka = 9. == ha - 1 ~~ naka ~ kara || # |. ka ja) kanpainīṃ + kaka "kanaḥ a || 9 - ta ka ta 1 2 ṛ 1 = |) ha -4 || ` | || | | 1 | na [ ṛ ` ka #, ka | | ~= ta bma nyo r cha $ ~ 9 = 2 = ka #) 3 1 0 1 raṇī bha mi == ` ja kṣa 91 ` ṛnī || na ha % =*
+
+**1.4** ऋ ( । ॥ | (ऋ | | - (. = ॥॥ र । = 778. र 4 ध १, | [| र न ह! 8 १ 6 क~ । ॥ ह ४ ॥। | । 1 4, 1 / | । ^ ४ (117 ४ 140. 1 ॥ | ह {ण 4 । १४६१ | । श्रीबरकमेरवा यय पेःश्रीपा वे्युबाच' देवरेश्भे ।इरेवसेसारपियकारणा) त।१न२३२क स्या च्यक येत्तानिमयापं 9 काचे भप्प्रा । पाय दिकसेतेःस्वेयेःपर्नोद्वमे प्रा र नोपेरपेश्वी२मद्‌ दः विनाशानोसर्क्छेष। नवार दरसेशो तिकरेटेवे स्य सुर्ययवापङ्‌-।॥ ॐ एनानेषशं ८.५८ किनियीभवेन्‌। सवेष | ट तेरेदी पम नसं र नेदिनि" चिनोपेनएपारंचतःमे | +
+*ṛ ( | || | (ṛ | | - (. = |||| ra | = 778. ra 4 dha 1, | [| ra na ha! 8 1 6 ka~ | || ha 4 ||| | | 1 4, 1 / | | ^ 4 (117 4 140. 1 || | ha {ṇa 4 | 1461 | | śrībarakameravā yaya peḥśrīpā veyubāca' devareśbhe |irevasesārapiyakāraṇā) ta|1na232ka syā cyaka yettānimayāpaṃ 9 kāce bhapprā | pāya dikaseteḥsveyeḥparnodvame prā ra noperapeśvī2mad‌ daḥ vināśānosarkcheṣa| navāra daraseśo tikareṭeve sya suryayavāpaṅ‌-||| oṃ enāneṣaśaṃ 8.58 kiniyībhaven‌| saveṣa | ṭa teredī pama nasaṃ ra nedini" cinopenaepāraṃcataḥme | +*
+
+**1.5** ४ 1 1 7 ॥- 15 कात पथरः।श्रबर्‌केन्‌ ||. (६ दवण) बीन नेरी दश्चनःशऊॐ५,४द्‌। 2५] निक) के॥ ममसकलक)मनापि ड येने चि नियोगः अद्ध प्रव्यो ड मदहसद्स्तेर ऊवेशोमे 4/4 | मोन मय्‌ होदरथेरी (ष्िःभ स प्रीशानभेरवायनभोनें मः9 द्धी धराकश्चतमुर्चेभूनेरस्यो दिष्येस्लथाः प्रतय ॥ = + अ > क " ॥, भ # च, | र" (५ ~ 1 । [ ॐ. जी ती | ^ की # & का ७. ह । ति । १. ` 6 । । ॥ क ८ १ प #। > = 1 "षः 4 + 1 +~ | | त ह क 4 च + | ४ ` .पवेगेधं १ परथेनेरमा
+*4 1 1 7 ||- 15 kāta patharaḥ|śrabar‌ken‌ ||. (6 davaṇa) bīna nerī daścanaḥśaūoṃ5,4d‌| 25] nika) ke|| mamasakalaka)manāpi ḍa yene ci niyogaḥ addha pravyo ḍa madahasadstera ūveśome 4/4 | mona may‌ hodaratherī (ṣiḥbha sa prīśānabheravāyanabhoneṃ maḥ9 ddhī dharākaścatamurcebhūnerasyo diṣyeslathāḥ prataya || = + a > ka " ||, bha # ca, | ra" (5 ~ 1 | [ oṃ. jī tī | ^ kī # & kā 7. ha | ti | 1. ` 6 | | || ka 8 1 pa #| > = 1 "ṣaḥ 4 + 1 +~ | | ta ha ka 4 ca + | 4 ` .pavegedhaṃ 1 paratheneramā*
+
+**1.6** \९ नेभनेकपाकिने रय सेशे | | अभाव्वेयःरश्यपेफ़वे नेमे पपरश्ेयरैर नेरगोन्चमेवेशेषें खाना ४५ येः. एव पनेरमास्वय रहिस । + 9 क्र २ ॥ 1 ८ रक्‌ ष्ट | । | 1 | | क शै । भ ् नू क ॐ र क = क ध गी तौ नि - न । च ह च्व ` # + । च ॥, १ # नन १ ~ क 1.9 + न (2. 1.1 # + # ~ + 3 । ; क ऋ * | ॥ ह र॑ = षु + क ए थ र मि १ { _,° भ ` § ह ब र । "~ ष्व च 1 = ` छ ॥॥ न्क भना न @ ~ ए | च । | [+ 2 1 न ॥ 9 = | 4 १ ग ङ ।* ् छ ¢ ~ [क ज बै । = =+ [ १ च = | कन्य), कक = (4 बयं = „= ४ "ह 4 ॥. ॥ भ) क, वि ४ ष्क ¶ ४ व्व = ॥ ।# ४, - । ऋं | रं "= ॥ >| ४ ^ । 4 ` + । 1 नि र ज ग्ण ना = ज | % ॥ ॥ क ० 1 दिषो । # ऋ कान ४ | डो, रः ४ } + व ष्क ध््~ ~, = क क्र ® ट ॥ [म = ए सै ्ण्ञ्करै १ = उ ्का- =- 4. = न + यसकरौ रै [अ
+*\9 nebhanekapākine raya seśe | | abhāvveyaḥraśyapefave neme paparaśeyaraira neragoncameveśeṣeṃ khānā 45 yeḥ. eva paneramāsvaya rahisa | + 9 kra 2 || 1 8 rak‌ ṣṭa | | | 1 | | ka śai | bha  nū ka oṃ ra ka = ka dha gī tau ni - na | ca ha cva ` # + | ca ||, 1 # nana 1 ~ ka 1.9 + na (2. 1.1 # + # ~ + 3 | ; ka ṛ * | || ha ra̭ = ṣu + ka e tha ra mi 1 { _,° bha ` § ha ba ra | "~ ṣva ca 1 = ` cha |||| nka bhanā na @ ~ e | ca | | [+ 2 1 na || 9 = | 4 1 ga ṅa |*  cha ¢ ~ [ka ja bai | = =+ [ 1 ca = | kanya), kaka = (4 bayaṃ = „= 4 "ha 4 ||. || bha) ka, vi 4 ṣka ¶ 4 vva = || |# 4, - | ṛṃ | raṃ "= || >| 4 ^ | 4 ` + | 1 ni ra ja gṇa nā = ja | % || || ka 0 1 diṣo | # ṛ kāna 4 | ḍo, raḥ 4 } + va ṣka dh~ ~, = ka kra ® ṭa || [ma = e sai ṇñkarai 1 = u kā- =- 4. = na + yasakarau rai [a*
+
+**1.7** "¶ न क्कः [1 ; + 3, प्र 1# +: ए "* ५ ~~ "छक्र क्राम ध ऋ ^ 9» कि { +> ५ 3 क क न =, न नन्व 4 ह ॥ 3 ५ „ भ अ न | । नी ष # ह त (~, = व हि ई | र | छ ४५ ॥ ,- १, च ~¬ 4 ॥ = ज ध ¢+ त १ ॥ ॥ ^ ^ य स . 4 8 ष्क 2 ¬ न. ४ ` छ. = ~ 3 । ५ स # र | ज 4 ॥ इ ष ॥ । 4 ॥ # श ॥ ननः | ,> ॥ 1 त ॥ > ` अ क च क कः ३ = | ~ ~ ४ कि - । ष्व नि _ = ~, - 1४ (४ ५१, क. ब्र । ॥ । । रि - ण्ह क न + °. † 4 कक = किन ~ 0 ¢ । | नन । = ~ ` >) +$, 4 1 ६ = 1 ~ + @ ~ > # >
+*"¶ na kkaḥ [1 ; + 3, pra 1# +: e "* 5 ~~ "chakra krāma dha ṛ ^ 9» ki { +> 5 3 ka ka na =, na nanva 4 ha || 3 5 „ bha a na | | nī ṣa # ha ta (~, = va hi ī | ra | cha 45 || ,- 1, ca ~¬ 4 || = ja dha ¢+ ta 1 || || ^ ^ ya sa . 4 8 ṣka 2 ¬ na. 4 ` cha. = ~ 3 | 5 sa # ra | ja 4 || i ṣa || | 4 || # śa || nanaḥ | ,> || 1 ta || > ` a ka ca ka kaḥ 3 = | ~ ~ 4 ki - | ṣva ni _ = ~, - 14 (4 51, ka. bra | || | | ri - ṇha ka na + °. † 4 kaka = kina ~ 0 ¢ | | nana | = ~ ` >) +$, 4 1 6 = 1 ~ + @ ~ > # >*
+
+**1.1** प १ च =, + ५
+*pa 1 ca =, + 5*
+
+**1.9** 0 द 4 + । # क | [१ [न ॥ ह व १ न जि 1 ~ + ॥ ग म 4 ~ ह ` क) कक अ । ८ =-= --- ~ न्द गे ५.१! ॥ । ४ ४“ =| = ज्य 7 मनोह 6 क १ # 2८71 ४ १81,
+*0 da 4 + | # ka | [1 [na || ha va 1 na ji 1 ~ + || ga ma 4 ~ ha ` ka) kaka a | 8 =-= --- ~ nda ge 5.1! || | 4 4“ =| = jya 7 manoha 6 ka 1 # 2871 4 181,*
