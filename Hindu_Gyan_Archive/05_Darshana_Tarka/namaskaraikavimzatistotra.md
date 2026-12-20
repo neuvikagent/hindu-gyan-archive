@@ -1,0 +1,31 @@
+---
+title: "Namaskaraikavimzatistotra"
+category: "05_Darshana_Tarka"
+author: ""
+source: "GRETIL"
+language: "Sanskrit"
+script: "IAST+Devanagari"
+source_url: "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/plaintext/sa_namaskAraikaviMzatistotra.txt"
+verse_count: 6
+sha256: "0a71f8c4b486f5be75c1777eebc6f3f0c9f768876487e1d67ebf48e218608208"
+license_note: "GRETIL e-text: reference/research use with attribution; underlying edition rights as in source header"
+---
+
+# Namaskaraikavimzatistotra
+**1.1** एकविंशतिस्तोत्र नमस् तारे तुरे वीरे क्षणद्युतिनिभेक्षणे / त्रैलोक्यनाथवक्त्राब्जविकसत्केसरोद्भवे // नेव्स्_१ नमस् शान्तसरच्चन्द्रसंपूर्णपटलानने / तारे सहस्रविकल्पप्रहसत्किरणोज्ज्वले // नेव्स्_२ नमः कनकनीलाब्जपाणिपद्मविभूषिते / दानवीर्यतपःक्षान्तितितिक्षाध्यानगोचरे // नेव्स्_३ नमस् तथागतोष्णीषविजयानन्तचारिणि / अशेषपारमिताप्राप्तजिनपुत्रनिषेविते // नेव्स्_४ नमस् तुत्तारहूंकारपूरिताशादिगन्तरे / सप्तलोकक्रमाक्रान्ता अशेषाकर्षणक्षणे // नेव्स्_५
+*ekaviṃśatistotra namas tāre ture vīre kṣaṇadyutinibhekṣaṇe / trailokyanāthavaktrābjavikasatkesarodbhave // nevs_1 namas śāntasaraccandrasaṃpūrṇapaṭalānane / tāre sahasravikalpaprahasatkiraṇojjvale // nevs_2 namaḥ kanakanīlābjapāṇipadmavibhūṣite / dānavīryatapaḥkṣāntititikṣādhyānagocare // nevs_3 namas tathāgatoṣṇīṣavijayānantacāriṇi / aśeṣapāramitāprāptajinaputraniṣevite // nevs_4 namas tuttārahūṃkārapūritāśādigantare / saptalokakramākrāntā aśeṣākarṣaṇakṣaṇe // nevs_5*
+
+**1.2** नमः शक्रनरब्रह्ममरुद्विश्वेश्वरार्चिते / भूतवेतालगन्धर्वगणपुरस्कृते // नेव्स्_६ नमस् त्रत्रित्रिफट्कारे परमन्त्रप्रमर्दनि / प्रत्यालीढपादन्यासे शिखिज्वालाकुलोज्ज्वले // नेव्स्_७ नमस् तुरे महाघोरे मारवीरविनाशनि / भृकुटीकृतवक्त्राब्जसर्वदुष्टनिसूदनि // नेव्स्_८ नमस् त्रिरत्नमुद्राङ्के हृद्याङ्गुलिविभूषिते / भूषिताशेषदिक्चक्रनिकरे सुकुलाकुले // नेव्स्_९ नमः प्रमुदिताटोपमुकुटाक्षिप्तसारिणि / हसत्प्रहसत्तुत्तारे मारलोकभयंकरि // नेव्स्_१०
+*namaḥ śakranarabrahmamarudviśveśvarārcite / bhūtavetālagandharvagaṇapuraskṛte // nevs_6 namas tratritriphaṭkāre paramantrapramardani / pratyālīḍhapādanyāse śikhijvālākulojjvale // nevs_7 namas ture mahāghore māravīravināśani / bhṛkuṭīkṛtavaktrābjasarvaduṣṭanisūdani // nevs_8 namas triratnamudrāṅke hṛdyāṅgulivibhūṣite / bhūṣitāśeṣadikcakranikare sukulākule // nevs_9 namaḥ pramuditāṭopamukuṭākṣiptasāriṇi / hasatprahasattuttāre māralokabhayaṃkari // nevs_10*
+
+**1.3** नमः समन्तभूपालापातालाकर्षणक्षणे / भृकुटिकृतहूंकारे सर्वापदविमोचनि // नेव्स्_११ नमः शिखण्डखण्डेन्दुमुकुटाभरणोज्ज्वले / अमिताभतथाभारे भास्वरे किरणध्रुवे // नेव्स्_१२ नमः करतलाघातचरणाहतभूतले / भृकुटिकृतहूंकारसप्तपातालनाशिनि // नेव्स्_१३ नमः कल्पान्तहुतभुग्ज्वालामालान्तरे स्थिते / आलीढमुदिताबद्धरिपुचक्रविनाशिनि // नेव्स्_१४ नमः शिवे शुभे शान्ते शान्तनिर्वाणगोचरे / स्वाहा प्रणम्य संयुक्ते महापातकनाशिनि // नेव्स्_१५
+*namaḥ samantabhūpālāpātālākarṣaṇakṣaṇe / bhṛkuṭikṛtahūṃkāre sarvāpadavimocani // nevs_11 namaḥ śikhaṇḍakhaṇḍendumukuṭābharaṇojjvale / amitābhatathābhāre bhāsvare kiraṇadhruve // nevs_12 namaḥ karatalāghātacaraṇāhatabhūtale / bhṛkuṭikṛtahūṃkārasaptapātālanāśini // nevs_13 namaḥ kalpāntahutabhugjvālāmālāntare sthite / ālīḍhamuditābaddharipucakravināśini // nevs_14 namaḥ śive śubhe śānte śāntanirvāṇagocare / svāhā praṇamya saṃyukte mahāpātakanāśini // nevs_15*
+
+**1.4** नमः प्रमुदिताबद्धरिपुगात्रप्रभेदनि / दशाक्षरपादन्यासे विद्याहुंकारदीपिते // नेव्स्_१६ नमस् तुरे पादाघाते हुंकारकारजीविते / मेरुमण्डलकैलाशभूवनत्रयचारणि // नेव्स्_१७ नमः सुरासराकारहरिणीककरे स्थिते / हरद्विरुक्तफट्कार अशेषविशनाशिनि // नेव्स्_१८ नमः सुरगणयक्षासुरकिन्नरसेविते / आबद्धमुदिताभोगकरि दुःस्वप्ननाशिनि // नेव्स्_१९ नमश् चन्द्रार्कसंपूर्ण नयनद्युतिस्वभास्वरे / तार द्विरुक्तोत्तारे विषमज्वलनाशिनि // नेव्स्_२०
+*namaḥ pramuditābaddharipugātraprabhedani / daśākṣarapādanyāse vidyāhuṃkāradīpite // nevs_16 namas ture pādāghāte huṃkārakārajīvite / merumaṇḍalakailāśabhūvanatrayacāraṇi // nevs_17 namaḥ surāsarākārahariṇīkakare sthite / haradviruktaphaṭkāra aśeṣaviśanāśini // nevs_18 namaḥ suragaṇayakṣāsurakinnarasevite / ābaddhamuditābhogakari duḥsvapnanāśini // nevs_19 namaś candrārkasaṃpūrṇa nayanadyutisvabhāsvare / tāra dviruktottāre viṣamajvalanāśini // nevs_20*
+
+**1.5** नमस् त्रितलविन्यासे शिवशक्तिसमन्विते / ग्रहवेतालयक्षाद्यनाशनि प्रवरे तुरे // नेव्स्_२१ मन्त्रमूलम् इदं स्तोत्रं नमस्कारैकविंशति / यः पठेत् प्रायशो धीमान् देव्या भक्तिसमन्वितः // १ सो ऽयं वा प्रातर् उत्थाय स्मरेत् सर्वाभयप्रदं / सर्वपापप्रशमनं सर्वदुर्गतिनाशनम् // २ अभिषिक्तोभय तूर्णं अस्मिन् महत्ताम् आसाद्य / विषं तस्य महाघोरं स्मरणात् प्रलयं यान्ति // ३ ग्रहज्वलविषार्तानाम् अन्येषां चैव सत्वानाम् / पुत्रकामो लभेत् पुत्रं सर्वकामान् अवाप्नोति // ४
+*namas tritalavinyāse śivaśaktisamanvite / grahavetālayakṣādyanāśani pravare ture // nevs_21 mantramūlam idaṃ stotraṃ namaskāraikaviṃśati / yaḥ paṭhet prāyaśo dhīmān devyā bhaktisamanvitaḥ // 1 so 'yaṃ vā prātar utthāya smaret sarvābhayapradaṃ / sarvapāpapraśamanaṃ sarvadurgatināśanam // 2 abhiṣiktobhaya tūrṇaṃ asmin mahattām āsādya / viṣaṃ tasya mahāghoraṃ smaraṇāt pralayaṃ yānti // 3 grahajvalaviṣārtānām anyeṣāṃ caiva satvānām / putrakāmo labhet putraṃ sarvakāmān avāpnoti // 4*
+
+**1.6** सप्ताभिर् जिनकोटिभिः सो ऽन्ते बौद्धपदं व्रजेत् / स्थावरं वाथ जङ्गमं साड् इदं पीडम् एव च // ५ परमार्तिविनाशनं द्वित्रिसप्ताभिवर्तिनाम् / धनकामो लभेद् धनं न विघ्नैः प्रतिहन्यते // ६ इति श्रीसंयक्संबुद्धवैरोचनभाषितं भगवत्यार्यतारदेव्या नमस्कारैकविंशतिस्तोत्रं संपूर्णं समाप्तं // शुभम् //
+*saptābhir jinakoṭibhiḥ so 'nte bauddhapadaṃ vrajet / sthāvaraṃ vātha jaṅgamaṃ sāḍ idaṃ pīḍam eva ca // 5 paramārtivināśanaṃ dvitrisaptābhivartinām / dhanakāmo labhed dhanaṃ na vighnaiḥ pratihanyate // 6 iti śrīsaṃyaksaṃbuddhavairocanabhāṣitaṃ bhagavatyāryatāradevyā namaskāraikaviṃśatistotraṃ saṃpūrṇaṃ samāptaṃ // śubham //*
