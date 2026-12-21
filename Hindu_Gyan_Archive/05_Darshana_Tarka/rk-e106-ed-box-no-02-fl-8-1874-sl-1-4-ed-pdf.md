@@ -1,0 +1,28 @@
+---
+title: "RK-E106-ED-BOX NO-02-Fl-8-1874-Sl-1-4-ED.pdf"
+category: "05_Darshana_Tarka"
+author: "Karnataka State Archives"
+source: "Internet Archive"
+language: "Sanskrit/Hindi"
+script: "Devanagari+IAST"
+source_url: "https://archive.org/details/karnataka-state-archives-RGVlcGFrMTA3Njg2-RGVlcGFrMQ"
+verse_count: 5
+sha256: "ff8edaae7f10236dce476d6938269fbf4eb275974313613e897a14dace5b004c"
+license_note: "Internet Archive item: check item rights field; queued only when public-domain/open; rights=unspecified"
+---
+
+# RK-E106-ED-BOX NO-02-Fl-8-1874-Sl-1-4-ED.pdf
+**1.1** फ़ेते अw ३. सिअ एग् बुए प सच् सेन्त् स्छर्€ २६ स्रेए ल्ल् ८१५ ७ अए ४ ४ ಷಲ ४, स्य् २८ “ स्त्पच्ते फ़ो Wओ यि तो अ प न्क् सेच्रेतर्य् तो छेफ़् ‘उम्म् म्नुस्नोन् एत् { न् न् ४% गेनेरल् देपर्त्मेन्त् ( २ रेए दतेद् ಸ फोत् मिए सिओ ओए ओर्त ँ स्स् « दे पत्छेद् नु क् न्य् ‘ ओय् एने रेचुएग् अय : अ “ग्य् =: ३ ) पे = स्न् ; इ _ सक् नो ಹಾ [अए अ ಸಿಂ २७ एअ ब्र् ಕಾ अ wए पि ಕ್‌ ಲ सोदस् पो + प गेए चे न्न् २ अ अएद् ओन् अ * फ़्रेw एसे लोए लेए अएस् “त् सय् फ़ेअर् ಮ <= ಸ लेए च्ले
+*Fete Aw 3. Sia EG Bue pa Sac sent Schar€ 26 Sree LL 815 7 ae 4 4 ಷಲ 4, Sy 28 “ Stpacte fo Wo YI To a Pa Nk Secretary to Chef ‘UMM MNUSNON ET { N N 4% General Department ( 2 ree Dated ಸ phot mie SIO oe Orta ~ ss « De patched Nu K Ny ‘ oY ene Recueg Aya : A “Gy =: 3 ) Pe = SN ; i _ sak No ಹಾ [ae A ಸಿಂ 27 ea BR ಕಾ a we pI ಕ್‌ ಲ sodas po + pA gee Ce NN 2 a aed ON a * Frew ese Loe Lee aes “t say fear ಮ <= ಸ LEE Cle*
+
+**1.2** २ वे व्य् मए स्बे ँ हw गे च्फ़्” तिए ४२ १४ फ़् अओअ ल् होएस् ) > गिन् च्य् ४ ದವ च्लेए लेस् र, अब्च् प्ले च्च् फ़ोत् अए; च् “अए य् पे अस्. हे प्त् २ ಥಯ इज़् एप् ओए लेस् प्प्स् प्फ़् / च न् प् ते र्य् फ़ोस् प्फ़् मे ल च्ज़्. च्फ़् त्पो लो स्स्, ७ प्रेज़् वेरे ४ अले स्फ़् ओर्य् ओए ओए प्स् ಓರ್‌ ತ ४७७ मल् ल्ह्च्. व्द् द्पि लेक्, इरि प्स् गेस् ವ लो अरो- wए त्व् १२० तेच् चे बेस् ಹ್‌ स्सिस् चे ओर् अ . [रौल् ते थे रेस् ವ बिल् मेच् चिस् च्ल् अले ग्, बे अय् ओए हw अच् छे ग्प्स् ओफ़् एx हेए फ़ोउ ल्फ़् Wर् एए चे इ हेएज़्ಮಾ म्त् चे ग्रेते सेन् फ़ोर् बे ले च्रे पिए चे Wए. इ. स्ल् च्सु बे लिब् चोएस्, Wस् अ लु इद् ले गे अए येल्ल च्लेए हे मोस् तिइए © फ़ोर् हिस् ग्र्र्
+*2 Ve VY Mae SBE ~ haw Ge CF” tie 42 14 f aoa L HOES ) > Gin cy 4 ದವ Clee Les ra, abc ple Cc fot ae; c “Ae y Pe as. HE pT 2 ಥಯ iz EP Oe LES pps PF / Ca N p Te Ry fos PF me La CZ. cf TPO LO SS, 7 Prez vere 4 Ale Sf Ory Oe oe Ps ಓರ್‌ ತ 477 Mal lhc. Vd dpi Lek, IRI ps Ges ವ lo Aro- we tv 120 tec CE Bes ಹ್‌ SSIS CE or a . [raul te the RES ವ Bil Mec cis cL ale g, Be ay oe haw aC Che gps of Ex hee fou LF WR ee Ce i Heezಮಾ MT Ce Grete sen for BE Le Cre Pie CE We. i. SL CSU BE lib Coes, Ws a LU id Le Ge ae Yella Clee he Mos tiie © for his Grr*
+
+**1.3** लिए देत् पोए एए ಗೌಳ से य पेएस् पे फ़ेए x ೨೭ ಲಲ ३” ल् ले बेए = । x Wस् ಎ, २७% ಣ್‌? ೫ WW ब्य् व् २ ಫೌ - { + “ एन्च्लोस्य्रेस् नो गेनेरल् नि ೫ ಭಾ £ १५७५ नो ७ ¥ फ़ेउद् ४/१० तल् ७४ - ४ £७ ओस् ओय्, हेल ग. के स्य् ऽ ब & एत् व्(र् < त्रोम् २ मेग् फ़् अए ಲ ರ್‌ क़ो “ँसेरेतर्य् तो छिएफ़् चोम्मिस्सिओनेर्, ओए “-—-—-% देपुर्त्मेन्त् लत्च* य्फ़् ँ ३ = ಗ್‌ चपत् हेद् तेचेइरेद् ४ ९ एए न् ँ रेनेरल् नो, ८५८ जेत्स्” पस्स् अए, “ಡೌ पो एय् ग्त् अफ़ेर् अ, क्र् x न्स् ल्मोरेरिने
+*Lie Det Poe ee ಗೌಳ Se ya Pees PE FEE x ೨೭ ಲಲ 3” L Le BEE = | x Ws ಎ, 27% ಣ್‌? ೫ WW By v 2 ಫೌ - { + “ ENCLOSYRES NO General Ni ೫ ಭಾ £ 1575 No 7 ¥ FEUD 4/10 TAL 74 - 4 £7 os OY, Hela Ga. ke sy ' ba & ET V(r < trom 2 meg F Ae ಲ ರ್‌ qo “~seretary to Chief Commissioner, oe “-—-—-% Depurtment latca* YF ~ 3 = ಗ್‌ capat hed teceired 4 9 ee N ~ reneral No, 858 Jets” PASS Ae, “ಡೌ po ey gt afer A, KR x NS Lmorerine*
+
+**1.4** अ ४ फ़्ह् अ ವ मोअ, प्न् हे ओए = पप् हेस् गेए. होग् ब्चअ ल्च्द् लिरे ४ ಕ: ज़ोर् Wइ एए इ अ एएए प प चेल् पेए ಹ एएक् (बर् अलोए, १८ पेन्से ४९७५ ँ ) फ़्स् सिए थे ब्रेच्क् ओफ़् रेल् लेअ, ತ ल्£४त् ल्य्ते? ಗಂ २ ४ इए ६ सेएलेय् उर् ल्र् छ् चोर्स्स्स्स्सेद् तेम् ७ १) ज़ि ೪ नित्य् लो तेस् को २ ४ फ़्ल् प्स् ते पेए ब्प् एत् उन्च्लेअन् (फ़ोने ओफ़् हे गोएरिन्ग् उले ऐर्चेल् मो अत् अते होर, प्ब् १० प्ल् ೭೭ १८೫೫१, फ़्र्रे बे अ इले ०२ एतेर्स् लिसे एन्त् फ़ोर् हे । प्य् अल् लि प्र्चेलेन्र्स्, चिस् २० लते ७२६१ चुएएचेल् — ओव् बेत् दल् अद् अत्रिइचेर्.तेच्ल् थरिउतेचिवर्य् , एए अ रेग् अले न्रोउएदिओस् फ़वे रेरे लेए वि एएल्स्, दिएत् अन् १ लिबेल् wएए एर् च्लेस्त्ग् एए एस् ह्त्, तेस्: पि एस् पो छिए तिप्पेए अ अएफ़िउअत्ँ ब्ज़् अफ़्फ़्लेअल्स्न् फ़ोर् ये बि ल्य् (के छेफ़् च्सि ಲಗಂ १ दिव् एन्तेरिच् ओय् हे
+*A 4 fH A ವ Moa, PN he oe = pap HES Gee. Hog BCAA Lcd lire 4 ಕ: Zor Wi EE i A eee pa pa cel pee ಹ Eek (bar aloe, 18 pense 4975 ~ ) fs Sie The Breck of REL Lea, ತ L£4t Lyte? ಗಂ 2 4 ie 6 Seeley Ur LR Ch Corsssssed tem 7 1) Zi ೪ nity Lo tes ko 2 4 Fl PS Te pee bp eT unclean (Fone of he Goering ule Aircel Mo at ATE Hora, pb 10 pL ೭೭ 18೫೫1, frre be a ile 02 eters Lise ent for He | py al Li prcelenrs, cis 20 Late 7261 cueecel — OV BET dal ad Atriicer.tecl thariutecivary , ee a reg ale Nrouedios fave rere lee vi eels, Diet An 1 Libel wee er clestg EE Es HT, Tes: Pi Es Po Chie Tippee a Aefiuat~ bz afflealsn for Ye Bi Ly (Ke Chef Csi ಲಗಂ 1 div enteric oy he*
+
+**1.5** ये ओए १. त्फ़्. पेएस् थे च्र्च्लेलेन्ग् अय् दे ७ अ ७ ‘ ल एल्लो न्य् एह् सुल् ऐ चिए अस्: त्र् हे, लेत्, योउस् इन् अ ल्द् चेए जोये. “२७१ एए प्ग् उए ज् ४२% ४ अम् र्ग् ले - च्ल्च् २९ रो ७४ , ये इ ४ © एन्च्लोसुरेस् नो ಅಥ अओ ५ — चिस् ते, Wअ मतेस्, १५-३ हो १५७४ हे प्र ज़ेए २क् अल् एद् पो उफ़् - फ़्र् अअ अ एए ದೊ त्न्त् ಲೋಟ ४७” ಎ೭ एस् पे ಗೊ ते
+*Ye oe 1. TF. Pees the Crcleleng ay De 7 a 7 ‘ La ello NY eh sul Ai Cie as: tr he, Let, Yous IN A LD cee Joye. “271 ee PG ue J 42% 4 am RG Le - CLC 29 ro 74 , ye i 4 © ENCLOSURES NO ಅಥ ao 5 — Cis Te, WA Mates, 15-3 Ho 1574 he pra zee 2k AL ED po uF - fr aa a Ee ದೊ tnt ಲೋಟ 47” ಎ೭ ES pe ಗೊ TE*
