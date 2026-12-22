@@ -1,0 +1,25 @@
+---
+title: "Extraordinary Gazette of India, 2010-10-13"
+category: "05_Darshana_Tarka"
+author: "Government of India"
+source: "Internet Archive"
+language: "Sanskrit/Hindi"
+script: "Devanagari+IAST"
+source_url: "https://archive.org/details/in.gazette.central.e.2010-10-13.21825"
+verse_count: 4
+sha256: "9f8859ffc1aa3f84617e88bd0341a713917f6664e72c449f66e69d5608c74669"
+license_note: "Internet Archive item: check item rights field; queued only when public-domain/open; rights=unspecified"
+---
+
+# Extraordinary Gazette of India, 2010-10-13
+**1.1** रजिस्ट्री सं० So एल०-33004/99 Aitcad Chi _REGD.NO.D. L33004/99 राजपतन्र Che Gazette of India असाधारण EXTRAORDINARY भाग [WIS 3--उप-खण्ड (ii) PART Il—Section 3—Sub-section (ii) प्राधिकार से प्रकाशित PUBLISHED BY AUTHORITY सं. 243] No. 2443| स्वास्थ्य और परिवार कल्याण मंत्रालय [ आयुर्वेद, योग व प्राकृतिक चिकित्सा, यूनानी, सिद्ध एवं होम्योपैथी ( आयुष ) विभाग ] अधिसूचना नई दिल्‍ली, 3 अक्तूबर, 200 का.आ. 2548(अ).---कंन्द्रीय सरकार, भारतीय चिकित्सा केन्द्रीय परिषद्‌ (निर्वाचन) नियमावली, ।975 के नियम 2 के खण्ड (घ) द्वारा प्रदत्त शक्तियों का प्रयोग करते हुए इसके साथ संलग्न सारणी के स्तंभ (3) में उल्लिखित अधिकारी को उक्त सारणी के स्तंभ (2) की तदनुरूप प्रविष्टि में विनिर्दिष्ट राज्य की बाबत, उक्त नियमों के प्रयोजनार्थ एतद्द्वारा रिटर्निंग अधिकारी नियुक्त करती है, अर्थात्‌ :--
+*rajisṭrī saṃ0 So ela0-33004/99 Aitcad Chi _REGD.NO.D. L33004/99 rājapatanra Che Gazette of India asādhāraṇa EXTRAORDINARY bhāga [WIS 3--upa-khaṇḍa (ii) PART Il—Section 3—Sub-section (ii) prādhikāra se prakāśita PUBLISHED BY AUTHORITY saṃ. 243] No. 2443| svāsthya aura parivāra kalyāṇa maṃtrālaya [ āyurveda, yoga va prākṛtika cikitsā, yūnānī, siddha evaṃ homyopaithī ( āyuṣa ) vibhāga ] adhisūcanā naī dil‍lī, 3 aktūbara, 200 kā.ā. 2548(a).---kaṃndrīya sarakāra, bhāratīya cikitsā kendrīya pariṣad‌ (nirvācana) niyamāvalī, |975 ke niyama 2 ke khaṇḍa (gha) dvārā pradatta śaktiyoṃ kā prayoga karate hue isake sātha saṃlagna sāraṇī ke staṃbha (3) meṃ ullikhita adhikārī ko ukta sāraṇī ke staṃbha (2) kī tadanurūpa praviṣṭi meṃ vinirdiṣṭa rājya kī bābata, ukta niyamoṃ ke prayojanārtha etaddvārā riṭarniṃga adhikārī niyukta karatī hai, arthāt‌ :--*
+
+**1.2** सारणी ee wana — feta अधिकारी का नाम; vam और पता a) 2) (3) |. | हरियाणा... श्री आर. के. सपड़ा, आई.एफ.एस. , महानिदेशक, आयुष, हरियाणा । [फा. सं. ए-। ]09/6/200/आयुर्वेद डेस्क/सीसीआईएम-निर्वाचन/ पार्ट] डी. डी. शर्मा, संयुक्त सचिव 40I7 GI/200 नई दिल्‍ली, बुधवार, अक्तूबर 43, 20:0/amfvart 27, 932 NEW DELHI, WEDNESDAY, OCTOBER 3, 20I0/ASVINA 2I, [932 _ MINISTRY OF HEALTH AND FAMILY WELFARE [Department of Ayurveda, Yoga and Naturopathy, Unani, Siddha and Homoeopathy (AYUSH)
+*sāraṇī ee wana — feta adhikārī kā nāma; vam aura patā a) 2) (3) |. | hariyāṇā... śrī āra. ke. sapar̤ā, āī.epha.esa. , mahānideśaka, āyuṣa, hariyāṇā | [phā. saṃ. e-| ]09/6/200/āyurveda ḍeska/sīsīāīema-nirvācana/ pārṭa] ḍī. ḍī. śarmā, saṃyukta saciva 40I7 GI/200 naī dil‍lī, budhavāra, aktūbara 43, 20:0/amfvart 27, 932 NEW DELHI, WEDNESDAY, OCTOBER 3, 20I0/ASVINA 2I, [932 _ MINISTRY OF HEALTH AND FAMILY WELFARE [Department of Ayurveda, Yoga and Naturopathy, Unani, Siddha and Homoeopathy (AYUSH)*
+
+**1.3** नोतिफ़िचतिओन् नेw देथि, थे इ३थ् ओच्तोबेर्, २०० स्.ओ. २५४८(ए).—-इन् एxएर्चिसे ओफ़् थे पोwएर्स् चोन्फ़ेर्रेद् ब्य् च्लौसे (द्) ओफ़् रुले २ ओफ़् थे इन्दिअन् मेदिचिने चेन्त्रल् चोउन्चिल् (एलेच्तिओन्) रुलेस्, ९७५, थे चेन्त्रल् गोवेर्न्मेन्त् हेरेब्य् अप्पोइन्त्स् थे ओफ़्फ़िचेर् मेन्तिओनेद् इन् चोलुम्न् (३) ओफ़् थे तब्ले अन्नेxएद् हेरेतो तो बे थे रेतुर्निन्ग् ओफ़्फ़िचेर् फ़ोर् थे पुर्पोसे ओफ़् थे सैद् रुलेस् इन् रेस्पेच्त् ओफ़् थे स्तते मेन्तिओनेद् इन् थे चोर्रेस्पोन्दिन्ग् एन्त्र्य् इन् चोलुम्न् (२) ओफ़् थे सैद् तब्ले, नमेल्य् ;—-
+*NOTIFICATION New Dethi, the I3th October, 200 S.O. 2548(E).—-In exercise of the powers conferred by clause (d) of rule 2 of the Indian Medicine Central Council (Election) Rules, 975, the Central Government hereby appoints the officer mentioned in column (3) of the Table annexed hereto to be the Returning Officer for the purpose of the said rules in respect of the State mentioned in the corresponding entry in column (2) of the said Table, namely ;—-*
+
+**1.4** तब्ले स्ल्.नो, नमे ओफ़् थे नमे, देसिग्नतिओन् अन्द् अद्द्रेस्स् स्तते ओफ़् थे रेतुर्निन्ग् ओफ़्फ़िचेर् () (२) (८) ल्. हर्यन स्ह्रि र्.क्. सप्र, इ.फ़्.स्., दिरेच्तोर् गेनेरल्, अयुस्ह्, हर्यन. [फ़्. नो. अ-ल्०]९/६/२०!०/अयुर्वेद देस्क्/च्चिम्-एलेच्तिओन्/ पर्त्} द्. द्. स्हर्म, ज्त्. सेच्य्. प्रिन्तेद् ब्य् थे मनगेर्, गोवेर्न्मेन्त् ओफ़् इन्दिअ प्रेस्स्, रिन्ग् रोअद्, मयपुरि, नेw देल्हि-इ । ००६४ अन्द् पुब्लिस्हेद् ब्य् थे चोन्त्रोल्लेर् ओफ़् पुब्लिचतिओन्स्, देल्हि-]!००५४.
+*TABLE Sl.No, Name of the Name, designation and address State of the Returning Officer () (2) (8) L. Haryana Shri R.K. Sapra, I.F.S., Director General, AYUSH, Haryana. [F. No. A-L0]9/6/20!0/Ayurveda Desk/CCIM-Election/ Part} D. D. SHARMA, Jt. Secy. Printed by the Manager, Government of India Press, Ring Road, Mayapuri, New Delhi-I | 0064 and Published by the Controller of Publications, Delhi-]!0054.*
