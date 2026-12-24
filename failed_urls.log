@@ -16072,3 +16072,369 @@
 2026-12-24T19:53:49	https://archive.org/download/dli.ministry.30633/13095.8574%20-%20%28part-1%29_djvu.txt	HTTP 404
 2026-12-24T19:53:52	https://archive.org/download/dli.ministry.27074/12295.10055-%20%28part-1%29_djvu.txt	HTTP 404
 2026-12-24T19:53:54	https://archive.org/details/Spandvrutti	ia: no text layer (_djvu.txt/.txt); OCR hook not run
+2026-12-24T21:19:45	https://sanskritdocuments.org/doc_upanishhat/	HTTP 403
+2026-12-24T21:19:47	https://sanskritdocuments.org/doc_giitaa/	HTTP 403
+2026-12-24T21:19:49	https://sanskritdocuments.org/doc_yoga/	HTTP 403
+2026-12-24T21:19:51	https://sanskritdocuments.org/doc_shiva/	HTTP 403
+2026-12-24T21:19:52	https://sanskritdocuments.org/doc_vishhnu/	HTTP 403
+2026-12-24T21:19:54	https://sanskritdocuments.org/doc_devii/	HTTP 403
+2026-12-24T21:19:56	https://sanskritdocuments.org/doc_z_misc_major_works/	HTTP 403
+2026-12-24T21:19:57	https://sanskritdocuments.org/doc_veda/	HTTP 403
+2026-12-24T21:19:59	https://sanskritdocuments.org/doc_puraana/	HTTP 403
+2026-12-24T21:20:00	https://sanskritdocuments.org/doc_darshana/	HTTP 403
+2026-12-24T21:20:04	https://muktabodha-digital-library.org/	muktabodha: no direct e-text links exposed on public pages (JS UI / bulk-download only); use --ingest-inbox with the official collection download
+2026-12-24T21:20:04	https://sa.wikisource.org/wiki/%E0%A4%B6%E0%A5%8D%E0%A4%B0%E0%A5%87%E0%A4%A3%E0%A5%80%3A%E0%A4%89%E0%A4%AA%E0%A4%A8%E0%A4%BF%E0%A4%B7%E0%A4%A6%E0%A5%8D	HTTP 404
+2026-12-24T21:20:05	https://sa.wikisource.org/wiki/%E0%A4%B6%E0%A5%8D%E0%A4%B0%E0%A5%87%E0%A4%A3%E0%A5%80%3A%E0%A4%B5%E0%A5%87%E0%A4%A6%E0%A4%83	HTTP 404
+2026-12-24T21:20:07	https://sa.wikisource.org/wiki/%E0%A4%B6%E0%A5%8D%E0%A4%B0%E0%A5%87%E0%A4%A3%E0%A5%80%3A%E0%A4%AA%E0%A5%81%E0%A4%B0%E0%A4%BE%E0%A4%A3%E0%A4%AE%E0%A5%8D	HTTP 404
+2026-12-24T21:20:08	https://sa.wikisource.org/wiki/%E0%A4%B6%E0%A5%8D%E0%A4%B0%E0%A5%87%E0%A4%A3%E0%A5%80%3A%E0%A4%A6%E0%A4%B0%E0%A5%8D%E0%A4%B6%E0%A4%A8%E0%A4%AE%E0%A5%8D	HTTP 404
+2026-12-24T21:20:10	https://sa.wikisource.org/wiki/%E0%A4%B6%E0%A5%8D%E0%A4%B0%E0%A5%87%E0%A4%A3%E0%A5%80%3A%E0%A4%A4%E0%A4%A8%E0%A5%8D%E0%A4%A4%E0%A5%8D%E0%A4%B0%E0%A4%AE%E0%A5%8D	HTTP 404
+2026-12-24T21:20:12	https://sa.wikisource.org/wiki/%E0%A4%B6%E0%A5%8D%E0%A4%B0%E0%A5%87%E0%A4%A3%E0%A5%80%3A%E0%A4%AF%E0%A5%8B%E0%A4%97%E0%A4%83	HTTP 404
+2026-12-24T21:20:13	https://sa.wikisource.org/wiki/%E0%A4%B6%E0%A5%8D%E0%A4%B0%E0%A5%87%E0%A4%A3%E0%A5%80%3A%E0%A4%86%E0%A4%AF%E0%A5%81%E0%A4%B0%E0%A5%8D%E0%A4%B5%E0%A5%87%E0%A4%A6%E0%A4%83	HTTP 404
+2026-12-24T21:20:15	https://sa.wikisource.org/wiki/%E0%A4%B6%E0%A5%8D%E0%A4%B0%E0%A5%87%E0%A4%A3%E0%A5%80%3A%E0%A4%9C%E0%A5%8D%E0%A4%AF%E0%A5%8B%E0%A4%A4%E0%A4%BF%E0%A4%B7%E0%A4%AE%E0%A5%8D	HTTP 404
+2026-12-24T21:20:15	https://hi.wikisource.org/wiki/%E0%A4%B6%E0%A5%8D%E0%A4%B0%E0%A5%87%E0%A4%A3%E0%A5%80%3A%E0%A4%AA%E0%A5%81%E0%A4%B0%E0%A4%BE%E0%A4%A3	HTTP 404
+2026-12-24T21:20:17	https://hi.wikisource.org/wiki/%E0%A4%B6%E0%A5%8D%E0%A4%B0%E0%A5%87%E0%A4%A3%E0%A5%80%3A%E0%A4%89%E0%A4%AA%E0%A4%A8%E0%A4%BF%E0%A4%B7%E0%A4%A6	HTTP 404
+2026-12-24T21:20:18	https://hi.wikisource.org/wiki/%E0%A4%B6%E0%A5%8D%E0%A4%B0%E0%A5%87%E0%A4%A3%E0%A5%80%3A%E0%A4%B5%E0%A5%87%E0%A4%A6	HTTP 404
+2026-12-24T21:20:21	https://hi.wikisource.org/wiki/%E0%A4%B6%E0%A5%8D%E0%A4%B0%E0%A5%87%E0%A4%A3%E0%A5%80%3A%E0%A4%86%E0%A4%AF%E0%A5%81%E0%A4%B0%E0%A5%8D%E0%A4%B5%E0%A5%87%E0%A4%A6	HTTP 404
+2026-12-24T21:20:23	https://hi.wikisource.org/wiki/%E0%A4%B6%E0%A5%8D%E0%A4%B0%E0%A5%87%E0%A4%A3%E0%A5%80%3A%E0%A4%9C%E0%A5%8D%E0%A4%AF%E0%A5%8B%E0%A4%A4%E0%A4%BF%E0%A4%B7	HTTP 404
+2026-12-24T21:20:30	https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/plaintext/sa_aitareyopaniSad.txt	HTTP 404
+2026-12-24T21:20:31	https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/plaintext/sa_atharvaveda.txt	HTTP 404
+2026-12-24T21:20:33	https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/plaintext/sa_bRhadAraNyakopaniSad.txt	HTTP 404
+2026-12-24T21:20:34	https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/plaintext/sa_chAndogyopaniSad.txt	HTTP 404
+2026-12-24T21:20:35	https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/plaintext/sa_kaThopaniSad.txt	HTTP 404
+2026-12-24T21:20:37	https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/plaintext/sa_kenopaniSad.txt	HTTP 404
+2026-12-24T21:20:39	https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/plaintext/sa_muNDakopaniSad.txt	HTTP 404
+2026-12-24T21:20:40	https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/plaintext/sa_praznopaniSad.txt	HTTP 404
+2026-12-24T21:20:42	https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/plaintext/sa_Rgveda.txt	HTTP 404
+2026-12-24T21:20:43	https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/plaintext/sa_zivasaMhitA.txt	HTTP 404
+2026-12-24T21:20:45	https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/plaintext/sa_taittirIyopaniSad.txt	HTTP 404
+2026-12-24T21:20:46	https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/plaintext/sa_AryabhaTIya.txt	HTTP 404
+2026-12-24T21:20:47	https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/plaintext/sa_aSTAGgahRdaya.txt	HTTP 404
+2026-12-24T21:20:49	https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/plaintext/sa_caraka-saMhitA.txt	HTTP 404
+2026-12-24T21:20:50	https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/plaintext/sa_haThayogapradIpikA.txt	HTTP 404
+2026-12-24T21:20:51	https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/plaintext/sa_suzruta-saMhitA.txt	HTTP 404
+2026-12-24T21:20:53	https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/plaintext/sa_kaulajJAnanirNaya.txt	HTTP 404
+2026-12-24T21:20:54	https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/plaintext/sa_kulArNavatantra.txt	HTTP 404
+2026-12-24T21:20:56	https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/plaintext/sa_mahAnirvANatantra.txt	HTTP 404
+2026-12-24T21:20:57	https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/plaintext/sa_paJcatantra.txt	HTTP 404
+2026-12-24T21:20:59	https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/plaintext/sa_rudrayAmala.txt	HTTP 404
+2026-12-24T21:21:01	https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/plaintext/sa_spandakArikA.txt	HTTP 404
+2026-12-24T21:21:02	https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/plaintext/sa_aSTAdhyAyI.txt	HTTP 404
+2026-12-24T21:21:04	https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/plaintext/sa_brahmasUtra.txt	HTTP 404
+2026-12-24T21:21:05	https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/plaintext/sa_mImAMsAsUtra.txt	HTTP 404
+2026-12-24T21:21:07	https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/plaintext/sa_nATyazAstra.txt	HTTP 404
+2026-12-24T21:21:08	https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/plaintext/sa_nyAyasUtra.txt	HTTP 404
+2026-12-24T21:21:10	https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/plaintext/sa_sAMkhyakArikA.txt	HTTP 404
+2026-12-24T21:21:12	https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/plaintext/sa_zivasUtra.txt	HTTP 404
+2026-12-24T21:21:14	https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/plaintext/sa_vaizeSikasUtra.txt	HTTP 404
+2026-12-24T21:21:15	https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/plaintext/sa_arthazAstra.txt	HTTP 404
+2026-12-24T21:21:16	https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/plaintext/sa_mAnasAra.txt	HTTP 404
+2026-12-24T21:21:18	https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/plaintext/sa_mayamata.txt	HTTP 404
+2026-12-24T21:21:20	https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/plaintext/sa_samarAGgaNasUtradhAra.txt	HTTP 404
+2026-12-24T21:21:22	https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/plaintext/sa_bhagavadgItA.txt	HTTP 404
+2026-12-24T21:21:23	https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/plaintext/sa_hitopadeza.txt	HTTP 404
+2026-12-24T21:21:24	https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/plaintext/sa_mahAbhArata.txt	HTTP 404
+2026-12-24T21:21:26	https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/plaintext/sa_mArkaNdeyapurANa.txt	HTTP 404
+2026-12-24T21:21:26	https://archive.org/details/aaovedaskosamjhenpart1	ia: no text layer (_djvu.txt/.txt); OCR hook not run
+2026-12-24T21:21:28	https://archive.org/details/AharVedaPart2	ia: no text layer (_djvu.txt/.txt); OCR hook not run
+2026-12-24T21:21:29	https://archive.org/details/aitareya-upanishad-swami-abhayananda-saraswati	ia: no text layer (_djvu.txt/.txt); OCR hook not run
+2026-12-24T21:21:30	https://archive.org/details/aiteriya_201607	ia: no text layer (_djvu.txt/.txt); OCR hook not run
+2026-12-24T21:21:32	https://archive.org/details/aiteriya	ia: no text layer (_djvu.txt/.txt); OCR hook not run
+2026-12-24T21:21:37	https://archive.org/download/dli.ministry.00037/20517.179%20E%2029%281%29_djvu.txt	HTTP 404
+2026-12-24T21:21:37	https://archive.org/details/atharvashir-upanishad	ia: no text layer (_djvu.txt/.txt); OCR hook not run
+2026-12-24T21:21:46	https://archive.org/download/qpyB_bharadwaj-samhita-of-bharadwaj-manu-03-05-866-lal-bahadur-shastri-sanskrit-university/Bharadwaj Samhita of Bharadwaj Manu 03-05-#866 - Lal Bahadur Shastri Sanskrit University_djvu.txt	HTTP 404
+2026-12-24T21:21:46	https://archive.org/details/bhavanopanishad	ia: no text layer (_djvu.txt/.txt); OCR hook not run
+2026-12-24T21:21:54	https://archive.org/details/BhringeeshSamhitaPagesGarbledSharadaRSktSJammuNo18	ia: no text layer (_djvu.txt/.txt); OCR hook not run
+2026-12-24T21:21:55	https://archive.org/details/brahmopanishad-pri	ia: no text layer (_djvu.txt/.txt); OCR hook not run
+2026-12-24T21:21:56	https://archive.org/details/a_20210407_20210407_1701	ia: no text layer (_djvu.txt/.txt); OCR hook not run
+2026-12-24T21:21:58	https://archive.org/details/01BriUp1.1	ia: no text layer (_djvu.txt/.txt); OCR hook not run
+2026-12-24T21:21:59	https://archive.org/details/bruhadaranyaka-upanishad	ia: no text layer (_djvu.txt/.txt); OCR hook not run
+2026-12-24T21:22:02	https://archive.org/details/bruhadaranyaka	ia: no text layer (_djvu.txt/.txt); OCR hook not run
+2026-12-24T21:22:03	https://archive.org/details/chandogya-upanishad_pri	ia: no text layer (_djvu.txt/.txt); OCR hook not run
+2026-12-24T21:22:05	https://archive.org/details/ganapathi_Upanishad	ia: no text layer (_djvu.txt/.txt); OCR hook not run
+2026-12-24T21:22:06	https://archive.org/details/hath-yog-samhita-fourth-edition-shri-bharat-dharma-mahamandal-varanasi	ia: no text layer (_djvu.txt/.txt); OCR hook not run
+2026-12-24T21:22:08	https://archive.org/details/ishadi-9-upanishad-shankarabhashyarth	ia: no text layer (_djvu.txt/.txt); OCR hook not run
+2026-12-24T21:22:15	https://archive.org/download/isaupanishad0000unse/isaupanishad0000unse_djvu.txt	HTTP 403
+2026-12-24T21:22:17	https://archive.org/details/ishavasyopanishad-pri	ia: no text layer (_djvu.txt/.txt); OCR hook not run
+2026-12-24T21:22:18	https://archive.org/details/KATHOPNISHAD01UPANISHADKATHVALLI1.14ACHARYSATYAJITARYA	ia: no text layer (_djvu.txt/.txt); OCR hook not run
+2026-12-24T21:22:20	https://archive.org/details/KENOPANISHAD01UPANISHADKENKHAND1.1ACHARYASATYAJITARYA	ia: no text layer (_djvu.txt/.txt); OCR hook not run
+2026-12-24T21:22:22	https://archive.org/details/kaivalyopanishad-pri	ia: no text layer (_djvu.txt/.txt); OCR hook not run
+2026-12-24T21:22:23	https://archive.org/details/kaivalya_201607	ia: no text layer (_djvu.txt/.txt); OCR hook not run
+2026-12-24T21:22:25	https://archive.org/details/kaivalya-b-h	ia: no text layer (_djvu.txt/.txt); OCR hook not run
+2026-12-24T21:22:27	https://archive.org/details/kathopanishad-pri	ia: no text layer (_djvu.txt/.txt); OCR hook not run
+2026-12-24T21:22:29	https://archive.org/details/kenopanishad-pri	ia: no text layer (_djvu.txt/.txt); OCR hook not run
+2026-12-24T21:22:30	https://archive.org/details/kenopanishad_201607	ia: no text layer (_djvu.txt/.txt); OCR hook not run
+2026-12-24T21:22:37	https://archive.org/download/kenaupanisadbyra0000unse/kenaupanisadbyra0000unse_djvu.txt	HTTP 403
+2026-12-24T21:22:38	https://archive.org/details/Untitled1280x7203.78Mbps20190223114715	ia: no text layer (_djvu.txt/.txt); OCR hook not run
+2026-12-24T21:22:40	https://archive.org/details/krishnayajurveda_202106	ia: no text layer (_djvu.txt/.txt); OCR hook not run
+2026-12-24T21:22:41	https://archive.org/details/mandukyopanishad-pri	ia: no text layer (_djvu.txt/.txt); OCR hook not run
+2026-12-24T21:22:47	https://archive.org/details/mantra-yog-samhita-2nd-scan-shri-bharat-dharma-mahamandal-varanasi	ia: no text layer (_djvu.txt/.txt); OCR hook not run
+2026-12-24T21:22:48	https://archive.org/details/mantra-yog-samhita-shri-bharat-dharma-mahamandal-varanasi	ia: no text layer (_djvu.txt/.txt); OCR hook not run
+2026-12-24T21:22:49	https://archive.org/details/pavamana-sooktam	ia: no text layer (_djvu.txt/.txt); OCR hook not run
+2026-12-24T21:22:51	https://archive.org/details/prashnopanishad_1_of_6_jaipur_2016_hindi_03842_nr_ytc_2h7wxp4ekzs1	ia: no text layer (_djvu.txt/.txt); OCR hook not run
+2026-12-24T21:22:52	https://archive.org/details/prashna_201607	ia: no text layer (_djvu.txt/.txt); OCR hook not run
+2026-12-24T21:23:00	https://archive.org/details/raj-yog-samhita-shri-bharat-dharma-mahamandal-varanasi	ia: no text layer (_djvu.txt/.txt); OCR hook not run
+2026-12-24T21:23:01	https://archive.org/details/RigVedaSamhita	ia: no text layer (_djvu.txt/.txt); OCR hook not run
+2026-12-24T21:23:02	https://archive.org/details/rig-veda_recitation_202009	ia: no text layer (_djvu.txt/.txt); OCR hook not run
+2026-12-24T21:23:07	https://archive.org/details/part-7-vedganga-24-11-1996	ia: no text layer (_djvu.txt/.txt); OCR hook not run
+2026-12-24T21:23:08	https://archive.org/details/samaveda_202106	ia: no text layer (_djvu.txt/.txt); OCR hook not run
+2026-12-24T21:23:09	https://archive.org/details/samaveda-samhita-audio-pri	ia: no text layer (_djvu.txt/.txt); OCR hook not run
+2026-12-24T21:23:10	https://archive.org/details/SamayKiMangHumanDisasterPart2ShaifaliVeda	ia: no text layer (_djvu.txt/.txt); OCR hook not run
+2026-12-24T21:23:13	https://archive.org/download/KOzh_sharada-manuscript-fragmentary-shandilya-upanishad-59-ayaz-rasool-nazki-collection/Sharada Manuscript Fragmentary Shandilya Upanishad #  59 - Ayaz Rasool Nazki Collection_djvu.txt	HTTP 404
+2026-12-24T21:23:14	https://archive.org/details/shukla-yajur-veda_recitation	ia: no text layer (_djvu.txt/.txt); OCR hook not run
+2026-12-24T21:23:19	https://archive.org/download/djVu_shvetashvatara-upanishad-manu-01-01-27-lal-bahadur-shastri-sanskrit-university/Shvetashvatara Upanishad  Manu 01-01-#27 - Lal Bahadur Shastri Sanskrit University_djvu.txt	HTTP 404
+2026-12-24T21:23:20	https://archive.org/details/suklayajurveda_202107	ia: no text layer (_djvu.txt/.txt); OCR hook not run
+2026-12-24T21:23:20	https://archive.org/details/suryopanishad-pri	ia: no text layer (_djvu.txt/.txt); OCR hook not run
+2026-12-24T21:23:23	https://archive.org/details/svetasvatara	ia: no text layer (_djvu.txt/.txt); OCR hook not run
+2026-12-24T21:23:27	https://archive.org/details/Upanishad-EtareyUpanishad-Prav-01	ia: no text layer (_djvu.txt/.txt); OCR hook not run
+2026-12-24T21:23:27	https://archive.org/details/taiteriya	ia: no text layer (_djvu.txt/.txt); OCR hook not run
+2026-12-24T21:23:32	https://archive.org/download/HwTC_taittariya-upanishad-manu-03-03-762-lal-bahadur-shastri-sanskrit-university/Taittariya Upanishad Manu 03-03-#762 - Lal Bahadur Shastri Sanskrit University_djvu.txt	HTTP 404
+2026-12-24T21:23:32	https://archive.org/details/taittiriyopanishad-pri	ia: no text layer (_djvu.txt/.txt); OCR hook not run
+2026-12-24T21:23:34	https://archive.org/details/taittiriya-upanishad-with-shankara-bhashya-and-anandagiri-tika	ia: no text layer (_djvu.txt/.txt); OCR hook not run
+2026-12-24T21:23:35	https://archive.org/details/taittriya-upanishad	ia: no text layer (_djvu.txt/.txt); OCR hook not run
+2026-12-24T21:23:44	https://archive.org/download/brhaddevataattri0000saun/brhaddevataattri0000saun_djvu.txt	HTTP 401
+2026-12-24T21:23:44	https://archive.org/details/Upanishad-AshtavakraGeeta-Prav-01	ia: no text layer (_djvu.txt/.txt); OCR hook not run
+2026-12-24T21:23:46	https://archive.org/details/Upanishad-MandukyaAagamPrakran-Tape-07-Side-A	ia: no text layer (_djvu.txt/.txt); OCR hook not run
+2026-12-24T21:23:47	https://archive.org/details/upanishad-ganga-all	ia: no text layer (_djvu.txt/.txt); OCR hook not run
+2026-12-24T21:23:49	https://archive.org/details/Upanishad-ChhandogyopanishadAnubhootiprakash-Tape-No.-01-Side-A	ia: no text layer (_djvu.txt/.txt); OCR hook not run
+2026-12-24T21:23:51	https://archive.org/details/Upanishad-IshanubootiPravachan-Prav-01	ia: no text layer (_djvu.txt/.txt); OCR hook not run
+2026-12-24T21:23:53	https://archive.org/details/Upanishad-ManduklyaVaithyaPrakaran-Tape-02-Side-A	ia: no text layer (_djvu.txt/.txt); OCR hook not run
+2026-12-24T21:23:53	https://archive.org/details/veda-gosham	ia: no text layer (_djvu.txt/.txt); OCR hook not run
+2026-12-24T21:23:55	https://archive.org/details/adhyatma-upanishad-1	ia: no text layer (_djvu.txt/.txt); OCR hook not run
+2026-12-24T21:24:03	https://archive.org/download/ankajyotisha0000vada/ankajyotisha0000vada_djvu.txt	HTTP 403
+2026-12-24T21:24:05	https://archive.org/details/charudattathorat_20211110	ia: no text layer (_djvu.txt/.txt); OCR hook not run
+2026-12-24T21:24:07	https://archive.org/details/charudatathoratnashiktodaytopics	ia: no text layer (_djvu.txt/.txt); OCR hook not run
+2026-12-24T21:24:09	https://archive.org/details/epi-129charudattathoratnashik	ia: no text layer (_djvu.txt/.txt); OCR hook not run
+2026-12-24T21:24:10	https://archive.org/details/charudattathoratbookstopics	ia: no text layer (_djvu.txt/.txt); OCR hook not run
+2026-12-24T21:24:12	https://archive.org/details/charudattathorattemplevisits	ia: no text layer (_djvu.txt/.txt); OCR hook not run
+2026-12-24T21:24:19	https://archive.org/download/dTlg_grahathithyadi-nirnay-shastra-manu-02-05-367-lal-bahadur-shastri-sanskrit-university/Grahathithyadi Nirnay Shastra Manu 02-05-#367 - Lal Bahadur Shastri Sanskrit University_djvu.txt	HTTP 404
+2026-12-24T21:24:26	https://archive.org/details/Kavyavishnusadantempletoday	ia: no text layer (_djvu.txt/.txt); OCR hook not run
+2026-12-24T21:24:27	https://archive.org/details/Bookifcharudattathoratlordvishnubhakta	ia: no text layer (_djvu.txt/.txt); OCR hook not run
+2026-12-24T21:24:28	https://archive.org/details/charudatta-thorat-full-story-tv9-marathi	ia: no text layer (_djvu.txt/.txt); OCR hook not run
+2026-12-24T21:24:30	https://archive.org/details/indian-yogi-mahakavi-lord-vishnu-bhakta-charudatta-dattashraya..the-way-of-akhan	ia: no text layer (_djvu.txt/.txt); OCR hook not run
+2026-12-24T21:24:41	https://archive.org/download/reappraisalofpat0000tand/reappraisalofpat0000tand_djvu.txt	HTTP 401
+2026-12-24T21:24:41	https://archive.org/details/AyurvedaAndNationalProblemsLectureAtVilaspur	ia: no text layer (_djvu.txt/.txt); OCR hook not run
+2026-12-24T21:24:43	https://archive.org/details/ayurvedathescienceofselfhealingvasantladd._686_E	ia: no text layer (_djvu.txt/.txt); OCR hook not run
+2026-12-24T21:24:44	https://archive.org/details/chapter-1-hindi-translation-of-sri-yogavasistha-maharamayana-of-adikavi-srimadva	ia: no text layer (_djvu.txt/.txt); OCR hook not run
+2026-12-24T21:24:46	https://archive.org/details/chapter-5-hindi-translation-of-sri-yogavasistha-maharamayana-of-adikavi-srimadva	ia: no text layer (_djvu.txt/.txt); OCR hook not run
+2026-12-24T21:24:48	https://archive.org/details/chapter-6-uttarartha-part-1-of-2-hindi-translation-of-sri-yogavasistha-maharamay	ia: no text layer (_djvu.txt/.txt); OCR hook not run
+2026-12-24T21:24:57	https://archive.org/download/hathayogaitscont0000burl/hathayogaitscont0000burl_djvu.txt	HTTP 401
+2026-12-24T21:25:01	https://archive.org/download/dli.ministry.00460/22865.132.G.%2095%282%29_djvu.txt	HTTP 404
+2026-12-24T21:25:02	https://archive.org/details/YOGAVASISTHAINHINDICHAPTER6.1.1NIRVANAPRAKARANAPART1SARGA2143	ia: no text layer (_djvu.txt/.txt); OCR hook not run
+2026-12-24T21:25:04	https://archive.org/details/YOGAVASISTHAINHINDICHAPTER6.2.1NIRVANAPRAKARANAPART2SARGA202230	ia: no text layer (_djvu.txt/.txt); OCR hook not run
+2026-12-24T21:25:05	https://archive.org/details/Yogasutra_201812	ia: no text layer (_djvu.txt/.txt); OCR hook not run
+2026-12-24T21:25:08	https://archive.org/details/450-gautamiya-tantra_202509	ia: no text layer (_djvu.txt/.txt); OCR hook not run
+2026-12-24T21:25:09	https://archive.org/details/kapitel-6-khala-samvit-visrnkhala-tantra	ia: no text layer (_djvu.txt/.txt); OCR hook not run
+2026-12-24T21:25:13	https://archive.org/details/in.ernet.dli.2015.378803	cleaned too short: 0 chars
+2026-12-24T21:25:20	https://archive.org/details/bhargava-tantra-pancharatra-agama-grantha-with-hindi-commentary-by-kapila-deva-n	ia: no text layer (_djvu.txt/.txt); OCR hook not run
+2026-12-24T21:25:22	https://archive.org/details/video-476_202510	ia: no text layer (_djvu.txt/.txt); OCR hook not run
+2026-12-24T21:25:24	https://archive.org/download/ken-upanishad-with-veer-shaiv-bhashya-by-pt.-jagannath-shastri-tailang-12-shaiva-bharati-varanasi/Ken Upanishad with Veer Shaiv Bhashya by Pt. Jagannath Shastri Tailang # 12 -Shaiva Bharati Varanasi_djvu.txt	HTTP 404
+2026-12-24T21:25:27	https://archive.org/details/454-shaktananda-tarangini	ia: no text layer (_djvu.txt/.txt); OCR hook not run
+2026-12-24T21:25:29	https://archive.org/download/mundak-upanishad-with-veer-shaiva-bhashya-by-pt.-jagannath-shastri-37-shaiva-bharati-varanasi/Mundak Upanishad with Veer Shaiva Bhashya by Pt. Jagannath Shastri # 37 - Shaiva Bharati Varanasi_djvu.txt	HTTP 404
+2026-12-24T21:25:30	https://archive.org/details/PratyabhijnaSutraVimarshiniIISharadaRSktSJammuNo69	ia: no text layer (_djvu.txt/.txt); OCR hook not run
+2026-12-24T21:25:39	https://archive.org/download/principlesoftant0000bhat/principlesoftant0000bhat_djvu.txt	HTTP 401
+2026-12-24T21:25:40	https://archive.org/details/punyarka-vanaspati-tantra-hindi-by-kamlesh-punyarka-krishnadas-sanskrit-series-2	ia: no text layer (_djvu.txt/.txt); OCR hook not run
+2026-12-24T21:25:48	https://archive.org/download/siddhanta-shikha-upanishad-with-vira-shaiva-bhashya-of-umachigi-shankar-shastri-/Siddhanta Shikha Upanishad with Vira Shaiva bhashya of Umachigi Shankar Shastri # 14 - Shaiva Bharati Varanasi_djvu.txt	HTTP 404
+2026-12-24T21:25:52	https://archive.org/download/srivijnanabhaira0000saty/srivijnanabhaira0000saty_djvu.txt	HTTP 401
+2026-12-24T21:25:53	https://archive.org/details/tantrapoliticsandpowerinthestudyofreligionhughurban_202003_769_h	ia: no text layer (_djvu.txt/.txt); OCR hook not run
+2026-12-24T21:26:02	https://archive.org/download/brahmayamalatant0001unse/brahmayamalatant0001unse_djvu.txt	HTTP 401
+2026-12-24T21:26:03	https://archive.org/details/topic-towards-a-new-yoga-and-tantra-of-development-1	ia: no text layer (_djvu.txt/.txt); OCR hook not run
+2026-12-24T21:26:11	https://archive.org/details/TripuraSundariPanchanga4814Alm21Shlf5DevanagariTantra	ia: no text layer (_djvu.txt/.txt); OCR hook not run
+2026-12-24T21:26:11	https://archive.org/details/understanding-tantra-chakra-kundalini-1	ia: no text layer (_djvu.txt/.txt); OCR hook not run
+2026-12-24T21:26:12	https://archive.org/details/most-flexible-man-part-4	ia: no text layer (_djvu.txt/.txt); OCR hook not run
+2026-12-24T21:26:14	https://archive.org/details/01-vyasa_202212	ia: no text layer (_djvu.txt/.txt); OCR hook not run
+2026-12-24T21:26:17	https://archive.org/details/1000-yoga-books-lists	ia: no text layer (_djvu.txt/.txt); OCR hook not run
+2026-12-24T21:26:17	https://archive.org/details/karnataka-state-archives-RGVlcGFrMTY5MTM5-RGVlcGFrMw	ia: no text layer (_djvu.txt/.txt); OCR hook not run
+2026-12-24T21:26:21	https://archive.org/details/13820000070_4563000070_INTERNETARCHIVE-COMMUNITYTEXTS-PROJECTS-INCUNABLE0	ia: no text layer (_djvu.txt/.txt); OCR hook not run
+2026-12-24T21:26:28	https://archive.org/details/208.Aprl2010Issue208Hindi	ia: no text layer (_djvu.txt/.txt); OCR hook not run
+2026-12-24T21:26:28	https://archive.org/details/21.NarmadaSahasranamStotram	ia: no text layer (_djvu.txt/.txt); OCR hook not run
+2026-12-24T21:26:30	https://archive.org/details/21stJuneSpecialProgramSafar	ia: no text layer (_djvu.txt/.txt); OCR hook not run
+2026-12-24T21:26:32	https://archive.org/details/21stjuneyogaday2019specialprogram	ia: no text layer (_djvu.txt/.txt); OCR hook not run
+2026-12-24T21:26:34	https://archive.org/details/265.Jan2015Issue265Hindi	ia: no text layer (_djvu.txt/.txt); OCR hook not run
+2026-12-24T21:26:36	https://archive.org/details/3srb-music-with-radhekrishna	ia: no text layer (_djvu.txt/.txt); OCR hook not run
+2026-12-24T21:26:40	https://archive.org/details/karnataka-state-archives-RGVlcGFrNzQzMzM-RGVlcGFrMw	ia: no text layer (_djvu.txt/.txt); OCR hook not run
+2026-12-24T21:26:41	https://archive.org/details/5th-online-open-state-yoga-championship-2021-artistic-solo	ia: no text layer (_djvu.txt/.txt); OCR hook not run
+2026-12-24T21:26:43	https://archive.org/details/bub_gb_oRd38Al7HSEC	ia: no text layer (_djvu.txt/.txt); OCR hook not run
+2026-12-24T21:26:44	https://archive.org/details/atalkwithdr.dineshsharma	ia: no text layer (_djvu.txt/.txt); OCR hook not run
+2026-12-24T21:26:45	https://archive.org/details/ATalkWithSudanKaspate	ia: no text layer (_djvu.txt/.txt); OCR hook not run
+2026-12-24T21:26:54	https://archive.org/download/dli.ministry.04161/1049.187%20D%2049%20%28V.2%29_djvu.txt	HTTP 404
+2026-12-24T21:27:02	https://archive.org/details/in.ernet.dli.2015.378390	cleaned too short: 101 chars
+2026-12-24T21:27:10	https://archive.org/download/adidevfirstman00jagd/adidevfirstman00jagd_djvu.txt	HTTP 401
+2026-12-24T21:27:11	https://archive.org/details/adiyogi-full-song-the-source-of-yoga	ia: no text layer (_djvu.txt/.txt); OCR hook not run
+2026-12-24T21:27:12	https://archive.org/details/afj-qbnu-hjo-2024-05-12-18-34-gmt-5-30	ia: no text layer (_djvu.txt/.txt); OCR hook not run
+2026-12-24T21:27:15	https://archive.org/details/agne-naya	ia: no text layer (_djvu.txt/.txt); OCR hook not run
+2026-12-24T21:27:16	https://archive.org/details/Amritvani1	ia: no text layer (_djvu.txt/.txt); OCR hook not run
+2026-12-24T21:27:17	https://archive.org/details/Amritvani4	ia: no text layer (_djvu.txt/.txt); OCR hook not run
+2026-12-24T21:27:19	https://archive.org/details/Amritvani6	ia: no text layer (_djvu.txt/.txt); OCR hook not run
+2026-12-24T21:27:28	https://archive.org/download/Qzus_anirdisht-dharma-shastra-granth-manu-02-04-283-lal-bahadur-shastri-sanskrit-university/Anirdisht Dharma Shastra Granth Manu 02-04-#283 - Lal Bahadur Shastri Sanskrit University_djvu.txt	HTTP 404
+2026-12-24T21:27:31	https://archive.org/details/ArunachalaMahatmyaSaram	ia: no text layer (_djvu.txt/.txt); OCR hook not run
+2026-12-24T21:27:33	https://archive.org/details/Ashtadhyayi06	ia: no text layer (_djvu.txt/.txt); OCR hook not run
+2026-12-24T21:27:34	https://archive.org/details/PaniniPrathamaVrutti	ia: no text layer (_djvu.txt/.txt); OCR hook not run
+2026-12-24T21:27:38	https://archive.org/download/zHiI_avachhedakatva-nirukti-by-pt.-sri-sivadatta-with-ganga-commentary-series-94-1932/Avachhedakatva Nirukti by Pt. Sri Sivadatta with Ganga Commentary Series # 94 1932 - Kashi Sanskrit Series_djvu.txt	HTTP 404
+2026-12-24T21:27:39	https://archive.org/details/BASKT-0666AdikavyaEvamVyakaranaAdditionalVIthSemester	ia: no text layer (_djvu.txt/.txt); OCR hook not run
+2026-12-24T21:27:40	https://archive.org/details/bg-0701a	ia: no text layer (_djvu.txt/.txt); OCR hook not run
+2026-12-24T21:27:42	https://archive.org/details/bg-0701c	ia: no text layer (_djvu.txt/.txt); OCR hook not run
+2026-12-24T21:27:43	https://archive.org/details/bg-0701d	ia: no text layer (_djvu.txt/.txt); OCR hook not run
+2026-12-24T21:27:46	https://archive.org/details/bg-0810a	ia: no text layer (_djvu.txt/.txt); OCR hook not run
+2026-12-24T21:27:48	https://archive.org/details/bg-0810b	ia: no text layer (_djvu.txt/.txt); OCR hook not run
+2026-12-24T21:27:49	https://archive.org/details/bgs-0501	ia: no text layer (_djvu.txt/.txt); OCR hook not run
+2026-12-24T21:27:50	https://archive.org/details/bgs-0502a	ia: no text layer (_djvu.txt/.txt); OCR hook not run
+2026-12-24T21:27:52	https://archive.org/details/bhakti-yoga-swami-vivekananda	ia: no text layer (_djvu.txt/.txt); OCR hook not run
+2026-12-24T21:27:53	https://archive.org/details/BRAHMASUTRA-I-SwamiAkhandanandSaraswatiJiMaharaj	ia: no text layer (_djvu.txt/.txt); OCR hook not run
+2026-12-24T21:27:57	https://archive.org/details/Ocean_in_a_Drop	ia: no text layer (_djvu.txt/.txt); OCR hook not run
+2026-12-24T21:27:58	https://archive.org/details/bhagwatjeevandarshan1	ia: no text layer (_djvu.txt/.txt); OCR hook not run
+2026-12-24T21:28:06	https://archive.org/download/dli.ministry.28084/14457.1648-Bharatavarsera%20Itihasa%201st%20Part_djvu.txt	HTTP 404
+2026-12-24T21:28:12	https://archive.org/details/in.ernet.dli.2015.381224	cleaned too short: 145 chars
+2026-12-24T21:28:16	https://archive.org/details/in.ernet.dli.2015.381225	cleaned too short: 172 chars
+2026-12-24T21:28:16	https://archive.org/details/brahma-darshan-text	ia: no text layer (_djvu.txt/.txt); OCR hook not run
+2026-12-24T21:28:24	https://archive.org/details/brahma-sutra-kailash-ashram	ia: no text layer (_djvu.txt/.txt); OCR hook not run
+2026-12-24T21:28:25	https://archive.org/details/brahmasutra_201607	ia: no text layer (_djvu.txt/.txt); OCR hook not run
+2026-12-24T21:28:33	https://archive.org/download/wdAX_bramha-sutra-shankara-bhashya-of-shankaracharya-manu-01-04-117-lal-bahadur-shast/Bramha Sutra Shankara Bhashya of Shankaracharya Manu 01-04-#117 - Lal Bahadur Shastri Sanskrit University_djvu.txt	HTTP 404
+2026-12-24T21:28:40	https://archive.org/details/ChandahKaustubha.HaridasShastri	ia: no text layer (_djvu.txt/.txt); OCR hook not run
+2026-12-24T21:28:40	https://archive.org/details/3YogDarshan	ia: no text layer (_djvu.txt/.txt); OCR hook not run
+2026-12-24T21:28:42	https://archive.org/details/chapter-18-moksha-sanyasa-yoga-sri-radhe-krishn-mandir-derveshpur	ia: no text layer (_djvu.txt/.txt); OCR hook not run
+2026-12-24T21:28:44	https://archive.org/details/chat-gpt-image-jun-12-2026-01-07-27-am	ia: no text layer (_djvu.txt/.txt); OCR hook not run
+2026-12-24T21:28:52	https://archive.org/download/commonannavahasr0000unse/commonannavahasr0000unse_djvu.txt	HTTP 403
+2026-12-24T21:28:54	https://archive.org/details/conversation-with-a-buddhist-monk	ia: no text layer (_djvu.txt/.txt); OCR hook not run
+2026-12-24T21:28:57	https://archive.org/download/cosmologyoldnewm0000jain/cosmologyoldnewm0000jain_djvu.txt	HTTP 403
+2026-12-24T21:28:59	https://archive.org/details/dajjalfalseunderstandingofscripturespart6	ia: no text layer (_djvu.txt/.txt); OCR hook not run
+2026-12-24T21:29:00	https://archive.org/details/a_20230421_20230421	ia: no text layer (_djvu.txt/.txt); OCR hook not run
+2026-12-24T21:29:03	https://archive.org/details/in.ernet.dli.2015.379169	cleaned too short: 0 chars
+2026-12-24T21:29:06	https://archive.org/download/DDNEWS_20261207_203000_De_Code/DDNEWS_20261207_203000_De_Code.asr.txt	HTTP 403
+2026-12-24T21:29:08	https://archive.org/details/depression-solution-soul-meditation-will-improve-your-relationships	ia: no text layer (_djvu.txt/.txt); OCR hook not run
+2026-12-24T21:29:09	https://archive.org/details/devataonkenaamparsiyasat.2	ia: no text layer (_djvu.txt/.txt); OCR hook not run
+2026-12-24T21:29:11	https://archive.org/details/devi-mahatmyam_pri	ia: no text layer (_djvu.txt/.txt); OCR hook not run
+2026-12-24T21:29:12	https://archive.org/details/devimahatmyamchanting	ia: no text layer (_djvu.txt/.txt); OCR hook not run
+2026-12-24T21:29:15	https://archive.org/details/discoursesummariestendayviapsanayogagoenkas.n.williamheat_202002	ia: no text layer (_djvu.txt/.txt); OCR hook not run
+2026-12-24T21:29:17	https://archive.org/download/DDNEWS_20261207_223000_Do_Took/DDNEWS_20261207_223000_Do_Took.asr.txt	HTTP 403
+2026-12-24T21:29:21	https://archive.org/download/DDNEWS_20260606_100000_Ek_Bharat_Shreshtha_Bharat/DDNEWS_20260606_100000_Ek_Bharat_Shreshtha_Bharat.asr.txt	HTTP 403
+2026-12-24T21:29:22	https://archive.org/details/ekkhudaekpaighami	ia: no text layer (_djvu.txt/.txt); OCR hook not run
+2026-12-24T21:29:24	https://archive.org/details/ep-338-humneekbaatkahi-ab-kyaa-karein	ia: no text layer (_djvu.txt/.txt); OCR hook not run
+2026-12-24T21:29:31	https://archive.org/details/in.gazette.e.2011.1428	cleaned too short: 0 chars
+2026-12-24T21:29:33	https://archive.org/details/frontpages_201906	ia: no text layer (_djvu.txt/.txt); OCR hook not run
+2026-12-24T21:29:40	https://archive.org/details/ghanavrttam-devanagari	ia: no text layer (_djvu.txt/.txt); OCR hook not run
+2026-12-24T21:29:40	https://archive.org/details/gaudiya-vaishnavism	ia: no text layer (_djvu.txt/.txt); OCR hook not run
+2026-12-24T21:29:49	https://archive.org/download/dli.ministry.28665/12718.7954%20%28part-1%29_djvu.txt	HTTP 404
+2026-12-24T21:29:53	https://archive.org/download/dli.ministry.28690/13062.8503-%20%28part-1%29_djvu.txt	HTTP 404
+2026-12-24T21:29:54	https://archive.org/details/guru-stotram	ia: no text layer (_djvu.txt/.txt); OCR hook not run
+2026-12-24T21:29:55	https://archive.org/details/haatim-tai-1990-captain-dvd-9-iso	ia: no text layer (_djvu.txt/.txt); OCR hook not run
+2026-12-24T21:30:03	https://archive.org/details/heartsutraexplaineddonaldindiantibetiancommentarieslopezs.jr._617_u	ia: no text layer (_djvu.txt/.txt); OCR hook not run
+2026-12-24T21:30:04	https://archive.org/details/HetalDesaiYogaGuruInterview	ia: no text layer (_djvu.txt/.txt); OCR hook not run
+2026-12-24T21:30:07	https://archive.org/download/dli.ministry.02581/262.179%20E%2047_djvu.txt	HTTP 404
+2026-12-24T21:30:08	https://archive.org/details/hinos-canticos-bhajans-paratparananda	ia: no text layer (_djvu.txt/.txt); OCR hook not run
+2026-12-24T21:30:10	https://archive.org/details/introduction-to-kashmir-shaivism	ia: no text layer (_djvu.txt/.txt); OCR hook not run
+2026-12-24T21:30:12	https://archive.org/details/isavasya-ghanam	ia: no text layer (_djvu.txt/.txt); OCR hook not run
+2026-12-24T21:30:13	https://archive.org/details/jaimala-sharda	ia: no text layer (_djvu.txt/.txt); OCR hook not run
+2026-12-24T21:30:15	https://archive.org/details/mp-3-file_202103	ia: no text layer (_djvu.txt/.txt); OCR hook not run
+2026-12-24T21:30:27	https://archive.org/download/dli.ministry.29121/13140.7680%20%28part-1%29_djvu.txt	HTTP 404
+2026-12-24T21:30:29	https://archive.org/details/karavira-mahatmya	cleaned too short: 0 chars
+2026-12-24T21:30:35	https://archive.org/download/yWKX_kashi-sanskrit-series-64-78-134-140-fused-in-one-kashi-sanskrit-series/Kashi Sanskrit Series # 64, 78, 134, 140 Fused in One - Kashi Sanskrit Series_djvu.txt	HTTP 404
+2026-12-24T21:30:36	https://archive.org/details/ParmarthasaarLectureSeries	ia: no text layer (_djvu.txt/.txt); OCR hook not run
+2026-12-24T21:30:38	https://archive.org/details/ShivSutraLectureSeries	ia: no text layer (_djvu.txt/.txt); OCR hook not run
+2026-12-24T21:30:39	https://archive.org/details/kenopanishad_202004	ia: no text layer (_djvu.txt/.txt); OCR hook not run
+2026-12-24T21:30:45	https://archive.org/details/Kenopanishad-with-pada-and-vakya-Bhashya-of-Shankara-and-Anandagiri-Tika	ia: no text layer (_djvu.txt/.txt); OCR hook not run
+2026-12-24T21:30:46	https://archive.org/details/kenopnishad	ia: no text layer (_djvu.txt/.txt); OCR hook not run
+2026-12-24T21:30:49	https://archive.org/download/DDNEWS_20261207_130000_Khabar_Duniya_Ki/DDNEWS_20261207_130000_Khabar_Duniya_Ki.asr.txt	HTTP 403
+2026-12-24T21:30:51	https://archive.org/details/KrishnaMoolaMantra108times	ia: no text layer (_djvu.txt/.txt); OCR hook not run
+2026-12-24T21:30:59	https://archive.org/details/dli.ministry.29065	cleaned too short: 188 chars
+2026-12-24T21:31:02	https://archive.org/download/dli.ministry.03972/20549.161%20L%2015_djvu.txt	HTTP 404
+2026-12-24T21:31:03	https://archive.org/details/472-omkar-chintamani-pranava-rahasya-gujarati-book-11-sharad-chandra-purohit-text	ia: no text layer (_djvu.txt/.txt); OCR hook not run
+2026-12-24T21:31:04	https://archive.org/details/455-vidyarnava-1	ia: no text layer (_djvu.txt/.txt); OCR hook not run
+2026-12-24T21:31:06	https://archive.org/details/456-purascharyaranava-1	ia: no text layer (_djvu.txt/.txt); OCR hook not run
+2026-12-24T21:31:08	https://archive.org/details/MAHASAMHARA	ia: no text layer (_djvu.txt/.txt); OCR hook not run
+2026-12-24T21:31:09	https://archive.org/details/mandukyopanishad-shankarbhashya	ia: no text layer (_djvu.txt/.txt); OCR hook not run
+2026-12-24T21:31:11	https://archive.org/details/macdonell-1910-o-vedic-grammar-toc-en-text	ia: no text layer (_djvu.txt/.txt); OCR hook not run
+2026-12-24T21:31:18	https://archive.org/download/dli.ministry.26310/12397.10150-%20%28part-1%29_djvu.txt	HTTP 404
+2026-12-24T21:31:24	https://archive.org/download/dli.ministry.26309/12398.10151-%20%28part-1%29_djvu.txt	HTTP 404
+2026-12-24T21:31:24	https://archive.org/details/maharishi_patanjali	ia: no text layer (_djvu.txt/.txt); OCR hook not run
+2026-12-24T21:31:26	https://archive.org/details/Mahavakyaratnavali_201508	ia: no text layer (_djvu.txt/.txt); OCR hook not run
+2026-12-24T21:31:29	https://archive.org/details/in.ernet.dli.2015.381535	cleaned too short: 54 chars
+2026-12-24T21:31:31	https://archive.org/details/Manidravidasastry_201412	ia: no text layer (_djvu.txt/.txt); OCR hook not run
+2026-12-24T21:31:36	https://archive.org/download/vsIE_mathuri-pancha-lakshanam-78-1930-kashi-sanskrit-series/Mathuri Pancha Lakshanam # 78 1930 - Kashi Sanskrit Series_djvu.txt	HTTP 404
+2026-12-24T21:31:43	https://archive.org/download/meditationasspir0000sarv_f5y6/meditationasspir0000sarv_f5y6_djvu.txt	HTTP 401
+2026-12-24T21:31:55	https://archive.org/download/meditationrevolu0000unse/meditationrevolu0000unse_djvu.txt	HTTP 401
+2026-12-24T21:31:57	https://archive.org/download/dli.ministry.29505/12974.7651-%20%28part-1%29_djvu.txt	HTTP 404
+2026-12-24T21:31:58	https://archive.org/details/f-hindi-message-of-love	ia: no text layer (_djvu.txt/.txt); OCR hook not run
+2026-12-24T21:31:59	https://archive.org/details/m-hindi-message-of-love	ia: no text layer (_djvu.txt/.txt); OCR hook not run
+2026-12-24T21:32:06	https://archive.org/download/NDTV_20261212_153000/NDTV_20261212_153000.asr.txt	HTTP 403
+2026-12-24T21:32:10	https://archive.org/download/NDTV_20260621_003000/NDTV_20260621_003000.asr.txt	HTTP 403
+2026-12-24T21:32:13	https://archive.org/download/NDTV_20261120_140000/NDTV_20261120_140000.asr.txt	HTTP 403
+2026-12-24T21:32:16	https://archive.org/download/NDTV_20261020_190000/NDTV_20261020_190000.asr.txt	HTTP 403
+2026-12-24T21:32:19	https://archive.org/download/NDTV_20261020_233000/NDTV_20261020_233000.asr.txt	HTTP 403
+2026-12-24T21:32:21	https://archive.org/details/nsp-1922-o-bhartrhari-shataka-traya-to-c-hi-text	ia: no text layer (_djvu.txt/.txt); OCR hook not run
+2026-12-24T21:32:26	https://archive.org/download/dli.ministry.29615/12721.7956-%20%28part-1%29_djvu.txt	HTTP 404
+2026-12-24T21:32:27	https://archive.org/details/NaradaBhaktiSurta02	ia: no text layer (_djvu.txt/.txt); OCR hook not run
+2026-12-24T21:32:29	https://archive.org/details/narmadaaarativyasakrit	ia: no text layer (_djvu.txt/.txt); OCR hook not run
+2026-12-24T21:32:31	https://archive.org/details/natyashastraofbharatadistancelearningcourseeditorialboard	ia: no text layer (_djvu.txt/.txt); OCR hook not run
+2026-12-24T21:32:31	https://archive.org/details/NewStoriesHighwayBlues_201510	ia: no text layer (_djvu.txt/.txt); OCR hook not run
+2026-12-24T21:32:36	https://archive.org/download/DDNEWS_20260620_043000_News__10/DDNEWS_20260620_043000_News__10.asr.txt	HTTP 403
+2026-12-24T21:32:38	https://archive.org/download/DDNEWS_20261207_143000_News_Night_in_Hindi/DDNEWS_20261207_143000_News_Night_in_Hindi.asr.txt	HTTP 403
+2026-12-24T21:32:39	https://archive.org/details/NyayaShastra2022-session03	ia: no text layer (_djvu.txt/.txt); OCR hook not run
+2026-12-24T21:32:41	https://archive.org/details/nyaya-shastra-2025-session-2	ia: no text layer (_djvu.txt/.txt); OCR hook not run
+2026-12-24T21:32:45	https://archive.org/details/om-hrim-ritam-sri-ramakrishna	ia: no text layer (_djvu.txt/.txt); OCR hook not run
+2026-12-24T21:32:51	https://archive.org/details/originalsanskri11muirgoog	ia: no text layer (_djvu.txt/.txt); OCR hook not run
+2026-12-24T21:32:53	https://archive.org/download/DDNEWS_20261207_113000_Panch_Ki_Panchayat/DDNEWS_20261207_113000_Panch_Ki_Panchayat.asr.txt	HTTP 403
+2026-12-24T21:33:00	https://archive.org/download/DDNEWS_20261120_113000_Panch_Ki_Panchayat/DDNEWS_20261120_113000_Panch_Ki_Panchayat.asr.txt	HTTP 403
+2026-12-24T21:33:07	https://archive.org/details/parmeshwar-jha-durga-saptshati-vijay-deo-jha	ia: no text layer (_djvu.txt/.txt); OCR hook not run
+2026-12-24T21:33:08	https://archive.org/details/parmeshwar-jha-durga-saptshati-vijay-deo-jha_202211	ia: no text layer (_djvu.txt/.txt); OCR hook not run
+2026-12-24T21:33:09	https://archive.org/details/patanjali-yoga-darshan-pravachan	ia: no text layer (_djvu.txt/.txt); OCR hook not run
+2026-12-24T21:33:20	https://archive.org/download/patanjalietlesyo0000pata/patanjalietlesyo0000pata_djvu.txt	HTTP 401
+2026-12-24T21:33:27	https://archive.org/details/PhilosophyNotesPDFInHindiForMoreBookWww.GKTrickHindi.com	ia: no text layer (_djvu.txt/.txt); OCR hook not run
+2026-12-24T21:33:30	https://archive.org/download/dli.ministry.05183/50.176%20B%20105_djvu.txt	HTTP 404
+2026-12-24T21:33:32	https://archive.org/details/PrahaladaAacharyaD	ia: no text layer (_djvu.txt/.txt); OCR hook not run
+2026-12-24T21:33:32	https://archive.org/details/Prashnopanishad-with-Shankara-Bhashya-and-Anandagiri-Tika	ia: no text layer (_djvu.txt/.txt); OCR hook not run
+2026-12-24T21:33:34	https://archive.org/details/r-5599592-1416591480-6855.jpeg	ia: no text layer (_djvu.txt/.txt); OCR hook not run
+2026-12-24T21:33:35	https://archive.org/details/r-5599592-1416591480-6855.jpeg_202111	ia: no text layer (_djvu.txt/.txt); OCR hook not run
+2026-12-24T21:33:41	https://archive.org/download/dli.ministry.26657/12306.10065-%20%28part-1%29_djvu.txt	HTTP 404
+2026-12-24T21:33:43	https://archive.org/download/DDNEWS_20261123_140000_Pura_Sach/DDNEWS_20261123_140000_Pura_Sach.asr.txt	HTTP 403
+2026-12-24T21:33:44	https://archive.org/details/karnataka-state-archives-RGVlcGFrMTQwMTIx-RGVlcGFrMQ	ia: no text layer (_djvu.txt/.txt); OCR hook not run
+2026-12-24T21:33:46	https://archive.org/details/karnataka-state-archives-RGVlcGFrMTM4MDg0-RGVlcGFrMQ	ia: no text layer (_djvu.txt/.txt); OCR hook not run
+2026-12-24T21:33:47	https://archive.org/details/karnataka-state-archives-RGVlcGFrMTM4MzQ3-RGVlcGFrMQ	ia: no text layer (_djvu.txt/.txt); OCR hook not run
+2026-12-24T21:33:49	https://archive.org/details/karnataka-state-archives-RGVlcGFrMTM4MzQ4-RGVlcGFrMQ	ia: no text layer (_djvu.txt/.txt); OCR hook not run
+2026-12-24T21:33:51	https://archive.org/details/karnataka-state-archives-RGVlcGFrMTM4MzQ5-RGVlcGFrMQ	ia: no text layer (_djvu.txt/.txt); OCR hook not run
+2026-12-24T21:33:52	https://archive.org/details/rv-01-001	ia: no text layer (_djvu.txt/.txt); OCR hook not run
+2026-12-24T21:33:54	https://archive.org/details/raatkehamsafar22062019	ia: no text layer (_djvu.txt/.txt); OCR hook not run
+2026-12-24T21:33:56	https://archive.org/details/radio-ceylon-08-05-2021-saturday-morning-	ia: no text layer (_djvu.txt/.txt); OCR hook not run
+2026-12-24T21:33:57	https://archive.org/details/radio-ceylon-12-05-2021-wednesday-morning-	ia: no text layer (_djvu.txt/.txt); OCR hook not run
+2026-12-24T21:34:03	https://archive.org/details/in.ernet.dli.2015.481730	cleaned too short: 89 chars
+2026-12-24T21:34:05	https://archive.org/details/swami-paratparananda-ram-nam-1	ia: no text layer (_djvu.txt/.txt); OCR hook not run
+2026-12-24T21:34:13	https://archive.org/download/dli.ministry.26747/12393.10146-%20%28part-1%29_djvu.txt	HTTP 404
+2026-12-24T21:34:16	https://archive.org/download/dli.ministry.26748/12394.10147-%20%28part-1%29_djvu.txt	HTTP 404
+2026-12-24T21:34:25	https://archive.org/download/dli.ministry.26750/12396.10149-%20%28part-1%29_djvu.txt	HTTP 404
+2026-12-24T21:34:28	https://archive.org/download/dli.ministry.26751/12399.10152-%20%28part-1%29_djvu.txt	HTTP 404
+2026-12-24T21:34:33	https://archive.org/download/dli.ministry.05578/21616.157%20H%20331_djvu.txt	HTTP 404
+2026-12-24T21:34:34	https://archive.org/details/relaxing-indian-classical-instrumental-music-sitar-flute-tabla-yoga-meditation-healing	ia: no text layer (_djvu.txt/.txt); OCR hook not run
+2026-12-24T21:34:42	https://archive.org/download/dli.ministry.05554/11865.8556-%20%28part-1%29_djvu.txt	HTTP 404
+2026-12-24T21:34:50	https://archive.org/download/dli.ministry.05552/11898.8559-%20%28part-1%29_djvu.txt	HTTP 404
+2026-12-24T21:34:57	https://archive.org/download/dli.ministry.30103/12990.8399-%20%28part-1%29_djvu.txt	HTTP 404
+2026-12-24T21:34:58	https://archive.org/details/12SubbarayaVBhat	ia: no text layer (_djvu.txt/.txt); OCR hook not run
+2026-12-24T21:34:59	https://archive.org/details/20210830-180949-1	ia: no text layer (_djvu.txt/.txt); OCR hook not run
+2026-12-24T21:35:01	https://archive.org/details/surabhi-mall-gilbert-arizona-dipika-patel	ia: no text layer (_djvu.txt/.txt); OCR hook not run
+2026-12-24T21:35:04	https://archive.org/download/sabhikelieyoga0000ayan/sabhikelieyoga0000ayan_djvu.txt	HTTP 403
+2026-12-24T21:35:05	https://archive.org/details/PresentationMay52013Video	ia: no text layer (_djvu.txt/.txt); OCR hook not run
+2026-12-24T21:35:09	https://archive.org/download/DDNEWS_20260829_020000_Samachar/DDNEWS_20260829_020000_Samachar.asr.txt	HTTP 403
+2026-12-24T21:35:12	https://archive.org/download/DDNEWS_20261207_103000_Samachar/DDNEWS_20261207_103000_Samachar.asr.txt	HTTP 403
+2026-12-24T21:35:16	https://archive.org/download/DDNEWS_20261020_103000_Samachar/DDNEWS_20261020_103000_Samachar.asr.txt	HTTP 403
+2026-12-24T21:35:20	https://archive.org/download/DDNEWS_20261207_011500_Samachar_With_HI/DDNEWS_20261207_011500_Samachar_With_HI.asr.txt	HTTP 403
+2026-12-24T21:35:28	https://archive.org/details/in.ernet.dli.2015.482101	cleaned too short: 196 chars
+2026-12-24T21:35:29	https://archive.org/details/SanghaChadhdam	ia: no text layer (_djvu.txt/.txt); OCR hook not run
+2026-12-24T21:35:34	https://archive.org/download/hSlz_sankhya-shastra-chandrika-of-pt.-narayan-manu-02-03-236-lal-bahadur-shastri-sanskrit-university/Sankhya Shastra Chandrika of Pt. Narayan Manu 02-03-#236 - Lal Bahadur Shastri Sanskrit University_djvu.txt	HTTP 404
+2026-12-24T21:35:35	https://archive.org/details/dli.jZY9lup2kZl6TuXGlZQdjZt8lZp9.TVA_BOK_0007215	ia: no text layer (_djvu.txt/.txt); OCR hook not run
+2026-12-24T21:35:43	https://archive.org/download/sanskritgrammar0000whit/sanskritgrammar0000whit_djvu.txt	HTTP 403
+2026-12-24T21:35:52	https://archive.org/download/dli.ministry.30414/13071.8515-%20%28part-1%29_djvu.txt	HTTP 404
+2026-12-24T21:35:54	https://archive.org/details/sarva-mangala-sri-maha-devi	ia: no text layer (_djvu.txt/.txt); OCR hook not run
+2026-12-24T21:35:55	https://archive.org/details/sawalojawabpart2	ia: no text layer (_djvu.txt/.txt); OCR hook not run
+2026-12-24T21:36:01	https://archive.org/download/dli.ministry.06269/21366.G.P.%20954.15%20B%20436%20Sel%286%29_djvu.txt	HTTP 404
+2026-12-24T21:36:08	https://archive.org/download/dli.ministry.30611/14524.1710-Self%20Denial%20or%20Lives%20of%20Patriots%20and%20Philanthropists_djvu.txt	HTTP 404
+2026-12-24T21:36:15	https://archive.org/details/sesha-samucchayam-full-text	ia: no text layer (_djvu.txt/.txt); OCR hook not run
+2026-12-24T21:36:21	https://archive.org/download/pRKj_shaktivada-of-gadadhara-bhattacharya-by-shri-harinatha-bhattacharya-series-77-19/Shaktivada of Gadadhara Bhattacharya by Shri Harinatha Bhattacharya Series # 77 1929 - Kashi Sanskrit Series_djvu.txt	HTTP 404
+2026-12-24T21:36:29	https://archive.org/download/agzl_shaktivada-of-shri-gadadhara-bhattacharyawith-vritti-1920-series-77-kashi-sanskrit-series/Shaktivada of Shri Gadadhara Bhattacharyawith Vritti 1920 Series # 77 - Kashi Sanskrit Series_djvu.txt	HTTP 404
+2026-12-24T21:36:30	https://archive.org/details/ShraddhamPratarhavamahe	ia: no text layer (_djvu.txt/.txt); OCR hook not run
+2026-12-24T21:36:31	https://archive.org/details/shri-ram-bhai-anupam-anubhguti	ia: no text layer (_djvu.txt/.txt); OCR hook not run
+2026-12-24T21:36:33	https://archive.org/details/ShriYogaVashishthaMaharamayanUtpattiPrakran-3	ia: no text layer (_djvu.txt/.txt); OCR hook not run
+2026-12-24T21:36:36	https://archive.org/download/kYGc_siddhanat-lakshanam-of-jagdish-101-1934-kashi-sanskrit-series/Siddhanat Lakshanam of Jagdish #101 1934 - Kashi Sanskrit Series_djvu.txt	HTTP 404
+2026-12-24T21:36:44	https://archive.org/download/dli.ministry.30633/13095.8574%20-%20%28part-1%29_djvu.txt	HTTP 404
+2026-12-24T21:37:03	https://archive.org/download/dli.ministry.27074/12295.10055-%20%28part-1%29_djvu.txt	HTTP 404
+2026-12-24T21:37:04	https://archive.org/details/Spandvrutti	ia: no text layer (_djvu.txt/.txt); OCR hook not run
+2026-12-24T21:37:16	https://archive.org/details/in.ernet.dli.2015.266033	ia: no text layer (_djvu.txt/.txt); OCR hook not run
+2026-12-24T21:38:17	https://archive.org/details/sri-ramakrishna-stotram	ia: no text layer (_djvu.txt/.txt); OCR hook not run
+2026-12-24T21:41:31	https://archive.org/details/Akhand15BK	ia: no text layer (_djvu.txt/.txt); OCR hook not run
